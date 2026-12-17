@@ -1,0 +1,2075 @@
+county,precinct,contest,candidate,votes
+Cass,Tipton,President and Vice President,Rep Trump/Pence [Rep],848
+Cass,Tipton,President and Vice President,Dem Biden/Harris [Dem],401
+Cass,Tipton,President and Vice President,Lib Jorgensen/Cohen [Lib],31
+Cass,Tipton,President and Vice President,Write-in [NON],4
+Cass,McKelverly,President and Vice President,Rep Trump/Pence [Rep],202
+Cass,McKelverly,President and Vice President,Dem Biden/Harris [Dem],65
+Cass,McKelverly,President and Vice President,Lib Jorgensen/Cohen [Lib],6
+Cass,McKelverly,President and Vice President,Write-in [NON],1
+Cass,Salt Creek,President and Vice President,Rep Trump/Pence [Rep],352
+Cass,Salt Creek,President and Vice President,Dem Biden/Harris [Dem],153
+Cass,Salt Creek,President and Vice President,Lib Jorgensen/Cohen [Lib],23
+Cass,Salt Creek,President and Vice President,Write-in [NON],2
+Cass,Stove Creek,President and Vice President,Rep Trump/Pence [Rep],409
+Cass,Stove Creek,President and Vice President,Dem Biden/Harris [Dem],188
+Cass,Stove Creek,President and Vice President,Lib Jorgensen/Cohen [Lib],19
+Cass,Stove Creek,President and Vice President,Write-in [NON],1
+Cass,Murdock,President and Vice President,Rep Trump/Pence [Rep],263
+Cass,Murdock,President and Vice President,Dem Biden/Harris [Dem],148
+Cass,Murdock,President and Vice President,Lib Jorgensen/Cohen [Lib],12
+Cass,Murdock,President and Vice President,Write-in [NON],1
+Cass,South Bend,President and Vice President,Rep Trump/Pence [Rep],437
+Cass,South Bend,President and Vice President,Dem Biden/Harris [Dem],203
+Cass,South Bend,President and Vice President,Lib Jorgensen/Cohen [Lib],9
+Cass,South Bend,President and Vice President,Write-in [NON],2
+Cass,Buccaneer Bay,President and Vice President,Rep Trump/Pence [Rep],532
+Cass,Buccaneer Bay,President and Vice President,Dem Biden/Harris [Dem],369
+Cass,Buccaneer Bay,President and Vice President,Lib Jorgensen/Cohen [Lib],32
+Cass,Buccaneer Bay,President and Vice President,Write-in [NON],3
+Cass,Center,President and Vice President,Rep Trump/Pence [Rep],236
+Cass,Center,President and Vice President,Dem Biden/Harris [Dem],104
+Cass,Center,President and Vice President,Lib Jorgensen/Cohen [Lib],10
+Cass,Center,President and Vice President,Write-in [NON],3
+Cass,East Louisville,President and Vice President,Rep Trump/Pence [Rep],349
+Cass,East Louisville,President and Vice President,Dem Biden/Harris [Dem],184
+Cass,East Louisville,President and Vice President,Lib Jorgensen/Cohen [Lib],16
+Cass,East Louisville,President and Vice President,Write-in [NON],0
+Cass,West Louisville,President and Vice President,Rep Trump/Pence [Rep],454
+Cass,West Louisville,President and Vice President,Dem Biden/Harris [Dem],192
+Cass,West Louisville,President and Vice President,Lib Jorgensen/Cohen [Lib],16
+Cass,West Louisville,President and Vice President,Write-in [NON],0
+Cass,Avoca,President and Vice President,Rep Trump/Pence [Rep],209
+Cass,Avoca,President and Vice President,Dem Biden/Harris [Dem],71
+Cass,Avoca,President and Vice President,Lib Jorgensen/Cohen [Lib],13
+Cass,Avoca,President and Vice President,Write-in [NON],0
+Cass,Mount Pleasant,President and Vice President,Rep Trump/Pence [Rep],111
+Cass,Mount Pleasant,President and Vice President,Dem Biden/Harris [Dem],35
+Cass,Mount Pleasant,President and Vice President,Lib Jorgensen/Cohen [Lib],2
+Cass,Mount Pleasant,President and Vice President,Write-in [NON],1
+Cass,Eight Mile Grove,President and Vice President,Rep Trump/Pence [Rep],504
+Cass,Eight Mile Grove,President and Vice President,Dem Biden/Harris [Dem],194
+Cass,Eight Mile Grove,President and Vice President,Lib Jorgensen/Cohen [Lib],11
+Cass,Eight Mile Grove,President and Vice President,Write-in [NON],2
+Cass,Nehawka,President and Vice President,Rep Trump/Pence [Rep],148
+Cass,Nehawka,President and Vice President,Dem Biden/Harris [Dem],51
+Cass,Nehawka,President and Vice President,Lib Jorgensen/Cohen [Lib],4
+Cass,Nehawka,President and Vice President,Write-in [NON],0
+Cass,Liberty,President and Vice President,Rep Trump/Pence [Rep],241
+Cass,Liberty,President and Vice President,Dem Biden/Harris [Dem],118
+Cass,Liberty,President and Vice President,Lib Jorgensen/Cohen [Lib],10
+Cass,Liberty,President and Vice President,Write-in [NON],2
+Cass,North Rock Bluff,President and Vice President,Rep Trump/Pence [Rep],445
+Cass,North Rock Bluff,President and Vice President,Dem Biden/Harris [Dem],216
+Cass,North Rock Bluff,President and Vice President,Lib Jorgensen/Cohen [Lib],12
+Cass,North Rock Bluff,President and Vice President,Write-in [NON],0
+Cass,South Rock Bluff,President and Vice President,Rep Trump/Pence [Rep],794
+Cass,South Rock Bluff,President and Vice President,Dem Biden/Harris [Dem],333
+Cass,South Rock Bluff,President and Vice President,Lib Jorgensen/Cohen [Lib],17
+Cass,South Rock Bluff,President and Vice President,Write-in [NON],3
+Cass,West Rock Bluff,President and Vice President,Rep Trump/Pence [Rep],278
+Cass,West Rock Bluff,President and Vice President,Dem Biden/Harris [Dem],113
+Cass,West Rock Bluff,President and Vice President,Lib Jorgensen/Cohen [Lib],10
+Cass,West Rock Bluff,President and Vice President,Write-in [NON],1
+Cass,North Plattsmouth,President and Vice President,Rep Trump/Pence [Rep],420
+Cass,North Plattsmouth,President and Vice President,Dem Biden/Harris [Dem],141
+Cass,North Plattsmouth,President and Vice President,Lib Jorgensen/Cohen [Lib],17
+Cass,North Plattsmouth,President and Vice President,Write-in [NON],3
+Cass,South Plattsmouth,President and Vice President,Rep Trump/Pence [Rep],608
+Cass,South Plattsmouth,President and Vice President,Dem Biden/Harris [Dem],234
+Cass,South Plattsmouth,President and Vice President,Lib Jorgensen/Cohen [Lib],16
+Cass,South Plattsmouth,President and Vice President,Write-in [NON],4
+Cass,Weeping Water 1st Ward,President and Vice President,Rep Trump/Pence [Rep],197
+Cass,Weeping Water 1st Ward,President and Vice President,Dem Biden/Harris [Dem],105
+Cass,Weeping Water 1st Ward,President and Vice President,Lib Jorgensen/Cohen [Lib],12
+Cass,Weeping Water 1st Ward,President and Vice President,Write-in [NON],0
+Cass,Weeping Water 2nd Ward,President and Vice President,Rep Trump/Pence [Rep],193
+Cass,Weeping Water 2nd Ward,President and Vice President,Dem Biden/Harris [Dem],107
+Cass,Weeping Water 2nd Ward,President and Vice President,Lib Jorgensen/Cohen [Lib],16
+Cass,Weeping Water 2nd Ward,President and Vice President,Write-in [NON],0
+Cass,1st Ward - 1st Precinct,President and Vice President,Rep Trump/Pence [Rep],236
+Cass,1st Ward - 1st Precinct,President and Vice President,Dem Biden/Harris [Dem],142
+Cass,1st Ward - 1st Precinct,President and Vice President,Lib Jorgensen/Cohen [Lib],15
+Cass,1st Ward - 1st Precinct,President and Vice President,Write-in [NON],2
+Cass,1st Ward - 2nd Precinct,President and Vice President,Rep Trump/Pence [Rep],234
+Cass,1st Ward - 2nd Precinct,President and Vice President,Dem Biden/Harris [Dem],124
+Cass,1st Ward - 2nd Precinct,President and Vice President,Lib Jorgensen/Cohen [Lib],10
+Cass,1st Ward - 2nd Precinct,President and Vice President,Write-in [NON],0
+Cass,2nd Ward - 1st Precinct,President and Vice President,Rep Trump/Pence [Rep],254
+Cass,2nd Ward - 1st Precinct,President and Vice President,Dem Biden/Harris [Dem],128
+Cass,2nd Ward - 1st Precinct,President and Vice President,Lib Jorgensen/Cohen [Lib],22
+Cass,2nd Ward - 1st Precinct,President and Vice President,Write-in [NON],2
+Cass,2nd Ward - 2nd Precinct,President and Vice President,Rep Trump/Pence [Rep],228
+Cass,2nd Ward - 2nd Precinct,President and Vice President,Dem Biden/Harris [Dem],130
+Cass,2nd Ward - 2nd Precinct,President and Vice President,Lib Jorgensen/Cohen [Lib],16
+Cass,2nd Ward - 2nd Precinct,President and Vice President,Write-in [NON],1
+Cass,3rd Ward - 1st Precinct,President and Vice President,Rep Trump/Pence [Rep],263
+Cass,3rd Ward - 1st Precinct,President and Vice President,Dem Biden/Harris [Dem],121
+Cass,3rd Ward - 1st Precinct,President and Vice President,Lib Jorgensen/Cohen [Lib],16
+Cass,3rd Ward - 1st Precinct,President and Vice President,Write-in [NON],1
+Cass,3rd Ward - 2nd Precinct,President and Vice President,Rep Trump/Pence [Rep],217
+Cass,3rd Ward - 2nd Precinct,President and Vice President,Dem Biden/Harris [Dem],122
+Cass,3rd Ward - 2nd Precinct,President and Vice President,Lib Jorgensen/Cohen [Lib],10
+Cass,3rd Ward - 2nd Precinct,President and Vice President,Write-in [NON],2
+Cass,4th Ward - 1st Precinct,President and Vice President,Rep Trump/Pence [Rep],182
+Cass,4th Ward - 1st Precinct,President and Vice President,Dem Biden/Harris [Dem],102
+Cass,4th Ward - 1st Precinct,President and Vice President,Lib Jorgensen/Cohen [Lib],8
+Cass,4th Ward - 1st Precinct,President and Vice President,Write-in [NON],0
+Cass,4th Ward - 2nd Precinct,President and Vice President,Rep Trump/Pence [Rep],239
+Cass,4th Ward - 2nd Precinct,President and Vice President,Dem Biden/Harris [Dem],134
+Cass,4th Ward - 2nd Precinct,President and Vice President,Lib Jorgensen/Cohen [Lib],12
+Cass,4th Ward - 2nd Precinct,President and Vice President,Write-in [NON],1
+Cass,New/Former Resident,President and Vice President,Rep Trump/Pence [Rep],38
+Cass,New/Former Resident,President and Vice President,Dem Biden/Harris [Dem],9
+Cass,New/Former Resident,President and Vice President,Lib Jorgensen/Cohen [Lib],3
+Cass,New/Former Resident,President and Vice President,Write-in [NON],0
+Cass,Tipton,United States Senator,Rep Ben Sasse [Rep],846
+Cass,Tipton,United States Senator,Dem Chris Janicek [Dem],267
+Cass,Tipton,United States Senator,Lib Gene Siadek [Lib],76
+Cass,Tipton,United States Senator,Write-in [NON],56
+Cass,McKelverly,United States Senator,Rep Ben Sasse [Rep],194
+Cass,McKelverly,United States Senator,Dem Chris Janicek [Dem],40
+Cass,McKelverly,United States Senator,Lib Gene Siadek [Lib],18
+Cass,McKelverly,United States Senator,Write-in [NON],17
+Cass,Salt Creek,United States Senator,Rep Ben Sasse [Rep],346
+Cass,Salt Creek,United States Senator,Dem Chris Janicek [Dem],112
+Cass,Salt Creek,United States Senator,Lib Gene Siadek [Lib],42
+Cass,Salt Creek,United States Senator,Write-in [NON],17
+Cass,Stove Creek,United States Senator,Rep Ben Sasse [Rep],416
+Cass,Stove Creek,United States Senator,Dem Chris Janicek [Dem],113
+Cass,Stove Creek,United States Senator,Lib Gene Siadek [Lib],35
+Cass,Stove Creek,United States Senator,Write-in [NON],39
+Cass,Murdock,United States Senator,Rep Ben Sasse [Rep],299
+Cass,Murdock,United States Senator,Dem Chris Janicek [Dem],69
+Cass,Murdock,United States Senator,Lib Gene Siadek [Lib],24
+Cass,Murdock,United States Senator,Write-in [NON],21
+Cass,South Bend,United States Senator,Rep Ben Sasse [Rep],473
+Cass,South Bend,United States Senator,Dem Chris Janicek [Dem],89
+Cass,South Bend,United States Senator,Lib Gene Siadek [Lib],35
+Cass,South Bend,United States Senator,Write-in [NON],35
+Cass,Buccaneer Bay,United States Senator,Rep Ben Sasse [Rep],603
+Cass,Buccaneer Bay,United States Senator,Dem Chris Janicek [Dem],193
+Cass,Buccaneer Bay,United States Senator,Lib Gene Siadek [Lib],51
+Cass,Buccaneer Bay,United States Senator,Write-in [NON],63
+Cass,Center,United States Senator,Rep Ben Sasse [Rep],244
+Cass,Center,United States Senator,Dem Chris Janicek [Dem],58
+Cass,Center,United States Senator,Lib Gene Siadek [Lib],26
+Cass,Center,United States Senator,Write-in [NON],9
+Cass,East Louisville,United States Senator,Rep Ben Sasse [Rep],364
+Cass,East Louisville,United States Senator,Dem Chris Janicek [Dem],101
+Cass,East Louisville,United States Senator,Lib Gene Siadek [Lib],36
+Cass,East Louisville,United States Senator,Write-in [NON],26
+Cass,West Louisville,United States Senator,Rep Ben Sasse [Rep],483
+Cass,West Louisville,United States Senator,Dem Chris Janicek [Dem],106
+Cass,West Louisville,United States Senator,Lib Gene Siadek [Lib],26
+Cass,West Louisville,United States Senator,Write-in [NON],25
+Cass,Avoca,United States Senator,Rep Ben Sasse [Rep],208
+Cass,Avoca,United States Senator,Dem Chris Janicek [Dem],45
+Cass,Avoca,United States Senator,Lib Gene Siadek [Lib],15
+Cass,Avoca,United States Senator,Write-in [NON],9
+Cass,Mount Pleasant,United States Senator,Rep Ben Sasse [Rep],122
+Cass,Mount Pleasant,United States Senator,Dem Chris Janicek [Dem],19
+Cass,Mount Pleasant,United States Senator,Lib Gene Siadek [Lib],6
+Cass,Mount Pleasant,United States Senator,Write-in [NON],1
+Cass,Eight Mile Grove,United States Senator,Rep Ben Sasse [Rep],512
+Cass,Eight Mile Grove,United States Senator,Dem Chris Janicek [Dem],105
+Cass,Eight Mile Grove,United States Senator,Lib Gene Siadek [Lib],47
+Cass,Eight Mile Grove,United States Senator,Write-in [NON],27
+Cass,Nehawka,United States Senator,Rep Ben Sasse [Rep],137
+Cass,Nehawka,United States Senator,Dem Chris Janicek [Dem],41
+Cass,Nehawka,United States Senator,Lib Gene Siadek [Lib],15
+Cass,Nehawka,United States Senator,Write-in [NON],2
+Cass,Liberty,United States Senator,Rep Ben Sasse [Rep],243
+Cass,Liberty,United States Senator,Dem Chris Janicek [Dem],74
+Cass,Liberty,United States Senator,Lib Gene Siadek [Lib],27
+Cass,Liberty,United States Senator,Write-in [NON],18
+Cass,North Rock Bluff,United States Senator,Rep Ben Sasse [Rep],486
+Cass,North Rock Bluff,United States Senator,Dem Chris Janicek [Dem],114
+Cass,North Rock Bluff,United States Senator,Lib Gene Siadek [Lib],34
+Cass,North Rock Bluff,United States Senator,Write-in [NON],16
+Cass,South Rock Bluff,United States Senator,Rep Ben Sasse [Rep],846
+Cass,South Rock Bluff,United States Senator,Dem Chris Janicek [Dem],193
+Cass,South Rock Bluff,United States Senator,Lib Gene Siadek [Lib],45
+Cass,South Rock Bluff,United States Senator,Write-in [NON],44
+Cass,West Rock Bluff,United States Senator,Rep Ben Sasse [Rep],278
+Cass,West Rock Bluff,United States Senator,Dem Chris Janicek [Dem],82
+Cass,West Rock Bluff,United States Senator,Lib Gene Siadek [Lib],18
+Cass,West Rock Bluff,United States Senator,Write-in [NON],8
+Cass,North Plattsmouth,United States Senator,Rep Ben Sasse [Rep],445
+Cass,North Plattsmouth,United States Senator,Dem Chris Janicek [Dem],91
+Cass,North Plattsmouth,United States Senator,Lib Gene Siadek [Lib],23
+Cass,North Plattsmouth,United States Senator,Write-in [NON],13
+Cass,South Plattsmouth,United States Senator,Rep Ben Sasse [Rep],642
+Cass,South Plattsmouth,United States Senator,Dem Chris Janicek [Dem],125
+Cass,South Plattsmouth,United States Senator,Lib Gene Siadek [Lib],43
+Cass,South Plattsmouth,United States Senator,Write-in [NON],22
+Cass,Weeping Water 1st Ward,United States Senator,Rep Ben Sasse [Rep],211
+Cass,Weeping Water 1st Ward,United States Senator,Dem Chris Janicek [Dem],63
+Cass,Weeping Water 1st Ward,United States Senator,Lib Gene Siadek [Lib],21
+Cass,Weeping Water 1st Ward,United States Senator,Write-in [NON],10
+Cass,Weeping Water 2nd Ward,United States Senator,Rep Ben Sasse [Rep],197
+Cass,Weeping Water 2nd Ward,United States Senator,Dem Chris Janicek [Dem],76
+Cass,Weeping Water 2nd Ward,United States Senator,Lib Gene Siadek [Lib],25
+Cass,Weeping Water 2nd Ward,United States Senator,Write-in [NON],10
+Cass,1st Ward - 1st Precinct,United States Senator,Rep Ben Sasse [Rep],241
+Cass,1st Ward - 1st Precinct,United States Senator,Dem Chris Janicek [Dem],97
+Cass,1st Ward - 1st Precinct,United States Senator,Lib Gene Siadek [Lib],29
+Cass,1st Ward - 1st Precinct,United States Senator,Write-in [NON],16
+Cass,1st Ward - 2nd Precinct,United States Senator,Rep Ben Sasse [Rep],245
+Cass,1st Ward - 2nd Precinct,United States Senator,Dem Chris Janicek [Dem],74
+Cass,1st Ward - 2nd Precinct,United States Senator,Lib Gene Siadek [Lib],23
+Cass,1st Ward - 2nd Precinct,United States Senator,Write-in [NON],11
+Cass,2nd Ward - 1st Precinct,United States Senator,Rep Ben Sasse [Rep],259
+Cass,2nd Ward - 1st Precinct,United States Senator,Dem Chris Janicek [Dem],98
+Cass,2nd Ward - 1st Precinct,United States Senator,Lib Gene Siadek [Lib],27
+Cass,2nd Ward - 1st Precinct,United States Senator,Write-in [NON],8
+Cass,2nd Ward - 2nd Precinct,United States Senator,Rep Ben Sasse [Rep],229
+Cass,2nd Ward - 2nd Precinct,United States Senator,Dem Chris Janicek [Dem],90
+Cass,2nd Ward - 2nd Precinct,United States Senator,Lib Gene Siadek [Lib],33
+Cass,2nd Ward - 2nd Precinct,United States Senator,Write-in [NON],11
+Cass,3rd Ward - 1st Precinct,United States Senator,Rep Ben Sasse [Rep],273
+Cass,3rd Ward - 1st Precinct,United States Senator,Dem Chris Janicek [Dem],85
+Cass,3rd Ward - 1st Precinct,United States Senator,Lib Gene Siadek [Lib],20
+Cass,3rd Ward - 1st Precinct,United States Senator,Write-in [NON],7
+Cass,3rd Ward - 2nd Precinct,United States Senator,Rep Ben Sasse [Rep],208
+Cass,3rd Ward - 2nd Precinct,United States Senator,Dem Chris Janicek [Dem],95
+Cass,3rd Ward - 2nd Precinct,United States Senator,Lib Gene Siadek [Lib],27
+Cass,3rd Ward - 2nd Precinct,United States Senator,Write-in [NON],12
+Cass,4th Ward - 1st Precinct,United States Senator,Rep Ben Sasse [Rep],186
+Cass,4th Ward - 1st Precinct,United States Senator,Dem Chris Janicek [Dem],76
+Cass,4th Ward - 1st Precinct,United States Senator,Lib Gene Siadek [Lib],18
+Cass,4th Ward - 1st Precinct,United States Senator,Write-in [NON],1
+Cass,4th Ward - 2nd Precinct,United States Senator,Rep Ben Sasse [Rep],257
+Cass,4th Ward - 2nd Precinct,United States Senator,Dem Chris Janicek [Dem],83
+Cass,4th Ward - 2nd Precinct,United States Senator,Lib Gene Siadek [Lib],21
+Cass,4th Ward - 2nd Precinct,United States Senator,Write-in [NON],19
+Cass,Tipton,Congress Dist 1,Rep Jeff Fortenberry [Rep],842
+Cass,Tipton,Congress Dist 1,Dem Kate Bolz [Dem],385
+Cass,Tipton,Congress Dist 1,Lib Dennis B. Grace [Lib],36
+Cass,Tipton,Congress Dist 1,Write-in [NON],0
+Cass,McKelverly,Congress Dist 1,Rep Jeff Fortenberry [Rep],197
+Cass,McKelverly,Congress Dist 1,Dem Kate Bolz [Dem],70
+Cass,McKelverly,Congress Dist 1,Lib Dennis B. Grace [Lib],8
+Cass,McKelverly,Congress Dist 1,Write-in [NON],0
+Cass,Salt Creek,Congress Dist 1,Rep Jeff Fortenberry [Rep],347
+Cass,Salt Creek,Congress Dist 1,Dem Kate Bolz [Dem],149
+Cass,Salt Creek,Congress Dist 1,Lib Dennis B. Grace [Lib],26
+Cass,Salt Creek,Congress Dist 1,Write-in [NON],0
+Cass,Stove Creek,Congress Dist 1,Rep Jeff Fortenberry [Rep],419
+Cass,Stove Creek,Congress Dist 1,Dem Kate Bolz [Dem],179
+Cass,Stove Creek,Congress Dist 1,Lib Dennis B. Grace [Lib],15
+Cass,Stove Creek,Congress Dist 1,Write-in [NON],0
+Cass,Murdock,Congress Dist 1,Rep Jeff Fortenberry [Rep],278
+Cass,Murdock,Congress Dist 1,Dem Kate Bolz [Dem],129
+Cass,Murdock,Congress Dist 1,Lib Dennis B. Grace [Lib],9
+Cass,Murdock,Congress Dist 1,Write-in [NON],0
+Cass,South Bend,Congress Dist 1,Rep Jeff Fortenberry [Rep],461
+Cass,South Bend,Congress Dist 1,Dem Kate Bolz [Dem],167
+Cass,South Bend,Congress Dist 1,Lib Dennis B. Grace [Lib],11
+Cass,South Bend,Congress Dist 1,Write-in [NON],0
+Cass,Buccaneer Bay,Congress Dist 1,Rep Jeff Fortenberry [Rep],575
+Cass,Buccaneer Bay,Congress Dist 1,Dem Kate Bolz [Dem],313
+Cass,Buccaneer Bay,Congress Dist 1,Lib Dennis B. Grace [Lib],28
+Cass,Buccaneer Bay,Congress Dist 1,Write-in [NON],1
+Cass,Center,Congress Dist 1,Rep Jeff Fortenberry [Rep],238
+Cass,Center,Congress Dist 1,Dem Kate Bolz [Dem],89
+Cass,Center,Congress Dist 1,Lib Dennis B. Grace [Lib],14
+Cass,Center,Congress Dist 1,Write-in [NON],0
+Cass,East Louisville,Congress Dist 1,Rep Jeff Fortenberry [Rep],362
+Cass,East Louisville,Congress Dist 1,Dem Kate Bolz [Dem],150
+Cass,East Louisville,Congress Dist 1,Lib Dennis B. Grace [Lib],19
+Cass,East Louisville,Congress Dist 1,Write-in [NON],0
+Cass,West Louisville,Congress Dist 1,Rep Jeff Fortenberry [Rep],476
+Cass,West Louisville,Congress Dist 1,Dem Kate Bolz [Dem],163
+Cass,West Louisville,Congress Dist 1,Lib Dennis B. Grace [Lib],11
+Cass,West Louisville,Congress Dist 1,Write-in [NON],0
+Cass,Avoca,Congress Dist 1,Rep Jeff Fortenberry [Rep],202
+Cass,Avoca,Congress Dist 1,Dem Kate Bolz [Dem],65
+Cass,Avoca,Congress Dist 1,Lib Dennis B. Grace [Lib],11
+Cass,Avoca,Congress Dist 1,Write-in [NON],0
+Cass,Mount Pleasant,Congress Dist 1,Rep Jeff Fortenberry [Rep],120
+Cass,Mount Pleasant,Congress Dist 1,Dem Kate Bolz [Dem],26
+Cass,Mount Pleasant,Congress Dist 1,Lib Dennis B. Grace [Lib],2
+Cass,Mount Pleasant,Congress Dist 1,Write-in [NON],0
+Cass,Eight Mile Grove,Congress Dist 1,Rep Jeff Fortenberry [Rep],509
+Cass,Eight Mile Grove,Congress Dist 1,Dem Kate Bolz [Dem],177
+Cass,Eight Mile Grove,Congress Dist 1,Lib Dennis B. Grace [Lib],12
+Cass,Eight Mile Grove,Congress Dist 1,Write-in [NON],0
+Cass,Nehawka,Congress Dist 1,Rep Jeff Fortenberry [Rep],137
+Cass,Nehawka,Congress Dist 1,Dem Kate Bolz [Dem],50
+Cass,Nehawka,Congress Dist 1,Lib Dennis B. Grace [Lib],9
+Cass,Nehawka,Congress Dist 1,Write-in [NON],0
+Cass,Liberty,Congress Dist 1,Rep Jeff Fortenberry [Rep],246
+Cass,Liberty,Congress Dist 1,Dem Kate Bolz [Dem],106
+Cass,Liberty,Congress Dist 1,Lib Dennis B. Grace [Lib],13
+Cass,Liberty,Congress Dist 1,Write-in [NON],0
+Cass,North Rock Bluff,Congress Dist 1,Rep Jeff Fortenberry [Rep],469
+Cass,North Rock Bluff,Congress Dist 1,Dem Kate Bolz [Dem],169
+Cass,North Rock Bluff,Congress Dist 1,Lib Dennis B. Grace [Lib],16
+Cass,North Rock Bluff,Congress Dist 1,Write-in [NON],0
+Cass,South Rock Bluff,Congress Dist 1,Rep Jeff Fortenberry [Rep],840
+Cass,South Rock Bluff,Congress Dist 1,Dem Kate Bolz [Dem],279
+Cass,South Rock Bluff,Congress Dist 1,Lib Dennis B. Grace [Lib],19
+Cass,South Rock Bluff,Congress Dist 1,Write-in [NON],0
+Cass,West Rock Bluff,Congress Dist 1,Rep Jeff Fortenberry [Rep],271
+Cass,West Rock Bluff,Congress Dist 1,Dem Kate Bolz [Dem],102
+Cass,West Rock Bluff,Congress Dist 1,Lib Dennis B. Grace [Lib],18
+Cass,West Rock Bluff,Congress Dist 1,Write-in [NON],0
+Cass,North Plattsmouth,Congress Dist 1,Rep Jeff Fortenberry [Rep],435
+Cass,North Plattsmouth,Congress Dist 1,Dem Kate Bolz [Dem],126
+Cass,North Plattsmouth,Congress Dist 1,Lib Dennis B. Grace [Lib],15
+Cass,North Plattsmouth,Congress Dist 1,Write-in [NON],1
+Cass,South Plattsmouth,Congress Dist 1,Rep Jeff Fortenberry [Rep],629
+Cass,South Plattsmouth,Congress Dist 1,Dem Kate Bolz [Dem],198
+Cass,South Plattsmouth,Congress Dist 1,Lib Dennis B. Grace [Lib],16
+Cass,South Plattsmouth,Congress Dist 1,Write-in [NON],0
+Cass,Weeping Water 1st Ward,Congress Dist 1,Rep Jeff Fortenberry [Rep],200
+Cass,Weeping Water 1st Ward,Congress Dist 1,Dem Kate Bolz [Dem],96
+Cass,Weeping Water 1st Ward,Congress Dist 1,Lib Dennis B. Grace [Lib],11
+Cass,Weeping Water 1st Ward,Congress Dist 1,Write-in [NON],0
+Cass,Weeping Water 2nd Ward,Congress Dist 1,Rep Jeff Fortenberry [Rep],203
+Cass,Weeping Water 2nd Ward,Congress Dist 1,Dem Kate Bolz [Dem],94
+Cass,Weeping Water 2nd Ward,Congress Dist 1,Lib Dennis B. Grace [Lib],13
+Cass,Weeping Water 2nd Ward,Congress Dist 1,Write-in [NON],0
+Cass,1st Ward - 1st Precinct,Congress Dist 1,Rep Jeff Fortenberry [Rep],240
+Cass,1st Ward - 1st Precinct,Congress Dist 1,Dem Kate Bolz [Dem],127
+Cass,1st Ward - 1st Precinct,Congress Dist 1,Lib Dennis B. Grace [Lib],16
+Cass,1st Ward - 1st Precinct,Congress Dist 1,Write-in [NON],0
+Cass,1st Ward - 2nd Precinct,Congress Dist 1,Rep Jeff Fortenberry [Rep],240
+Cass,1st Ward - 2nd Precinct,Congress Dist 1,Dem Kate Bolz [Dem],94
+Cass,1st Ward - 2nd Precinct,Congress Dist 1,Lib Dennis B. Grace [Lib],18
+Cass,1st Ward - 2nd Precinct,Congress Dist 1,Write-in [NON],0
+Cass,2nd Ward - 1st Precinct,Congress Dist 1,Rep Jeff Fortenberry [Rep],252
+Cass,2nd Ward - 1st Precinct,Congress Dist 1,Dem Kate Bolz [Dem],124
+Cass,2nd Ward - 1st Precinct,Congress Dist 1,Lib Dennis B. Grace [Lib],20
+Cass,2nd Ward - 1st Precinct,Congress Dist 1,Write-in [NON],0
+Cass,2nd Ward - 2nd Precinct,Congress Dist 1,Rep Jeff Fortenberry [Rep],240
+Cass,2nd Ward - 2nd Precinct,Congress Dist 1,Dem Kate Bolz [Dem],106
+Cass,2nd Ward - 2nd Precinct,Congress Dist 1,Lib Dennis B. Grace [Lib],22
+Cass,2nd Ward - 2nd Precinct,Congress Dist 1,Write-in [NON],0
+Cass,3rd Ward - 1st Precinct,Congress Dist 1,Rep Jeff Fortenberry [Rep],270
+Cass,3rd Ward - 1st Precinct,Congress Dist 1,Dem Kate Bolz [Dem],104
+Cass,3rd Ward - 1st Precinct,Congress Dist 1,Lib Dennis B. Grace [Lib],16
+Cass,3rd Ward - 1st Precinct,Congress Dist 1,Write-in [NON],0
+Cass,3rd Ward - 2nd Precinct,Congress Dist 1,Rep Jeff Fortenberry [Rep],223
+Cass,3rd Ward - 2nd Precinct,Congress Dist 1,Dem Kate Bolz [Dem],104
+Cass,3rd Ward - 2nd Precinct,Congress Dist 1,Lib Dennis B. Grace [Lib],21
+Cass,3rd Ward - 2nd Precinct,Congress Dist 1,Write-in [NON],0
+Cass,4th Ward - 1st Precinct,Congress Dist 1,Rep Jeff Fortenberry [Rep],182
+Cass,4th Ward - 1st Precinct,Congress Dist 1,Dem Kate Bolz [Dem],86
+Cass,4th Ward - 1st Precinct,Congress Dist 1,Lib Dennis B. Grace [Lib],13
+Cass,4th Ward - 1st Precinct,Congress Dist 1,Write-in [NON],0
+Cass,4th Ward - 2nd Precinct,Congress Dist 1,Rep Jeff Fortenberry [Rep],247
+Cass,4th Ward - 2nd Precinct,Congress Dist 1,Dem Kate Bolz [Dem],118
+Cass,4th Ward - 2nd Precinct,Congress Dist 1,Lib Dennis B. Grace [Lib],15
+Cass,4th Ward - 2nd Precinct,Congress Dist 1,Write-in [NON],1
+Cass,1st Ward - 1st Precinct,County Commissioner 1,Dem Dale Sharp [Dem],300
+Cass,1st Ward - 1st Precinct,County Commissioner 1,Write-in [NON],7
+Cass,1st Ward - 2nd Precinct,County Commissioner 1,Dem Dale Sharp [Dem],252
+Cass,1st Ward - 2nd Precinct,County Commissioner 1,Write-in [NON],18
+Cass,2nd Ward - 1st Precinct,County Commissioner 1,Dem Dale Sharp [Dem],299
+Cass,2nd Ward - 1st Precinct,County Commissioner 1,Write-in [NON],26
+Cass,2nd Ward - 2nd Precinct,County Commissioner 1,Dem Dale Sharp [Dem],272
+Cass,2nd Ward - 2nd Precinct,County Commissioner 1,Write-in [NON],7
+Cass,4th Ward - 1st Precinct,County Commissioner 1,Dem Dale Sharp [Dem],212
+Cass,4th Ward - 1st Precinct,County Commissioner 1,Write-in [NON],13
+Cass,4th Ward - 2nd Precinct,County Commissioner 1,Dem Dale Sharp [Dem],287
+Cass,4th Ward - 2nd Precinct,County Commissioner 1,Write-in [NON],10
+Cass,South Bend,County Commissioner 4,Rep Dan Henry [Rep],489
+Cass,South Bend,County Commissioner 4,Write-in [NON],10
+Cass,Center,County Commissioner 4,Rep Dan Henry [Rep],262
+Cass,Center,County Commissioner 4,Write-in [NON],17
+Cass,East Louisville,County Commissioner 4,Rep Dan Henry [Rep],433
+Cass,East Louisville,County Commissioner 4,Write-in [NON],18
+Cass,West Louisville,County Commissioner 4,Rep Dan Henry [Rep],519
+Cass,West Louisville,County Commissioner 4,Write-in [NON],29
+Cass,Avoca,County Commissioner 4,Rep Dan Henry [Rep],49
+Cass,Avoca,County Commissioner 4,Write-in [NON],3
+Cass,Eight Mile Grove,County Commissioner 4,Rep Dan Henry [Rep],273
+Cass,Eight Mile Grove,County Commissioner 4,Write-in [NON],5
+Cass,Weeping Water 1st Ward,County Commissioner 4,Rep Dan Henry [Rep],227
+Cass,Weeping Water 1st Ward,County Commissioner 4,Write-in [NON],8
+Cass,Weeping Water 2nd Ward,County Commissioner 4,Rep Dan Henry [Rep],237
+Cass,Weeping Water 2nd Ward,County Commissioner 4,Write-in [NON],7
+Cass,Avoca,County Commissioner 5,Rep Duane Murdoch [Rep],180
+Cass,Avoca,County Commissioner 5,Write-in [NON],6
+Cass,Mount Pleasant,County Commissioner 5,Rep Duane Murdoch [Rep],130
+Cass,Mount Pleasant,County Commissioner 5,Write-in [NON],3
+Cass,Nehawka,County Commissioner 5,Rep Duane Murdoch [Rep],163
+Cass,Nehawka,County Commissioner 5,Write-in [NON],11
+Cass,Liberty,County Commissioner 5,Rep Duane Murdoch [Rep],279
+Cass,Liberty,County Commissioner 5,Write-in [NON],15
+Cass,North Rock Bluff,County Commissioner 5,Rep Duane Murdoch [Rep],530
+Cass,North Rock Bluff,County Commissioner 5,Write-in [NON],28
+Cass,South Rock Bluff,County Commissioner 5,Rep Duane Murdoch [Rep],915
+Cass,South Rock Bluff,County Commissioner 5,Write-in [NON],26
+Cass,West Rock Bluff,County Commissioner 5,Rep Duane Murdoch [Rep],315
+Cass,West Rock Bluff,County Commissioner 5,Write-in [NON],6
+Cass,Tipton,Retain Judge Funke,YES [NON],698
+Cass,Tipton,Retain Judge Funke,NO [NON],259
+Cass,McKelverly,Retain Judge Funke,YES [NON],153
+Cass,McKelverly,Retain Judge Funke,NO [NON],57
+Cass,Salt Creek,Retain Judge Funke,YES [NON],273
+Cass,Salt Creek,Retain Judge Funke,NO [NON],120
+Cass,Stove Creek,Retain Judge Funke,YES [NON],336
+Cass,Stove Creek,Retain Judge Funke,NO [NON],128
+Cass,Murdock,Retain Judge Funke,YES [NON],244
+Cass,Murdock,Retain Judge Funke,NO [NON],65
+Cass,South Bend,Retain Judge Funke,YES [NON],364
+Cass,South Bend,Retain Judge Funke,NO [NON],116
+Cass,Buccaneer Bay,Retain Judge Funke,YES [NON],518
+Cass,Buccaneer Bay,Retain Judge Funke,NO [NON],218
+Cass,Center,Retain Judge Funke,YES [NON],168
+Cass,Center,Retain Judge Funke,NO [NON],88
+Cass,East Louisville,Retain Judge Funke,YES [NON],308
+Cass,East Louisville,Retain Judge Funke,NO [NON],109
+Cass,West Louisville,Retain Judge Funke,YES [NON],364
+Cass,West Louisville,Retain Judge Funke,NO [NON],153
+Cass,Avoca,Retain Judge Funke,YES [NON],170
+Cass,Avoca,Retain Judge Funke,NO [NON],51
+Cass,Mount Pleasant,Retain Judge Funke,YES [NON],90
+Cass,Mount Pleasant,Retain Judge Funke,NO [NON],27
+Cass,Eight Mile Grove,Retain Judge Funke,YES [NON],389
+Cass,Eight Mile Grove,Retain Judge Funke,NO [NON],148
+Cass,Nehawka,Retain Judge Funke,YES [NON],121
+Cass,Nehawka,Retain Judge Funke,NO [NON],43
+Cass,Liberty,Retain Judge Funke,YES [NON],232
+Cass,Liberty,Retain Judge Funke,NO [NON],76
+Cass,North Rock Bluff,Retain Judge Funke,YES [NON],424
+Cass,North Rock Bluff,Retain Judge Funke,NO [NON],120
+Cass,South Rock Bluff,Retain Judge Funke,YES [NON],697
+Cass,South Rock Bluff,Retain Judge Funke,NO [NON],221
+Cass,West Rock Bluff,Retain Judge Funke,YES [NON],223
+Cass,West Rock Bluff,Retain Judge Funke,NO [NON],76
+Cass,North Plattsmouth,Retain Judge Funke,YES [NON],308
+Cass,North Plattsmouth,Retain Judge Funke,NO [NON],139
+Cass,South Plattsmouth,Retain Judge Funke,YES [NON],494
+Cass,South Plattsmouth,Retain Judge Funke,NO [NON],151
+Cass,Weeping Water 1st Ward,Retain Judge Funke,YES [NON],166
+Cass,Weeping Water 1st Ward,Retain Judge Funke,NO [NON],61
+Cass,Weeping Water 2nd Ward,Retain Judge Funke,YES [NON],169
+Cass,Weeping Water 2nd Ward,Retain Judge Funke,NO [NON],79
+Cass,1st Ward - 1st Precinct,Retain Judge Funke,YES [NON],236
+Cass,1st Ward - 1st Precinct,Retain Judge Funke,NO [NON],79
+Cass,1st Ward - 2nd Precinct,Retain Judge Funke,YES [NON],229
+Cass,1st Ward - 2nd Precinct,Retain Judge Funke,NO [NON],60
+Cass,2nd Ward - 1st Precinct,Retain Judge Funke,YES [NON],223
+Cass,2nd Ward - 1st Precinct,Retain Judge Funke,NO [NON],98
+Cass,2nd Ward - 2nd Precinct,Retain Judge Funke,YES [NON],232
+Cass,2nd Ward - 2nd Precinct,Retain Judge Funke,NO [NON],75
+Cass,3rd Ward - 1st Precinct,Retain Judge Funke,YES [NON],246
+Cass,3rd Ward - 1st Precinct,Retain Judge Funke,NO [NON],76
+Cass,3rd Ward - 2nd Precinct,Retain Judge Funke,YES [NON],195
+Cass,3rd Ward - 2nd Precinct,Retain Judge Funke,NO [NON],91
+Cass,4th Ward - 1st Precinct,Retain Judge Funke,YES [NON],167
+Cass,4th Ward - 1st Precinct,Retain Judge Funke,NO [NON],59
+Cass,4th Ward - 2nd Precinct,Retain Judge Funke,YES [NON],236
+Cass,4th Ward - 2nd Precinct,Retain Judge Funke,NO [NON],78
+Cass,Tipton,Retain Judge Stine,Yes [NON],676
+Cass,Tipton,Retain Judge Stine,No [NON],256
+Cass,McKelverly,Retain Judge Stine,Yes [NON],145
+Cass,McKelverly,Retain Judge Stine,No [NON],61
+Cass,Salt Creek,Retain Judge Stine,Yes [NON],274
+Cass,Salt Creek,Retain Judge Stine,No [NON],107
+Cass,Stove Creek,Retain Judge Stine,Yes [NON],321
+Cass,Stove Creek,Retain Judge Stine,No [NON],127
+Cass,Murdock,Retain Judge Stine,Yes [NON],226
+Cass,Murdock,Retain Judge Stine,No [NON],74
+Cass,South Bend,Retain Judge Stine,Yes [NON],353
+Cass,South Bend,Retain Judge Stine,No [NON],119
+Cass,Buccaneer Bay,Retain Judge Stine,Yes [NON],507
+Cass,Buccaneer Bay,Retain Judge Stine,No [NON],208
+Cass,Center,Retain Judge Stine,Yes [NON],167
+Cass,Center,Retain Judge Stine,No [NON],82
+Cass,East Louisville,Retain Judge Stine,Yes [NON],300
+Cass,East Louisville,Retain Judge Stine,No [NON],105
+Cass,West Louisville,Retain Judge Stine,Yes [NON],362
+Cass,West Louisville,Retain Judge Stine,No [NON],139
+Cass,Avoca,Retain Judge Stine,Yes [NON],169
+Cass,Avoca,Retain Judge Stine,No [NON],46
+Cass,Mount Pleasant,Retain Judge Stine,Yes [NON],88
+Cass,Mount Pleasant,Retain Judge Stine,No [NON],26
+Cass,Eight Mile Grove,Retain Judge Stine,Yes [NON],371
+Cass,Eight Mile Grove,Retain Judge Stine,No [NON],147
+Cass,Nehawka,Retain Judge Stine,Yes [NON],112
+Cass,Nehawka,Retain Judge Stine,No [NON],47
+Cass,Liberty,Retain Judge Stine,Yes [NON],221
+Cass,Liberty,Retain Judge Stine,No [NON],62
+Cass,North Rock Bluff,Retain Judge Stine,Yes [NON],393
+Cass,North Rock Bluff,Retain Judge Stine,No [NON],132
+Cass,South Rock Bluff,Retain Judge Stine,Yes [NON],694
+Cass,South Rock Bluff,Retain Judge Stine,No [NON],207
+Cass,West Rock Bluff,Retain Judge Stine,Yes [NON],210
+Cass,West Rock Bluff,Retain Judge Stine,No [NON],75
+Cass,North Plattsmouth,Retain Judge Stine,Yes [NON],295
+Cass,North Plattsmouth,Retain Judge Stine,No [NON],133
+Cass,South Plattsmouth,Retain Judge Stine,Yes [NON],433
+Cass,South Plattsmouth,Retain Judge Stine,No [NON],177
+Cass,Weeping Water 1st Ward,Retain Judge Stine,Yes [NON],168
+Cass,Weeping Water 1st Ward,Retain Judge Stine,No [NON],57
+Cass,Weeping Water 2nd Ward,Retain Judge Stine,Yes [NON],168
+Cass,Weeping Water 2nd Ward,Retain Judge Stine,No [NON],78
+Cass,1st Ward - 1st Precinct,Retain Judge Stine,Yes [NON],233
+Cass,1st Ward - 1st Precinct,Retain Judge Stine,No [NON],72
+Cass,1st Ward - 2nd Precinct,Retain Judge Stine,Yes [NON],218
+Cass,1st Ward - 2nd Precinct,Retain Judge Stine,No [NON],65
+Cass,2nd Ward - 1st Precinct,Retain Judge Stine,Yes [NON],217
+Cass,2nd Ward - 1st Precinct,Retain Judge Stine,No [NON],93
+Cass,2nd Ward - 2nd Precinct,Retain Judge Stine,Yes [NON],217
+Cass,2nd Ward - 2nd Precinct,Retain Judge Stine,No [NON],76
+Cass,3rd Ward - 1st Precinct,Retain Judge Stine,Yes [NON],250
+Cass,3rd Ward - 1st Precinct,Retain Judge Stine,No [NON],69
+Cass,3rd Ward - 2nd Precinct,Retain Judge Stine,Yes [NON],192
+Cass,3rd Ward - 2nd Precinct,Retain Judge Stine,No [NON],85
+Cass,4th Ward - 1st Precinct,Retain Judge Stine,Yes [NON],166
+Cass,4th Ward - 1st Precinct,Retain Judge Stine,No [NON],57
+Cass,4th Ward - 2nd Precinct,Retain Judge Stine,Yes [NON],233
+Cass,4th Ward - 2nd Precinct,Retain Judge Stine,No [NON],73
+Cass,Tipton,Retain Judge Block,Yes [NON],688
+Cass,Tipton,Retain Judge Block,No [NON],248
+Cass,McKelverly,Retain Judge Block,Yes [NON],145
+Cass,McKelverly,Retain Judge Block,No [NON],64
+Cass,Salt Creek,Retain Judge Block,Yes [NON],268
+Cass,Salt Creek,Retain Judge Block,No [NON],111
+Cass,Stove Creek,Retain Judge Block,Yes [NON],329
+Cass,Stove Creek,Retain Judge Block,No [NON],115
+Cass,Murdock,Retain Judge Block,Yes [NON],231
+Cass,Murdock,Retain Judge Block,No [NON],67
+Cass,South Bend,Retain Judge Block,Yes [NON],357
+Cass,South Bend,Retain Judge Block,No [NON],112
+Cass,Buccaneer Bay,Retain Judge Block,Yes [NON],516
+Cass,Buccaneer Bay,Retain Judge Block,No [NON],196
+Cass,Center,Retain Judge Block,Yes [NON],162
+Cass,Center,Retain Judge Block,No [NON],87
+Cass,East Louisville,Retain Judge Block,Yes [NON],296
+Cass,East Louisville,Retain Judge Block,No [NON],104
+Cass,West Louisville,Retain Judge Block,Yes [NON],360
+Cass,West Louisville,Retain Judge Block,No [NON],139
+Cass,Avoca,Retain Judge Block,Yes [NON],163
+Cass,Avoca,Retain Judge Block,No [NON],50
+Cass,Mount Pleasant,Retain Judge Block,Yes [NON],85
+Cass,Mount Pleasant,Retain Judge Block,No [NON],27
+Cass,Eight Mile Grove,Retain Judge Block,Yes [NON],371
+Cass,Eight Mile Grove,Retain Judge Block,No [NON],139
+Cass,Nehawka,Retain Judge Block,Yes [NON],110
+Cass,Nehawka,Retain Judge Block,No [NON],46
+Cass,Liberty,Retain Judge Block,Yes [NON],217
+Cass,Liberty,Retain Judge Block,No [NON],66
+Cass,North Rock Bluff,Retain Judge Block,Yes [NON],387
+Cass,North Rock Bluff,Retain Judge Block,No [NON],133
+Cass,South Rock Bluff,Retain Judge Block,Yes [NON],683
+Cass,South Rock Bluff,Retain Judge Block,No [NON],212
+Cass,West Rock Bluff,Retain Judge Block,Yes [NON],205
+Cass,West Rock Bluff,Retain Judge Block,No [NON],75
+Cass,North Plattsmouth,Retain Judge Block,Yes [NON],296
+Cass,North Plattsmouth,Retain Judge Block,No [NON],130
+Cass,South Plattsmouth,Retain Judge Block,Yes [NON],447
+Cass,South Plattsmouth,Retain Judge Block,No [NON],159
+Cass,Weeping Water 1st Ward,Retain Judge Block,Yes [NON],159
+Cass,Weeping Water 1st Ward,Retain Judge Block,No [NON],60
+Cass,Weeping Water 2nd Ward,Retain Judge Block,Yes [NON],172
+Cass,Weeping Water 2nd Ward,Retain Judge Block,No [NON],71
+Cass,1st Ward - 1st Precinct,Retain Judge Block,Yes [NON],232
+Cass,1st Ward - 1st Precinct,Retain Judge Block,No [NON],75
+Cass,1st Ward - 2nd Precinct,Retain Judge Block,Yes [NON],223
+Cass,1st Ward - 2nd Precinct,Retain Judge Block,No [NON],63
+Cass,2nd Ward - 1st Precinct,Retain Judge Block,Yes [NON],212
+Cass,2nd Ward - 1st Precinct,Retain Judge Block,No [NON],94
+Cass,2nd Ward - 2nd Precinct,Retain Judge Block,Yes [NON],226
+Cass,2nd Ward - 2nd Precinct,Retain Judge Block,No [NON],71
+Cass,3rd Ward - 1st Precinct,Retain Judge Block,Yes [NON],241
+Cass,3rd Ward - 1st Precinct,Retain Judge Block,No [NON],77
+Cass,3rd Ward - 2nd Precinct,Retain Judge Block,Yes [NON],188
+Cass,3rd Ward - 2nd Precinct,Retain Judge Block,No [NON],91
+Cass,4th Ward - 1st Precinct,Retain Judge Block,Yes [NON],154
+Cass,4th Ward - 1st Precinct,Retain Judge Block,No [NON],64
+Cass,4th Ward - 2nd Precinct,Retain Judge Block,Yes [NON],234
+Cass,4th Ward - 2nd Precinct,Retain Judge Block,No [NON],74
+Cass,Tipton,Retain Judge Martinez,Yes [NON],703
+Cass,Tipton,Retain Judge Martinez,No [NON],234
+Cass,McKelverly,Retain Judge Martinez,Yes [NON],149
+Cass,McKelverly,Retain Judge Martinez,No [NON],60
+Cass,Salt Creek,Retain Judge Martinez,Yes [NON],280
+Cass,Salt Creek,Retain Judge Martinez,No [NON],105
+Cass,Stove Creek,Retain Judge Martinez,Yes [NON],342
+Cass,Stove Creek,Retain Judge Martinez,No [NON],113
+Cass,Murdock,Retain Judge Martinez,Yes [NON],233
+Cass,Murdock,Retain Judge Martinez,No [NON],66
+Cass,South Bend,Retain Judge Martinez,Yes [NON],365
+Cass,South Bend,Retain Judge Martinez,No [NON],113
+Cass,Buccaneer Bay,Retain Judge Martinez,Yes [NON],542
+Cass,Buccaneer Bay,Retain Judge Martinez,No [NON],183
+Cass,Center,Retain Judge Martinez,Yes [NON],173
+Cass,Center,Retain Judge Martinez,No [NON],78
+Cass,East Louisville,Retain Judge Martinez,Yes [NON],309
+Cass,East Louisville,Retain Judge Martinez,No [NON],90
+Cass,West Louisville,Retain Judge Martinez,Yes [NON],359
+Cass,West Louisville,Retain Judge Martinez,No [NON],148
+Cass,Avoca,Retain Judge Martinez,Yes [NON],166
+Cass,Avoca,Retain Judge Martinez,No [NON],46
+Cass,Mount Pleasant,Retain Judge Martinez,Yes [NON],86
+Cass,Mount Pleasant,Retain Judge Martinez,No [NON],24
+Cass,Eight Mile Grove,Retain Judge Martinez,Yes [NON],379
+Cass,Eight Mile Grove,Retain Judge Martinez,No [NON],142
+Cass,Nehawka,Retain Judge Martinez,Yes [NON],113
+Cass,Nehawka,Retain Judge Martinez,No [NON],46
+Cass,Liberty,Retain Judge Martinez,Yes [NON],218
+Cass,Liberty,Retain Judge Martinez,No [NON],67
+Cass,North Rock Bluff,Retain Judge Martinez,Yes [NON],411
+Cass,North Rock Bluff,Retain Judge Martinez,No [NON],119
+Cass,South Rock Bluff,Retain Judge Martinez,Yes [NON],700
+Cass,South Rock Bluff,Retain Judge Martinez,No [NON],204
+Cass,West Rock Bluff,Retain Judge Martinez,Yes [NON],214
+Cass,West Rock Bluff,Retain Judge Martinez,No [NON],69
+Cass,North Plattsmouth,Retain Judge Martinez,Yes [NON],307
+Cass,North Plattsmouth,Retain Judge Martinez,No [NON],126
+Cass,South Plattsmouth,Retain Judge Martinez,Yes [NON],457
+Cass,South Plattsmouth,Retain Judge Martinez,No [NON],155
+Cass,Weeping Water 1st Ward,Retain Judge Martinez,Yes [NON],172
+Cass,Weeping Water 1st Ward,Retain Judge Martinez,No [NON],52
+Cass,Weeping Water 2nd Ward,Retain Judge Martinez,Yes [NON],169
+Cass,Weeping Water 2nd Ward,Retain Judge Martinez,No [NON],76
+Cass,1st Ward - 1st Precinct,Retain Judge Martinez,Yes [NON],234
+Cass,1st Ward - 1st Precinct,Retain Judge Martinez,No [NON],79
+Cass,1st Ward - 2nd Precinct,Retain Judge Martinez,Yes [NON],235
+Cass,1st Ward - 2nd Precinct,Retain Judge Martinez,No [NON],52
+Cass,2nd Ward - 1st Precinct,Retain Judge Martinez,Yes [NON],226
+Cass,2nd Ward - 1st Precinct,Retain Judge Martinez,No [NON],86
+Cass,2nd Ward - 2nd Precinct,Retain Judge Martinez,Yes [NON],226
+Cass,2nd Ward - 2nd Precinct,Retain Judge Martinez,No [NON],70
+Cass,3rd Ward - 1st Precinct,Retain Judge Martinez,Yes [NON],237
+Cass,3rd Ward - 1st Precinct,Retain Judge Martinez,No [NON],80
+Cass,3rd Ward - 2nd Precinct,Retain Judge Martinez,Yes [NON],206
+Cass,3rd Ward - 2nd Precinct,Retain Judge Martinez,No [NON],77
+Cass,4th Ward - 1st Precinct,Retain Judge Martinez,Yes [NON],169
+Cass,4th Ward - 1st Precinct,Retain Judge Martinez,No [NON],52
+Cass,4th Ward - 2nd Precinct,Retain Judge Martinez,Yes [NON],238
+Cass,4th Ward - 2nd Precinct,Retain Judge Martinez,No [NON],71
+Cass,Tipton,Retain Judge Smith,Yes [NON],686
+Cass,Tipton,Retain Judge Smith,No [NON],246
+Cass,McKelverly,Retain Judge Smith,Yes [NON],147
+Cass,McKelverly,Retain Judge Smith,No [NON],60
+Cass,Salt Creek,Retain Judge Smith,Yes [NON],274
+Cass,Salt Creek,Retain Judge Smith,No [NON],109
+Cass,Stove Creek,Retain Judge Smith,Yes [NON],326
+Cass,Stove Creek,Retain Judge Smith,No [NON],117
+Cass,Murdock,Retain Judge Smith,Yes [NON],229
+Cass,Murdock,Retain Judge Smith,No [NON],71
+Cass,South Bend,Retain Judge Smith,Yes [NON],361
+Cass,South Bend,Retain Judge Smith,No [NON],111
+Cass,Buccaneer Bay,Retain Judge Smith,Yes [NON],514
+Cass,Buccaneer Bay,Retain Judge Smith,No [NON],205
+Cass,Center,Retain Judge Smith,Yes [NON],170
+Cass,Center,Retain Judge Smith,No [NON],83
+Cass,East Louisville,Retain Judge Smith,Yes [NON],303
+Cass,East Louisville,Retain Judge Smith,No [NON],101
+Cass,West Louisville,Retain Judge Smith,Yes [NON],363
+Cass,West Louisville,Retain Judge Smith,No [NON],139
+Cass,Avoca,Retain Judge Smith,Yes [NON],160
+Cass,Avoca,Retain Judge Smith,No [NON],49
+Cass,Mount Pleasant,Retain Judge Smith,Yes [NON],89
+Cass,Mount Pleasant,Retain Judge Smith,No [NON],23
+Cass,Eight Mile Grove,Retain Judge Smith,Yes [NON],377
+Cass,Eight Mile Grove,Retain Judge Smith,No [NON],147
+Cass,Nehawka,Retain Judge Smith,Yes [NON],111
+Cass,Nehawka,Retain Judge Smith,No [NON],49
+Cass,Liberty,Retain Judge Smith,Yes [NON],227
+Cass,Liberty,Retain Judge Smith,No [NON],62
+Cass,North Rock Bluff,Retain Judge Smith,Yes [NON],393
+Cass,North Rock Bluff,Retain Judge Smith,No [NON],139
+Cass,South Rock Bluff,Retain Judge Smith,Yes [NON],691
+Cass,South Rock Bluff,Retain Judge Smith,No [NON],212
+Cass,West Rock Bluff,Retain Judge Smith,Yes [NON],204
+Cass,West Rock Bluff,Retain Judge Smith,No [NON],81
+Cass,North Plattsmouth,Retain Judge Smith,Yes [NON],312
+Cass,North Plattsmouth,Retain Judge Smith,No [NON],129
+Cass,South Plattsmouth,Retain Judge Smith,Yes [NON],453
+Cass,South Plattsmouth,Retain Judge Smith,No [NON],161
+Cass,Weeping Water 1st Ward,Retain Judge Smith,Yes [NON],158
+Cass,Weeping Water 1st Ward,Retain Judge Smith,No [NON],59
+Cass,Weeping Water 2nd Ward,Retain Judge Smith,Yes [NON],163
+Cass,Weeping Water 2nd Ward,Retain Judge Smith,No [NON],82
+Cass,1st Ward - 1st Precinct,Retain Judge Smith,Yes [NON],229
+Cass,1st Ward - 1st Precinct,Retain Judge Smith,No [NON],83
+Cass,1st Ward - 2nd Precinct,Retain Judge Smith,Yes [NON],220
+Cass,1st Ward - 2nd Precinct,Retain Judge Smith,No [NON],61
+Cass,2nd Ward - 1st Precinct,Retain Judge Smith,Yes [NON],223
+Cass,2nd Ward - 1st Precinct,Retain Judge Smith,No [NON],88
+Cass,2nd Ward - 2nd Precinct,Retain Judge Smith,Yes [NON],222
+Cass,2nd Ward - 2nd Precinct,Retain Judge Smith,No [NON],74
+Cass,3rd Ward - 1st Precinct,Retain Judge Smith,Yes [NON],242
+Cass,3rd Ward - 1st Precinct,Retain Judge Smith,No [NON],75
+Cass,3rd Ward - 2nd Precinct,Retain Judge Smith,Yes [NON],198
+Cass,3rd Ward - 2nd Precinct,Retain Judge Smith,No [NON],83
+Cass,4th Ward - 1st Precinct,Retain Judge Smith,Yes [NON],158
+Cass,4th Ward - 1st Precinct,Retain Judge Smith,No [NON],62
+Cass,4th Ward - 2nd Precinct,Retain Judge Smith,Yes [NON],239
+Cass,4th Ward - 2nd Precinct,Retain Judge Smith,No [NON],70
+Cass,Tipton,Retain Judge Thompson,Yes [NON],659
+Cass,Tipton,Retain Judge Thompson,No [NON],267
+Cass,McKelverly,Retain Judge Thompson,Yes [NON],148
+Cass,McKelverly,Retain Judge Thompson,No [NON],59
+Cass,Salt Creek,Retain Judge Thompson,Yes [NON],262
+Cass,Salt Creek,Retain Judge Thompson,No [NON],117
+Cass,Stove Creek,Retain Judge Thompson,Yes [NON],323
+Cass,Stove Creek,Retain Judge Thompson,No [NON],120
+Cass,Murdock,Retain Judge Thompson,Yes [NON],224
+Cass,Murdock,Retain Judge Thompson,No [NON],74
+Cass,South Bend,Retain Judge Thompson,Yes [NON],357
+Cass,South Bend,Retain Judge Thompson,No [NON],114
+Cass,Buccaneer Bay,Retain Judge Thompson,Yes [NON],530
+Cass,Buccaneer Bay,Retain Judge Thompson,No [NON],188
+Cass,Center,Retain Judge Thompson,Yes [NON],166
+Cass,Center,Retain Judge Thompson,No [NON],86
+Cass,East Louisville,Retain Judge Thompson,Yes [NON],298
+Cass,East Louisville,Retain Judge Thompson,No [NON],102
+Cass,West Louisville,Retain Judge Thompson,Yes [NON],357
+Cass,West Louisville,Retain Judge Thompson,No [NON],140
+Cass,Avoca,Retain Judge Thompson,Yes [NON],161
+Cass,Avoca,Retain Judge Thompson,No [NON],47
+Cass,Mount Pleasant,Retain Judge Thompson,Yes [NON],84
+Cass,Mount Pleasant,Retain Judge Thompson,No [NON],28
+Cass,Eight Mile Grove,Retain Judge Thompson,Yes [NON],365
+Cass,Eight Mile Grove,Retain Judge Thompson,No [NON],146
+Cass,Nehawka,Retain Judge Thompson,Yes [NON],113
+Cass,Nehawka,Retain Judge Thompson,No [NON],45
+Cass,Liberty,Retain Judge Thompson,Yes [NON],222
+Cass,Liberty,Retain Judge Thompson,No [NON],64
+Cass,North Rock Bluff,Retain Judge Thompson,Yes [NON],393
+Cass,North Rock Bluff,Retain Judge Thompson,No [NON],129
+Cass,South Rock Bluff,Retain Judge Thompson,Yes [NON],668
+Cass,South Rock Bluff,Retain Judge Thompson,No [NON],226
+Cass,West Rock Bluff,Retain Judge Thompson,Yes [NON],194
+Cass,West Rock Bluff,Retain Judge Thompson,No [NON],85
+Cass,North Plattsmouth,Retain Judge Thompson,Yes [NON],298
+Cass,North Plattsmouth,Retain Judge Thompson,No [NON],133
+Cass,South Plattsmouth,Retain Judge Thompson,Yes [NON],433
+Cass,South Plattsmouth,Retain Judge Thompson,No [NON],181
+Cass,Weeping Water 1st Ward,Retain Judge Thompson,Yes [NON],164
+Cass,Weeping Water 1st Ward,Retain Judge Thompson,No [NON],56
+Cass,Weeping Water 2nd Ward,Retain Judge Thompson,Yes [NON],165
+Cass,Weeping Water 2nd Ward,Retain Judge Thompson,No [NON],79
+Cass,1st Ward - 1st Precinct,Retain Judge Thompson,Yes [NON],232
+Cass,1st Ward - 1st Precinct,Retain Judge Thompson,No [NON],80
+Cass,1st Ward - 2nd Precinct,Retain Judge Thompson,Yes [NON],215
+Cass,1st Ward - 2nd Precinct,Retain Judge Thompson,No [NON],68
+Cass,2nd Ward - 1st Precinct,Retain Judge Thompson,Yes [NON],221
+Cass,2nd Ward - 1st Precinct,Retain Judge Thompson,No [NON],83
+Cass,2nd Ward - 2nd Precinct,Retain Judge Thompson,Yes [NON],216
+Cass,2nd Ward - 2nd Precinct,Retain Judge Thompson,No [NON],81
+Cass,3rd Ward - 1st Precinct,Retain Judge Thompson,Yes [NON],239
+Cass,3rd Ward - 1st Precinct,Retain Judge Thompson,No [NON],78
+Cass,3rd Ward - 2nd Precinct,Retain Judge Thompson,Yes [NON],192
+Cass,3rd Ward - 2nd Precinct,Retain Judge Thompson,No [NON],88
+Cass,4th Ward - 1st Precinct,Retain Judge Thompson,Yes [NON],158
+Cass,4th Ward - 1st Precinct,Retain Judge Thompson,No [NON],60
+Cass,4th Ward - 2nd Precinct,Retain Judge Thompson,Yes [NON],234
+Cass,4th Ward - 2nd Precinct,Retain Judge Thompson,No [NON],79
+Cass,Tipton,Retain Judge Freeman,Yes [NON],702
+Cass,Tipton,Retain Judge Freeman,No [NON],236
+Cass,McKelverly,Retain Judge Freeman,Yes [NON],150
+Cass,McKelverly,Retain Judge Freeman,No [NON],59
+Cass,Salt Creek,Retain Judge Freeman,Yes [NON],273
+Cass,Salt Creek,Retain Judge Freeman,No [NON],104
+Cass,Stove Creek,Retain Judge Freeman,Yes [NON],339
+Cass,Stove Creek,Retain Judge Freeman,No [NON],109
+Cass,Murdock,Retain Judge Freeman,Yes [NON],229
+Cass,Murdock,Retain Judge Freeman,No [NON],66
+Cass,South Bend,Retain Judge Freeman,Yes [NON],370
+Cass,South Bend,Retain Judge Freeman,No [NON],103
+Cass,Buccaneer Bay,Retain Judge Freeman,Yes [NON],541
+Cass,Buccaneer Bay,Retain Judge Freeman,No [NON],177
+Cass,Center,Retain Judge Freeman,Yes [NON],168
+Cass,Center,Retain Judge Freeman,No [NON],77
+Cass,East Louisville,Retain Judge Freeman,Yes [NON],309
+Cass,East Louisville,Retain Judge Freeman,No [NON],92
+Cass,West Louisville,Retain Judge Freeman,Yes [NON],360
+Cass,West Louisville,Retain Judge Freeman,No [NON],134
+Cass,Avoca,Retain Judge Freeman,Yes [NON],164
+Cass,Avoca,Retain Judge Freeman,No [NON],45
+Cass,Mount Pleasant,Retain Judge Freeman,Yes [NON],82
+Cass,Mount Pleasant,Retain Judge Freeman,No [NON],30
+Cass,Eight Mile Grove,Retain Judge Freeman,Yes [NON],377
+Cass,Eight Mile Grove,Retain Judge Freeman,No [NON],135
+Cass,Nehawka,Retain Judge Freeman,Yes [NON],112
+Cass,Nehawka,Retain Judge Freeman,No [NON],46
+Cass,Liberty,Retain Judge Freeman,Yes [NON],224
+Cass,Liberty,Retain Judge Freeman,No [NON],62
+Cass,North Rock Bluff,Retain Judge Freeman,Yes [NON],404
+Cass,North Rock Bluff,Retain Judge Freeman,No [NON],121
+Cass,South Rock Bluff,Retain Judge Freeman,Yes [NON],688
+Cass,South Rock Bluff,Retain Judge Freeman,No [NON],203
+Cass,West Rock Bluff,Retain Judge Freeman,Yes [NON],216
+Cass,West Rock Bluff,Retain Judge Freeman,No [NON],67
+Cass,North Plattsmouth,Retain Judge Freeman,Yes [NON],301
+Cass,North Plattsmouth,Retain Judge Freeman,No [NON],124
+Cass,South Plattsmouth,Retain Judge Freeman,Yes [NON],467
+Cass,South Plattsmouth,Retain Judge Freeman,No [NON],149
+Cass,Weeping Water 1st Ward,Retain Judge Freeman,Yes [NON],168
+Cass,Weeping Water 1st Ward,Retain Judge Freeman,No [NON],51
+Cass,Weeping Water 2nd Ward,Retain Judge Freeman,Yes [NON],172
+Cass,Weeping Water 2nd Ward,Retain Judge Freeman,No [NON],74
+Cass,1st Ward - 1st Precinct,Retain Judge Freeman,Yes [NON],241
+Cass,1st Ward - 1st Precinct,Retain Judge Freeman,No [NON],71
+Cass,1st Ward - 2nd Precinct,Retain Judge Freeman,Yes [NON],226
+Cass,1st Ward - 2nd Precinct,Retain Judge Freeman,No [NON],57
+Cass,2nd Ward - 1st Precinct,Retain Judge Freeman,Yes [NON],218
+Cass,2nd Ward - 1st Precinct,Retain Judge Freeman,No [NON],88
+Cass,2nd Ward - 2nd Precinct,Retain Judge Freeman,Yes [NON],230
+Cass,2nd Ward - 2nd Precinct,Retain Judge Freeman,No [NON],63
+Cass,3rd Ward - 1st Precinct,Retain Judge Freeman,Yes [NON],243
+Cass,3rd Ward - 1st Precinct,Retain Judge Freeman,No [NON],76
+Cass,3rd Ward - 2nd Precinct,Retain Judge Freeman,Yes [NON],200
+Cass,3rd Ward - 2nd Precinct,Retain Judge Freeman,No [NON],77
+Cass,4th Ward - 1st Precinct,Retain Judge Freeman,Yes [NON],162
+Cass,4th Ward - 1st Precinct,Retain Judge Freeman,No [NON],54
+Cass,4th Ward - 2nd Precinct,Retain Judge Freeman,Yes [NON],247
+Cass,4th Ward - 2nd Precinct,Retain Judge Freeman,No [NON],64
+Cass,Tipton,Retain Judge Hutton,Yes [NON],672
+Cass,Tipton,Retain Judge Hutton,No [NON],246
+Cass,McKelverly,Retain Judge Hutton,Yes [NON],148
+Cass,McKelverly,Retain Judge Hutton,No [NON],58
+Cass,Salt Creek,Retain Judge Hutton,Yes [NON],265
+Cass,Salt Creek,Retain Judge Hutton,No [NON],111
+Cass,Stove Creek,Retain Judge Hutton,Yes [NON],321
+Cass,Stove Creek,Retain Judge Hutton,No [NON],117
+Cass,Murdock,Retain Judge Hutton,Yes [NON],214
+Cass,Murdock,Retain Judge Hutton,No [NON],77
+Cass,South Bend,Retain Judge Hutton,Yes [NON],359
+Cass,South Bend,Retain Judge Hutton,No [NON],109
+Cass,Buccaneer Bay,Retain Judge Hutton,Yes [NON],521
+Cass,Buccaneer Bay,Retain Judge Hutton,No [NON],193
+Cass,Center,Retain Judge Hutton,Yes [NON],162
+Cass,Center,Retain Judge Hutton,No [NON],85
+Cass,East Louisville,Retain Judge Hutton,Yes [NON],306
+Cass,East Louisville,Retain Judge Hutton,No [NON],96
+Cass,West Louisville,Retain Judge Hutton,Yes [NON],355
+Cass,West Louisville,Retain Judge Hutton,No [NON],144
+Cass,Avoca,Retain Judge Hutton,Yes [NON],167
+Cass,Avoca,Retain Judge Hutton,No [NON],44
+Cass,Mount Pleasant,Retain Judge Hutton,Yes [NON],87
+Cass,Mount Pleasant,Retain Judge Hutton,No [NON],26
+Cass,Eight Mile Grove,Retain Judge Hutton,Yes [NON],370
+Cass,Eight Mile Grove,Retain Judge Hutton,No [NON],138
+Cass,Nehawka,Retain Judge Hutton,Yes [NON],111
+Cass,Nehawka,Retain Judge Hutton,No [NON],49
+Cass,Liberty,Retain Judge Hutton,Yes [NON],225
+Cass,Liberty,Retain Judge Hutton,No [NON],64
+Cass,North Rock Bluff,Retain Judge Hutton,Yes [NON],398
+Cass,North Rock Bluff,Retain Judge Hutton,No [NON],128
+Cass,South Rock Bluff,Retain Judge Hutton,Yes [NON],685
+Cass,South Rock Bluff,Retain Judge Hutton,No [NON],209
+Cass,West Rock Bluff,Retain Judge Hutton,Yes [NON],207
+Cass,West Rock Bluff,Retain Judge Hutton,No [NON],70
+Cass,North Plattsmouth,Retain Judge Hutton,Yes [NON],287
+Cass,North Plattsmouth,Retain Judge Hutton,No [NON],132
+Cass,South Plattsmouth,Retain Judge Hutton,Yes [NON],427
+Cass,South Plattsmouth,Retain Judge Hutton,No [NON],174
+Cass,Weeping Water 1st Ward,Retain Judge Hutton,Yes [NON],166
+Cass,Weeping Water 1st Ward,Retain Judge Hutton,No [NON],54
+Cass,Weeping Water 2nd Ward,Retain Judge Hutton,Yes [NON],170
+Cass,Weeping Water 2nd Ward,Retain Judge Hutton,No [NON],75
+Cass,1st Ward - 1st Precinct,Retain Judge Hutton,Yes [NON],239
+Cass,1st Ward - 1st Precinct,Retain Judge Hutton,No [NON],71
+Cass,1st Ward - 2nd Precinct,Retain Judge Hutton,Yes [NON],212
+Cass,1st Ward - 2nd Precinct,Retain Judge Hutton,No [NON],72
+Cass,2nd Ward - 1st Precinct,Retain Judge Hutton,Yes [NON],223
+Cass,2nd Ward - 1st Precinct,Retain Judge Hutton,No [NON],86
+Cass,2nd Ward - 2nd Precinct,Retain Judge Hutton,Yes [NON],220
+Cass,2nd Ward - 2nd Precinct,Retain Judge Hutton,No [NON],75
+Cass,3rd Ward - 1st Precinct,Retain Judge Hutton,Yes [NON],238
+Cass,3rd Ward - 1st Precinct,Retain Judge Hutton,No [NON],73
+Cass,3rd Ward - 2nd Precinct,Retain Judge Hutton,Yes [NON],192
+Cass,3rd Ward - 2nd Precinct,Retain Judge Hutton,No [NON],84
+Cass,4th Ward - 1st Precinct,Retain Judge Hutton,Yes [NON],159
+Cass,4th Ward - 1st Precinct,Retain Judge Hutton,No [NON],58
+Cass,4th Ward - 2nd Precinct,Retain Judge Hutton,Yes [NON],240
+Cass,4th Ward - 2nd Precinct,Retain Judge Hutton,No [NON],70
+Cass,Tipton,SE Comm College Dist 2,Kathy Boellstorff [NON],492
+Cass,Tipton,SE Comm College Dist 2,Chad Aldrich [NON],372
+Cass,Tipton,SE Comm College Dist 2,Write-in [NON],8
+Cass,McKelverly,SE Comm College Dist 2,Kathy Boellstorff [NON],106
+Cass,McKelverly,SE Comm College Dist 2,Chad Aldrich [NON],89
+Cass,McKelverly,SE Comm College Dist 2,Write-in [NON],1
+Cass,Salt Creek,SE Comm College Dist 2,Kathy Boellstorff [NON],179
+Cass,Salt Creek,SE Comm College Dist 2,Chad Aldrich [NON],165
+Cass,Salt Creek,SE Comm College Dist 2,Write-in [NON],0
+Cass,Stove Creek,SE Comm College Dist 2,Kathy Boellstorff [NON],198
+Cass,Stove Creek,SE Comm College Dist 2,Chad Aldrich [NON],239
+Cass,Stove Creek,SE Comm College Dist 2,Write-in [NON],2
+Cass,Murdock,SE Comm College Dist 2,Kathy Boellstorff [NON],158
+Cass,Murdock,SE Comm College Dist 2,Chad Aldrich [NON],121
+Cass,Murdock,SE Comm College Dist 2,Write-in [NON],0
+Cass,South Bend,SE Comm College Dist 2,Kathy Boellstorff [NON],223
+Cass,South Bend,SE Comm College Dist 2,Chad Aldrich [NON],187
+Cass,South Bend,SE Comm College Dist 2,Write-in [NON],0
+Cass,Buccaneer Bay,SE Comm College Dist 2,Kathy Boellstorff [NON],372
+Cass,Buccaneer Bay,SE Comm College Dist 2,Chad Aldrich [NON],274
+Cass,Buccaneer Bay,SE Comm College Dist 2,Write-in [NON],7
+Cass,Center,SE Comm College Dist 2,Kathy Boellstorff [NON],103
+Cass,Center,SE Comm College Dist 2,Chad Aldrich [NON],115
+Cass,Center,SE Comm College Dist 2,Write-in [NON],3
+Cass,East Louisville,SE Comm College Dist 2,Kathy Boellstorff [NON],189
+Cass,East Louisville,SE Comm College Dist 2,Chad Aldrich [NON],143
+Cass,East Louisville,SE Comm College Dist 2,Write-in [NON],3
+Cass,West Louisville,SE Comm College Dist 2,Kathy Boellstorff [NON],203
+Cass,West Louisville,SE Comm College Dist 2,Chad Aldrich [NON],225
+Cass,West Louisville,SE Comm College Dist 2,Write-in [NON],2
+Cass,Avoca,SE Comm College Dist 2,Kathy Boellstorff [NON],113
+Cass,Avoca,SE Comm College Dist 2,Chad Aldrich [NON],75
+Cass,Avoca,SE Comm College Dist 2,Write-in [NON],1
+Cass,Mount Pleasant,SE Comm College Dist 2,Kathy Boellstorff [NON],47
+Cass,Mount Pleasant,SE Comm College Dist 2,Chad Aldrich [NON],52
+Cass,Mount Pleasant,SE Comm College Dist 2,Write-in [NON],1
+Cass,Eight Mile Grove,SE Comm College Dist 2,Kathy Boellstorff [NON],258
+Cass,Eight Mile Grove,SE Comm College Dist 2,Chad Aldrich [NON],195
+Cass,Eight Mile Grove,SE Comm College Dist 2,Write-in [NON],2
+Cass,Nehawka,SE Comm College Dist 2,Kathy Boellstorff [NON],73
+Cass,Nehawka,SE Comm College Dist 2,Chad Aldrich [NON],68
+Cass,Nehawka,SE Comm College Dist 2,Write-in [NON],2
+Cass,Liberty,SE Comm College Dist 2,Kathy Boellstorff [NON],147
+Cass,Liberty,SE Comm College Dist 2,Chad Aldrich [NON],109
+Cass,Liberty,SE Comm College Dist 2,Write-in [NON],0
+Cass,North Rock Bluff,SE Comm College Dist 2,Kathy Boellstorff [NON],241
+Cass,North Rock Bluff,SE Comm College Dist 2,Chad Aldrich [NON],225
+Cass,North Rock Bluff,SE Comm College Dist 2,Write-in [NON],3
+Cass,South Rock Bluff,SE Comm College Dist 2,Kathy Boellstorff [NON],421
+Cass,South Rock Bluff,SE Comm College Dist 2,Chad Aldrich [NON],372
+Cass,South Rock Bluff,SE Comm College Dist 2,Write-in [NON],4
+Cass,West Rock Bluff,SE Comm College Dist 2,Kathy Boellstorff [NON],125
+Cass,West Rock Bluff,SE Comm College Dist 2,Chad Aldrich [NON],112
+Cass,West Rock Bluff,SE Comm College Dist 2,Write-in [NON],1
+Cass,North Plattsmouth,SE Comm College Dist 2,Kathy Boellstorff [NON],233
+Cass,North Plattsmouth,SE Comm College Dist 2,Chad Aldrich [NON],147
+Cass,North Plattsmouth,SE Comm College Dist 2,Write-in [NON],2
+Cass,South Plattsmouth,SE Comm College Dist 2,Kathy Boellstorff [NON],275
+Cass,South Plattsmouth,SE Comm College Dist 2,Chad Aldrich [NON],252
+Cass,South Plattsmouth,SE Comm College Dist 2,Write-in [NON],2
+Cass,Weeping Water 1st Ward,SE Comm College Dist 2,Kathy Boellstorff [NON],120
+Cass,Weeping Water 1st Ward,SE Comm College Dist 2,Chad Aldrich [NON],80
+Cass,Weeping Water 1st Ward,SE Comm College Dist 2,Write-in [NON],0
+Cass,Weeping Water 2nd Ward,SE Comm College Dist 2,Kathy Boellstorff [NON],130
+Cass,Weeping Water 2nd Ward,SE Comm College Dist 2,Chad Aldrich [NON],98
+Cass,Weeping Water 2nd Ward,SE Comm College Dist 2,Write-in [NON],1
+Cass,1st Ward - 1st Precinct,SE Comm College Dist 2,Kathy Boellstorff [NON],163
+Cass,1st Ward - 1st Precinct,SE Comm College Dist 2,Chad Aldrich [NON],112
+Cass,1st Ward - 1st Precinct,SE Comm College Dist 2,Write-in [NON],1
+Cass,1st Ward - 2nd Precinct,SE Comm College Dist 2,Kathy Boellstorff [NON],138
+Cass,1st Ward - 2nd Precinct,SE Comm College Dist 2,Chad Aldrich [NON],113
+Cass,1st Ward - 2nd Precinct,SE Comm College Dist 2,Write-in [NON],2
+Cass,2nd Ward - 1st Precinct,SE Comm College Dist 2,Kathy Boellstorff [NON],160
+Cass,2nd Ward - 1st Precinct,SE Comm College Dist 2,Chad Aldrich [NON],108
+Cass,2nd Ward - 1st Precinct,SE Comm College Dist 2,Write-in [NON],5
+Cass,2nd Ward - 2nd Precinct,SE Comm College Dist 2,Kathy Boellstorff [NON],137
+Cass,2nd Ward - 2nd Precinct,SE Comm College Dist 2,Chad Aldrich [NON],125
+Cass,2nd Ward - 2nd Precinct,SE Comm College Dist 2,Write-in [NON],2
+Cass,3rd Ward - 1st Precinct,SE Comm College Dist 2,Kathy Boellstorff [NON],170
+Cass,3rd Ward - 1st Precinct,SE Comm College Dist 2,Chad Aldrich [NON],125
+Cass,3rd Ward - 1st Precinct,SE Comm College Dist 2,Write-in [NON],1
+Cass,3rd Ward - 2nd Precinct,SE Comm College Dist 2,Kathy Boellstorff [NON],143
+Cass,3rd Ward - 2nd Precinct,SE Comm College Dist 2,Chad Aldrich [NON],121
+Cass,3rd Ward - 2nd Precinct,SE Comm College Dist 2,Write-in [NON],3
+Cass,4th Ward - 1st Precinct,SE Comm College Dist 2,Kathy Boellstorff [NON],111
+Cass,4th Ward - 1st Precinct,SE Comm College Dist 2,Chad Aldrich [NON],78
+Cass,4th Ward - 1st Precinct,SE Comm College Dist 2,Write-in [NON],2
+Cass,4th Ward - 2nd Precinct,SE Comm College Dist 2,Kathy Boellstorff [NON],139
+Cass,4th Ward - 2nd Precinct,SE Comm College Dist 2,Chad Aldrich [NON],153
+Cass,4th Ward - 2nd Precinct,SE Comm College Dist 2,Write-in [NON],2
+Cass,Tipton,SE Comm College At Large,Timothy R. Cerveny [NON],422
+Cass,Tipton,SE Comm College At Large,Neal Stenberg [NON],385
+Cass,Tipton,SE Comm College At Large,Write-in [NON],14
+Cass,McKelverly,SE Comm College At Large,Timothy R. Cerveny [NON],77
+Cass,McKelverly,SE Comm College At Large,Neal Stenberg [NON],105
+Cass,McKelverly,SE Comm College At Large,Write-in [NON],2
+Cass,Salt Creek,SE Comm College At Large,Timothy R. Cerveny [NON],163
+Cass,Salt Creek,SE Comm College At Large,Neal Stenberg [NON],155
+Cass,Salt Creek,SE Comm College At Large,Write-in [NON],1
+Cass,Stove Creek,SE Comm College At Large,Timothy R. Cerveny [NON],183
+Cass,Stove Creek,SE Comm College At Large,Neal Stenberg [NON],224
+Cass,Stove Creek,SE Comm College At Large,Write-in [NON],4
+Cass,Murdock,SE Comm College At Large,Timothy R. Cerveny [NON],140
+Cass,Murdock,SE Comm College At Large,Neal Stenberg [NON],122
+Cass,Murdock,SE Comm College At Large,Write-in [NON],2
+Cass,South Bend,SE Comm College At Large,Timothy R. Cerveny [NON],196
+Cass,South Bend,SE Comm College At Large,Neal Stenberg [NON],195
+Cass,South Bend,SE Comm College At Large,Write-in [NON],1
+Cass,Buccaneer Bay,SE Comm College At Large,Timothy R. Cerveny [NON],313
+Cass,Buccaneer Bay,SE Comm College At Large,Neal Stenberg [NON],285
+Cass,Buccaneer Bay,SE Comm College At Large,Write-in [NON],6
+Cass,Center,SE Comm College At Large,Timothy R. Cerveny [NON],76
+Cass,Center,SE Comm College At Large,Neal Stenberg [NON],125
+Cass,Center,SE Comm College At Large,Write-in [NON],3
+Cass,East Louisville,SE Comm College At Large,Timothy R. Cerveny [NON],186
+Cass,East Louisville,SE Comm College At Large,Neal Stenberg [NON],133
+Cass,East Louisville,SE Comm College At Large,Write-in [NON],1
+Cass,West Louisville,SE Comm College At Large,Timothy R. Cerveny [NON],172
+Cass,West Louisville,SE Comm College At Large,Neal Stenberg [NON],228
+Cass,West Louisville,SE Comm College At Large,Write-in [NON],3
+Cass,Avoca,SE Comm College At Large,Timothy R. Cerveny [NON],83
+Cass,Avoca,SE Comm College At Large,Neal Stenberg [NON],91
+Cass,Avoca,SE Comm College At Large,Write-in [NON],1
+Cass,Mount Pleasant,SE Comm College At Large,Timothy R. Cerveny [NON],32
+Cass,Mount Pleasant,SE Comm College At Large,Neal Stenberg [NON],64
+Cass,Mount Pleasant,SE Comm College At Large,Write-in [NON],1
+Cass,Eight Mile Grove,SE Comm College At Large,Timothy R. Cerveny [NON],227
+Cass,Eight Mile Grove,SE Comm College At Large,Neal Stenberg [NON],215
+Cass,Eight Mile Grove,SE Comm College At Large,Write-in [NON],1
+Cass,Nehawka,SE Comm College At Large,Timothy R. Cerveny [NON],42
+Cass,Nehawka,SE Comm College At Large,Neal Stenberg [NON],87
+Cass,Nehawka,SE Comm College At Large,Write-in [NON],2
+Cass,Liberty,SE Comm College At Large,Timothy R. Cerveny [NON],117
+Cass,Liberty,SE Comm College At Large,Neal Stenberg [NON],122
+Cass,Liberty,SE Comm College At Large,Write-in [NON],2
+Cass,North Rock Bluff,SE Comm College At Large,Timothy R. Cerveny [NON],210
+Cass,North Rock Bluff,SE Comm College At Large,Neal Stenberg [NON],242
+Cass,North Rock Bluff,SE Comm College At Large,Write-in [NON],3
+Cass,South Rock Bluff,SE Comm College At Large,Timothy R. Cerveny [NON],393
+Cass,South Rock Bluff,SE Comm College At Large,Neal Stenberg [NON],361
+Cass,South Rock Bluff,SE Comm College At Large,Write-in [NON],7
+Cass,West Rock Bluff,SE Comm College At Large,Timothy R. Cerveny [NON],93
+Cass,West Rock Bluff,SE Comm College At Large,Neal Stenberg [NON],141
+Cass,West Rock Bluff,SE Comm College At Large,Write-in [NON],1
+Cass,North Plattsmouth,SE Comm College At Large,Timothy R. Cerveny [NON],191
+Cass,North Plattsmouth,SE Comm College At Large,Neal Stenberg [NON],164
+Cass,North Plattsmouth,SE Comm College At Large,Write-in [NON],2
+Cass,South Plattsmouth,SE Comm College At Large,Timothy R. Cerveny [NON],223
+Cass,South Plattsmouth,SE Comm College At Large,Neal Stenberg [NON],270
+Cass,South Plattsmouth,SE Comm College At Large,Write-in [NON],3
+Cass,Weeping Water 1st Ward,SE Comm College At Large,Timothy R. Cerveny [NON],84
+Cass,Weeping Water 1st Ward,SE Comm College At Large,Neal Stenberg [NON],93
+Cass,Weeping Water 1st Ward,SE Comm College At Large,Write-in [NON],1
+Cass,Weeping Water 2nd Ward,SE Comm College At Large,Timothy R. Cerveny [NON],79
+Cass,Weeping Water 2nd Ward,SE Comm College At Large,Neal Stenberg [NON],130
+Cass,Weeping Water 2nd Ward,SE Comm College At Large,Write-in [NON],3
+Cass,1st Ward - 1st Precinct,SE Comm College At Large,Timothy R. Cerveny [NON],125
+Cass,1st Ward - 1st Precinct,SE Comm College At Large,Neal Stenberg [NON],136
+Cass,1st Ward - 1st Precinct,SE Comm College At Large,Write-in [NON],2
+Cass,1st Ward - 2nd Precinct,SE Comm College At Large,Timothy R. Cerveny [NON],109
+Cass,1st Ward - 2nd Precinct,SE Comm College At Large,Neal Stenberg [NON],136
+Cass,1st Ward - 2nd Precinct,SE Comm College At Large,Write-in [NON],2
+Cass,2nd Ward - 1st Precinct,SE Comm College At Large,Timothy R. Cerveny [NON],135
+Cass,2nd Ward - 1st Precinct,SE Comm College At Large,Neal Stenberg [NON],119
+Cass,2nd Ward - 1st Precinct,SE Comm College At Large,Write-in [NON],5
+Cass,2nd Ward - 2nd Precinct,SE Comm College At Large,Timothy R. Cerveny [NON],117
+Cass,2nd Ward - 2nd Precinct,SE Comm College At Large,Neal Stenberg [NON],142
+Cass,2nd Ward - 2nd Precinct,SE Comm College At Large,Write-in [NON],1
+Cass,3rd Ward - 1st Precinct,SE Comm College At Large,Timothy R. Cerveny [NON],148
+Cass,3rd Ward - 1st Precinct,SE Comm College At Large,Neal Stenberg [NON],133
+Cass,3rd Ward - 1st Precinct,SE Comm College At Large,Write-in [NON],2
+Cass,3rd Ward - 2nd Precinct,SE Comm College At Large,Timothy R. Cerveny [NON],101
+Cass,3rd Ward - 2nd Precinct,SE Comm College At Large,Neal Stenberg [NON],152
+Cass,3rd Ward - 2nd Precinct,SE Comm College At Large,Write-in [NON],5
+Cass,4th Ward - 1st Precinct,SE Comm College At Large,Timothy R. Cerveny [NON],92
+Cass,4th Ward - 1st Precinct,SE Comm College At Large,Neal Stenberg [NON],91
+Cass,4th Ward - 1st Precinct,SE Comm College At Large,Write-in [NON],2
+Cass,4th Ward - 2nd Precinct,SE Comm College At Large,Timothy R. Cerveny [NON],126
+Cass,4th Ward - 2nd Precinct,SE Comm College At Large,Neal Stenberg [NON],153
+Cass,4th Ward - 2nd Precinct,SE Comm College At Large,Write-in [NON],1
+Cass,Tipton,Lower Platte South NRD SubD 2,Ron Nolte [NON],563
+Cass,Tipton,Lower Platte South NRD SubD 2,Write-in [NON],9
+Cass,McKelverly,Lower Platte South NRD SubD 2,Ron Nolte [NON],189
+Cass,McKelverly,Lower Platte South NRD SubD 2,Write-in [NON],1
+Cass,Salt Creek,Lower Platte South NRD SubD 2,Ron Nolte [NON],328
+Cass,Salt Creek,Lower Platte South NRD SubD 2,Write-in [NON],3
+Cass,Stove Creek,Lower Platte South NRD SubD 2,Ron Nolte [NON],420
+Cass,Stove Creek,Lower Platte South NRD SubD 2,Write-in [NON],10
+Cass,Murdock,Lower Platte South NRD SubD 2,Ron Nolte [NON],299
+Cass,Murdock,Lower Platte South NRD SubD 2,Write-in [NON],2
+Cass,South Bend,Lower Platte South NRD SubD 2,Ron Nolte [NON],421
+Cass,South Bend,Lower Platte South NRD SubD 2,Write-in [NON],4
+Cass,Buccaneer Bay,Lower Platte South NRD SubD 2,Ron Nolte [NON],650
+Cass,Buccaneer Bay,Lower Platte South NRD SubD 2,Write-in [NON],16
+Cass,Center,Lower Platte South NRD SubD 2,Ron Nolte [NON],235
+Cass,Center,Lower Platte South NRD SubD 2,Write-in [NON],4
+Cass,East Louisville,Lower Platte South NRD SubD 2,Ron Nolte [NON],366
+Cass,East Louisville,Lower Platte South NRD SubD 2,Write-in [NON],5
+Cass,West Louisville,Lower Platte South NRD SubD 2,Ron Nolte [NON],463
+Cass,West Louisville,Lower Platte South NRD SubD 2,Write-in [NON],4
+Cass,Avoca,Lower Platte South NRD SubD 2,Ron Nolte [NON],205
+Cass,Avoca,Lower Platte South NRD SubD 2,Write-in [NON],4
+Cass,Mount Pleasant,Lower Platte South NRD SubD 2,Ron Nolte [NON],126
+Cass,Mount Pleasant,Lower Platte South NRD SubD 2,Write-in [NON],0
+Cass,Eight Mile Grove,Lower Platte South NRD SubD 2,Ron Nolte [NON],479
+Cass,Eight Mile Grove,Lower Platte South NRD SubD 2,Write-in [NON],6
+Cass,Nehawka,Lower Platte South NRD SubD 2,Ron Nolte [NON],156
+Cass,Nehawka,Lower Platte South NRD SubD 2,Write-in [NON],8
+Cass,Liberty,Lower Platte South NRD SubD 2,Ron Nolte [NON],269
+Cass,Liberty,Lower Platte South NRD SubD 2,Write-in [NON],8
+Cass,North Rock Bluff,Lower Platte South NRD SubD 2,Ron Nolte [NON],485
+Cass,North Rock Bluff,Lower Platte South NRD SubD 2,Write-in [NON],14
+Cass,South Rock Bluff,Lower Platte South NRD SubD 2,Ron Nolte [NON],823
+Cass,South Rock Bluff,Lower Platte South NRD SubD 2,Write-in [NON],17
+Cass,West Rock Bluff,Lower Platte South NRD SubD 2,Ron Nolte [NON],274
+Cass,West Rock Bluff,Lower Platte South NRD SubD 2,Write-in [NON],5
+Cass,North Plattsmouth,Lower Platte South NRD SubD 2,Ron Nolte [NON],379
+Cass,North Plattsmouth,Lower Platte South NRD SubD 2,Write-in [NON],8
+Cass,South Plattsmouth,Lower Platte South NRD SubD 2,Ron Nolte [NON],558
+Cass,South Plattsmouth,Lower Platte South NRD SubD 2,Write-in [NON],12
+Cass,Weeping Water 1st Ward,Lower Platte South NRD SubD 2,Ron Nolte [NON],212
+Cass,Weeping Water 1st Ward,Lower Platte South NRD SubD 2,Write-in [NON],0
+Cass,Weeping Water 2nd Ward,Lower Platte South NRD SubD 2,Ron Nolte [NON],244
+Cass,Weeping Water 2nd Ward,Lower Platte South NRD SubD 2,Write-in [NON],2
+Cass,1st Ward - 1st Precinct,Lower Platte South NRD SubD 2,Ron Nolte [NON],271
+Cass,1st Ward - 1st Precinct,Lower Platte South NRD SubD 2,Write-in [NON],5
+Cass,1st Ward - 2nd Precinct,Lower Platte South NRD SubD 2,Ron Nolte [NON],266
+Cass,1st Ward - 2nd Precinct,Lower Platte South NRD SubD 2,Write-in [NON],8
+Cass,2nd Ward - 1st Precinct,Lower Platte South NRD SubD 2,Ron Nolte [NON],273
+Cass,2nd Ward - 1st Precinct,Lower Platte South NRD SubD 2,Write-in [NON],13
+Cass,2nd Ward - 2nd Precinct,Lower Platte South NRD SubD 2,Ron Nolte [NON],263
+Cass,2nd Ward - 2nd Precinct,Lower Platte South NRD SubD 2,Write-in [NON],7
+Cass,3rd Ward - 1st Precinct,Lower Platte South NRD SubD 2,Ron Nolte [NON],288
+Cass,3rd Ward - 1st Precinct,Lower Platte South NRD SubD 2,Write-in [NON],5
+Cass,3rd Ward - 2nd Precinct,Lower Platte South NRD SubD 2,Ron Nolte [NON],259
+Cass,3rd Ward - 2nd Precinct,Lower Platte South NRD SubD 2,Write-in [NON],7
+Cass,4th Ward - 1st Precinct,Lower Platte South NRD SubD 2,Ron Nolte [NON],191
+Cass,4th Ward - 1st Precinct,Lower Platte South NRD SubD 2,Write-in [NON],4
+Cass,4th Ward - 2nd Precinct,Lower Platte South NRD SubD 2,Ron Nolte [NON],285
+Cass,4th Ward - 2nd Precinct,Lower Platte South NRD SubD 2,Write-in [NON],6
+Cass,Tipton,Nemaha NRD SubD2,Michael L. McDonald [NON],284
+Cass,Tipton,Nemaha NRD SubD2,Write-in [NON],4
+Cass,Stove Creek,Nemaha NRD SubD 3,Orval Gigstad [NON],28
+Cass,Stove Creek,Nemaha NRD SubD 3,Write-in [NON],0
+Cass,Avoca,Nemaha NRD SubD 3,Orval Gigstad [NON],16
+Cass,Avoca,Nemaha NRD SubD 3,Write-in [NON],0
+Cass,Weeping Water 2nd Ward,Nemaha NRD SubD 3,Orval Gigstad [NON],4
+Cass,Weeping Water 2nd Ward,Nemaha NRD SubD 3,Write-in [NON],0
+Cass,Nehawka,NPPD Subdivision 1,Mary A. Harding [NON],48
+Cass,Nehawka,NPPD Subdivision 1,Todd R. Calfee [NON],16
+Cass,Nehawka,NPPD Subdivision 1,Write-in [NON],1
+Cass,Liberty,NPPD Subdivision 1,Mary A. Harding [NON],35
+Cass,Liberty,NPPD Subdivision 1,Todd R. Calfee [NON],47
+Cass,Liberty,NPPD Subdivision 1,Write-in [NON],1
+Cass,West Rock Bluff,NPPD Subdivision 1,Mary A. Harding [NON],123
+Cass,West Rock Bluff,NPPD Subdivision 1,Todd R. Calfee [NON],64
+Cass,West Rock Bluff,NPPD Subdivision 1,Write-in [NON],0
+Cass,1st Ward - 1st Precinct,NPPD Subdivision 1,Mary A. Harding [NON],188
+Cass,1st Ward - 1st Precinct,NPPD Subdivision 1,Todd R. Calfee [NON],111
+Cass,1st Ward - 1st Precinct,NPPD Subdivision 1,Write-in [NON],1
+Cass,1st Ward - 2nd Precinct,NPPD Subdivision 1,Mary A. Harding [NON],178
+Cass,1st Ward - 2nd Precinct,NPPD Subdivision 1,Todd R. Calfee [NON],104
+Cass,1st Ward - 2nd Precinct,NPPD Subdivision 1,Write-in [NON],2
+Cass,2nd Ward - 1st Precinct,NPPD Subdivision 1,Mary A. Harding [NON],197
+Cass,2nd Ward - 1st Precinct,NPPD Subdivision 1,Todd R. Calfee [NON],121
+Cass,2nd Ward - 1st Precinct,NPPD Subdivision 1,Write-in [NON],5
+Cass,2nd Ward - 2nd Precinct,NPPD Subdivision 1,Mary A. Harding [NON],206
+Cass,2nd Ward - 2nd Precinct,NPPD Subdivision 1,Todd R. Calfee [NON],84
+Cass,2nd Ward - 2nd Precinct,NPPD Subdivision 1,Write-in [NON],0
+Cass,3rd Ward - 1st Precinct,NPPD Subdivision 1,Mary A. Harding [NON],197
+Cass,3rd Ward - 1st Precinct,NPPD Subdivision 1,Todd R. Calfee [NON],116
+Cass,3rd Ward - 1st Precinct,NPPD Subdivision 1,Write-in [NON],1
+Cass,3rd Ward - 2nd Precinct,NPPD Subdivision 1,Mary A. Harding [NON],198
+Cass,3rd Ward - 2nd Precinct,NPPD Subdivision 1,Todd R. Calfee [NON],86
+Cass,3rd Ward - 2nd Precinct,NPPD Subdivision 1,Write-in [NON],3
+Cass,4th Ward - 1st Precinct,NPPD Subdivision 1,Mary A. Harding [NON],130
+Cass,4th Ward - 1st Precinct,NPPD Subdivision 1,Todd R. Calfee [NON],87
+Cass,4th Ward - 1st Precinct,NPPD Subdivision 1,Write-in [NON],2
+Cass,4th Ward - 2nd Precinct,NPPD Subdivision 1,Mary A. Harding [NON],213
+Cass,4th Ward - 2nd Precinct,NPPD Subdivision 1,Todd R. Calfee [NON],101
+Cass,4th Ward - 2nd Precinct,NPPD Subdivision 1,Write-in [NON],1
+Cass,McKelverly,ESU 2 Dist 4 Board Member,George J. Robertson [NON],8
+Cass,McKelverly,ESU 2 Dist 4 Board Member,Write-in [NON],0
+Cass,Salt Creek,ESU 2 Dist 4 Board Member,George J. Robertson [NON],302
+Cass,Salt Creek,ESU 2 Dist 4 Board Member,Write-in [NON],2
+Cass,South Bend,ESU 2 Dist 4 Board Member,George J. Robertson [NON],238
+Cass,South Bend,ESU 2 Dist 4 Board Member,Write-in [NON],1
+Cass,Nehawka,ESU 4 Dist 8 Board Member,Susan LeGrand [NON],2
+Cass,Nehawka,ESU 4 Dist 8 Board Member,Write-in [NON],0
+Cass,Liberty,ESU 4 Dist 8 Board Member,Susan LeGrand [NON],140
+Cass,Liberty,ESU 4 Dist 8 Board Member,Write-in [NON],1
+Cass,Tipton,Cass County Weed Board,Michelle Group [NON],584
+Cass,Tipton,Cass County Weed Board,Daniel R. Nielsen [NON],637
+Cass,Tipton,Cass County Weed Board,Write-in [NON],11
+Cass,McKelverly,Cass County Weed Board,Michelle Group [NON],119
+Cass,McKelverly,Cass County Weed Board,Daniel R. Nielsen [NON],135
+Cass,McKelverly,Cass County Weed Board,Write-in [NON],1
+Cass,Salt Creek,Cass County Weed Board,Michelle Group [NON],248
+Cass,Salt Creek,Cass County Weed Board,Daniel R. Nielsen [NON],260
+Cass,Salt Creek,Cass County Weed Board,Write-in [NON],5
+Cass,Stove Creek,Cass County Weed Board,Michelle Group [NON],309
+Cass,Stove Creek,Cass County Weed Board,Daniel R. Nielsen [NON],388
+Cass,Stove Creek,Cass County Weed Board,Write-in [NON],7
+Cass,Murdock,Cass County Weed Board,Michelle Group [NON],209
+Cass,Murdock,Cass County Weed Board,Daniel R. Nielsen [NON],240
+Cass,Murdock,Cass County Weed Board,Write-in [NON],0
+Cass,South Bend,Cass County Weed Board,Michelle Group [NON],327
+Cass,South Bend,Cass County Weed Board,Daniel R. Nielsen [NON],337
+Cass,South Bend,Cass County Weed Board,Write-in [NON],5
+Cass,Buccaneer Bay,Cass County Weed Board,Michelle Group [NON],514
+Cass,Buccaneer Bay,Cass County Weed Board,Daniel R. Nielsen [NON],484
+Cass,Buccaneer Bay,Cass County Weed Board,Write-in [NON],4
+Cass,Center,Cass County Weed Board,Michelle Group [NON],146
+Cass,Center,Cass County Weed Board,Daniel R. Nielsen [NON],218
+Cass,Center,Cass County Weed Board,Write-in [NON],4
+Cass,East Louisville,Cass County Weed Board,Michelle Group [NON],335
+Cass,East Louisville,Cass County Weed Board,Daniel R. Nielsen [NON],262
+Cass,East Louisville,Cass County Weed Board,Write-in [NON],4
+Cass,West Louisville,Cass County Weed Board,Michelle Group [NON],362
+Cass,West Louisville,Cass County Weed Board,Daniel R. Nielsen [NON],365
+Cass,West Louisville,Cass County Weed Board,Write-in [NON],6
+Cass,Avoca,Cass County Weed Board,Michelle Group [NON],133
+Cass,Avoca,Cass County Weed Board,Daniel R. Nielsen [NON],197
+Cass,Avoca,Cass County Weed Board,Write-in [NON],3
+Cass,Mount Pleasant,Cass County Weed Board,Michelle Group [NON],81
+Cass,Mount Pleasant,Cass County Weed Board,Daniel R. Nielsen [NON],106
+Cass,Mount Pleasant,Cass County Weed Board,Write-in [NON],1
+Cass,Eight Mile Grove,Cass County Weed Board,Michelle Group [NON],452
+Cass,Eight Mile Grove,Cass County Weed Board,Daniel R. Nielsen [NON],327
+Cass,Eight Mile Grove,Cass County Weed Board,Write-in [NON],4
+Cass,Nehawka,Cass County Weed Board,Michelle Group [NON],104
+Cass,Nehawka,Cass County Weed Board,Daniel R. Nielsen [NON],113
+Cass,Nehawka,Cass County Weed Board,Write-in [NON],4
+Cass,Liberty,Cass County Weed Board,Michelle Group [NON],194
+Cass,Liberty,Cass County Weed Board,Daniel R. Nielsen [NON],198
+Cass,Liberty,Cass County Weed Board,Write-in [NON],4
+Cass,North Rock Bluff,Cass County Weed Board,Michelle Group [NON],359
+Cass,North Rock Bluff,Cass County Weed Board,Daniel R. Nielsen [NON],382
+Cass,North Rock Bluff,Cass County Weed Board,Write-in [NON],3
+Cass,South Rock Bluff,Cass County Weed Board,Michelle Group [NON],612
+Cass,South Rock Bluff,Cass County Weed Board,Daniel R. Nielsen [NON],619
+Cass,South Rock Bluff,Cass County Weed Board,Write-in [NON],20
+Cass,West Rock Bluff,Cass County Weed Board,Michelle Group [NON],182
+Cass,West Rock Bluff,Cass County Weed Board,Daniel R. Nielsen [NON],207
+Cass,West Rock Bluff,Cass County Weed Board,Write-in [NON],2
+Cass,North Plattsmouth,Cass County Weed Board,Michelle Group [NON],291
+Cass,North Plattsmouth,Cass County Weed Board,Daniel R. Nielsen [NON],272
+Cass,North Plattsmouth,Cass County Weed Board,Write-in [NON],4
+Cass,South Plattsmouth,Cass County Weed Board,Michelle Group [NON],366
+Cass,South Plattsmouth,Cass County Weed Board,Daniel R. Nielsen [NON],412
+Cass,South Plattsmouth,Cass County Weed Board,Write-in [NON],6
+Cass,Weeping Water 1st Ward,Cass County Weed Board,Michelle Group [NON],129
+Cass,Weeping Water 1st Ward,Cass County Weed Board,Daniel R. Nielsen [NON],226
+Cass,Weeping Water 1st Ward,Cass County Weed Board,Write-in [NON],2
+Cass,Weeping Water 2nd Ward,Cass County Weed Board,Michelle Group [NON],137
+Cass,Weeping Water 2nd Ward,Cass County Weed Board,Daniel R. Nielsen [NON],229
+Cass,Weeping Water 2nd Ward,Cass County Weed Board,Write-in [NON],2
+Cass,1st Ward - 1st Precinct,Cass County Weed Board,Michelle Group [NON],199
+Cass,1st Ward - 1st Precinct,Cass County Weed Board,Daniel R. Nielsen [NON],193
+Cass,1st Ward - 1st Precinct,Cass County Weed Board,Write-in [NON],4
+Cass,1st Ward - 2nd Precinct,Cass County Weed Board,Michelle Group [NON],160
+Cass,1st Ward - 2nd Precinct,Cass County Weed Board,Daniel R. Nielsen [NON],200
+Cass,1st Ward - 2nd Precinct,Cass County Weed Board,Write-in [NON],3
+Cass,2nd Ward - 1st Precinct,Cass County Weed Board,Michelle Group [NON],191
+Cass,2nd Ward - 1st Precinct,Cass County Weed Board,Daniel R. Nielsen [NON],194
+Cass,2nd Ward - 1st Precinct,Cass County Weed Board,Write-in [NON],14
+Cass,2nd Ward - 2nd Precinct,Cass County Weed Board,Michelle Group [NON],178
+Cass,2nd Ward - 2nd Precinct,Cass County Weed Board,Daniel R. Nielsen [NON],191
+Cass,2nd Ward - 2nd Precinct,Cass County Weed Board,Write-in [NON],5
+Cass,3rd Ward - 1st Precinct,Cass County Weed Board,Michelle Group [NON],205
+Cass,3rd Ward - 1st Precinct,Cass County Weed Board,Daniel R. Nielsen [NON],197
+Cass,3rd Ward - 1st Precinct,Cass County Weed Board,Write-in [NON],3
+Cass,3rd Ward - 2nd Precinct,Cass County Weed Board,Michelle Group [NON],173
+Cass,3rd Ward - 2nd Precinct,Cass County Weed Board,Daniel R. Nielsen [NON],196
+Cass,3rd Ward - 2nd Precinct,Cass County Weed Board,Write-in [NON],6
+Cass,4th Ward - 1st Precinct,Cass County Weed Board,Michelle Group [NON],136
+Cass,4th Ward - 1st Precinct,Cass County Weed Board,Daniel R. Nielsen [NON],136
+Cass,4th Ward - 1st Precinct,Cass County Weed Board,Write-in [NON],3
+Cass,4th Ward - 2nd Precinct,Cass County Weed Board,Michelle Group [NON],190
+Cass,4th Ward - 2nd Precinct,Cass County Weed Board,Daniel R. Nielsen [NON],211
+Cass,4th Ward - 2nd Precinct,Cass County Weed Board,Write-in [NON],3
+Cass,McKelverly,Ash/Grnwood School Board Mem,Eric Beranek [NON],6
+Cass,McKelverly,Ash/Grnwood School Board Mem,Suzanne Sapp [NON],6
+Cass,McKelverly,Ash/Grnwood School Board Mem,David Nygren [NON],4
+Cass,McKelverly,Ash/Grnwood School Board Mem,Jerry Wall [NON],7
+Cass,McKelverly,Ash/Grnwood School Board Mem,Write-in [NON],0
+Cass,Salt Creek,Ash/Grnwood School Board Mem,Eric Beranek [NON],288
+Cass,Salt Creek,Ash/Grnwood School Board Mem,Suzanne Sapp [NON],258
+Cass,Salt Creek,Ash/Grnwood School Board Mem,David Nygren [NON],279
+Cass,Salt Creek,Ash/Grnwood School Board Mem,Jerry Wall [NON],221
+Cass,Salt Creek,Ash/Grnwood School Board Mem,Write-in [NON],8
+Cass,South Bend,Ash/Grnwood School Board Mem,Eric Beranek [NON],187
+Cass,South Bend,Ash/Grnwood School Board Mem,Suzanne Sapp [NON],243
+Cass,South Bend,Ash/Grnwood School Board Mem,David Nygren [NON],250
+Cass,South Bend,Ash/Grnwood School Board Mem,Jerry Wall [NON],143
+Cass,South Bend,Ash/Grnwood School Board Mem,Write-in [NON],1
+Cass,McKelverly,Ashland-Greenwood Public School Bond,FOR such Bonds and tax [NON],7
+Cass,McKelverly,Ashland-Greenwood Public School Bond,AGAINST such Bonds and tax [NON],4
+Cass,Salt Creek,Ashland-Greenwood Public School Bond,FOR such Bonds and tax [NON],251
+Cass,Salt Creek,Ashland-Greenwood Public School Bond,AGAINST such Bonds and tax [NON],243
+Cass,South Bend,Ashland-Greenwood Public School Bond,FOR such Bonds and tax [NON],266
+Cass,South Bend,Ashland-Greenwood Public School Bond,AGAINST such Bonds and tax [NON],98
+Cass,Avoca,Conestoga School Board Mem,Judy Simpson [NON],9
+Cass,Avoca,Conestoga School Board Mem,Allison Welch [NON],15
+Cass,Avoca,Conestoga School Board Mem,Dean Nickels [NON],19
+Cass,Avoca,Conestoga School Board Mem,Candace Kelley [NON],14
+Cass,Avoca,Conestoga School Board Mem,Write-in [NON],0
+Cass,Mount Pleasant,Conestoga School Board Mem,Judy Simpson [NON],9
+Cass,Mount Pleasant,Conestoga School Board Mem,Allison Welch [NON],9
+Cass,Mount Pleasant,Conestoga School Board Mem,Dean Nickels [NON],20
+Cass,Mount Pleasant,Conestoga School Board Mem,Candace Kelley [NON],8
+Cass,Mount Pleasant,Conestoga School Board Mem,Write-in [NON],0
+Cass,Eight Mile Grove,Conestoga School Board Mem,Judy Simpson [NON],0
+Cass,Eight Mile Grove,Conestoga School Board Mem,Allison Welch [NON],0
+Cass,Eight Mile Grove,Conestoga School Board Mem,Dean Nickels [NON],0
+Cass,Eight Mile Grove,Conestoga School Board Mem,Candace Kelley [NON],0
+Cass,Eight Mile Grove,Conestoga School Board Mem,Write-in [NON],0
+Cass,Nehawka,Conestoga School Board Mem,Judy Simpson [NON],82
+Cass,Nehawka,Conestoga School Board Mem,Allison Welch [NON],113
+Cass,Nehawka,Conestoga School Board Mem,Dean Nickels [NON],114
+Cass,Nehawka,Conestoga School Board Mem,Candace Kelley [NON],84
+Cass,Nehawka,Conestoga School Board Mem,Write-in [NON],4
+Cass,Liberty,Conestoga School Board Mem,Judy Simpson [NON],63
+Cass,Liberty,Conestoga School Board Mem,Allison Welch [NON],84
+Cass,Liberty,Conestoga School Board Mem,Dean Nickels [NON],91
+Cass,Liberty,Conestoga School Board Mem,Candace Kelley [NON],81
+Cass,Liberty,Conestoga School Board Mem,Write-in [NON],8
+Cass,North Rock Bluff,Conestoga School Board Mem,Judy Simpson [NON],259
+Cass,North Rock Bluff,Conestoga School Board Mem,Allison Welch [NON],422
+Cass,North Rock Bluff,Conestoga School Board Mem,Dean Nickels [NON],315
+Cass,North Rock Bluff,Conestoga School Board Mem,Candace Kelley [NON],336
+Cass,North Rock Bluff,Conestoga School Board Mem,Write-in [NON],6
+Cass,South Rock Bluff,Conestoga School Board Mem,Judy Simpson [NON],415
+Cass,South Rock Bluff,Conestoga School Board Mem,Allison Welch [NON],739
+Cass,South Rock Bluff,Conestoga School Board Mem,Dean Nickels [NON],580
+Cass,South Rock Bluff,Conestoga School Board Mem,Candace Kelley [NON],544
+Cass,South Rock Bluff,Conestoga School Board Mem,Write-in [NON],15
+Cass,West Rock Bluff,Conestoga School Board Mem,Judy Simpson [NON],166
+Cass,West Rock Bluff,Conestoga School Board Mem,Allison Welch [NON],216
+Cass,West Rock Bluff,Conestoga School Board Mem,Dean Nickels [NON],221
+Cass,West Rock Bluff,Conestoga School Board Mem,Candace Kelley [NON],183
+Cass,West Rock Bluff,Conestoga School Board Mem,Write-in [NON],3
+Cass,South Plattsmouth,Conestoga School Board Mem,Judy Simpson [NON],11
+Cass,South Plattsmouth,Conestoga School Board Mem,Allison Welch [NON],22
+Cass,South Plattsmouth,Conestoga School Board Mem,Dean Nickels [NON],16
+Cass,South Plattsmouth,Conestoga School Board Mem,Candace Kelley [NON],8
+Cass,South Plattsmouth,Conestoga School Board Mem,Write-in [NON],0
+Cass,Tipton,Elm/Mur School Board Mem,Kathy Frahm [NON],4
+Cass,Tipton,Elm/Mur School Board Mem,Jeff Backemeyer [NON],5
+Cass,Tipton,Elm/Mur School Board Mem,Tyson Vogt [NON],2
+Cass,Tipton,Elm/Mur School Board Mem,Shannon Coleman [NON],4
+Cass,Tipton,Elm/Mur School Board Mem,Melissa Ross [NON],3
+Cass,Tipton,Elm/Mur School Board Mem,Write-in [NON],0
+Cass,McKelverly,Elm/Mur School Board Mem,Kathy Frahm [NON],23
+Cass,McKelverly,Elm/Mur School Board Mem,Jeff Backemeyer [NON],48
+Cass,McKelverly,Elm/Mur School Board Mem,Tyson Vogt [NON],38
+Cass,McKelverly,Elm/Mur School Board Mem,Shannon Coleman [NON],34
+Cass,McKelverly,Elm/Mur School Board Mem,Melissa Ross [NON],22
+Cass,McKelverly,Elm/Mur School Board Mem,Write-in [NON],0
+Cass,Stove Creek,Elm/Mur School Board Mem,Kathy Frahm [NON],218
+Cass,Stove Creek,Elm/Mur School Board Mem,Jeff Backemeyer [NON],415
+Cass,Stove Creek,Elm/Mur School Board Mem,Tyson Vogt [NON],399
+Cass,Stove Creek,Elm/Mur School Board Mem,Shannon Coleman [NON],264
+Cass,Stove Creek,Elm/Mur School Board Mem,Melissa Ross [NON],201
+Cass,Stove Creek,Elm/Mur School Board Mem,Write-in [NON],6
+Cass,Murdock,Elm/Mur School Board Mem,Kathy Frahm [NON],114
+Cass,Murdock,Elm/Mur School Board Mem,Jeff Backemeyer [NON],319
+Cass,Murdock,Elm/Mur School Board Mem,Tyson Vogt [NON],191
+Cass,Murdock,Elm/Mur School Board Mem,Shannon Coleman [NON],184
+Cass,Murdock,Elm/Mur School Board Mem,Melissa Ross [NON],177
+Cass,Murdock,Elm/Mur School Board Mem,Write-in [NON],1
+Cass,South Bend,Elm/Mur School Board Mem,Kathy Frahm [NON],22
+Cass,South Bend,Elm/Mur School Board Mem,Jeff Backemeyer [NON],52
+Cass,South Bend,Elm/Mur School Board Mem,Tyson Vogt [NON],36
+Cass,South Bend,Elm/Mur School Board Mem,Shannon Coleman [NON],24
+Cass,South Bend,Elm/Mur School Board Mem,Melissa Ross [NON],20
+Cass,South Bend,Elm/Mur School Board Mem,Write-in [NON],0
+Cass,Center,Elm/Mur School Board Mem,Kathy Frahm [NON],35
+Cass,Center,Elm/Mur School Board Mem,Jeff Backemeyer [NON],60
+Cass,Center,Elm/Mur School Board Mem,Tyson Vogt [NON],41
+Cass,Center,Elm/Mur School Board Mem,Shannon Coleman [NON],35
+Cass,Center,Elm/Mur School Board Mem,Melissa Ross [NON],28
+Cass,Center,Elm/Mur School Board Mem,Write-in [NON],1
+Cass,West Louisville,Elm/Mur School Board Mem,Kathy Frahm [NON],6
+Cass,West Louisville,Elm/Mur School Board Mem,Jeff Backemeyer [NON],3
+Cass,West Louisville,Elm/Mur School Board Mem,Tyson Vogt [NON],1
+Cass,West Louisville,Elm/Mur School Board Mem,Shannon Coleman [NON],5
+Cass,West Louisville,Elm/Mur School Board Mem,Melissa Ross [NON],4
+Cass,West Louisville,Elm/Mur School Board Mem,Write-in [NON],0
+Cass,Avoca,Elm/Mur School Board Mem,Kathy Frahm [NON],5
+Cass,Avoca,Elm/Mur School Board Mem,Jeff Backemeyer [NON],12
+Cass,Avoca,Elm/Mur School Board Mem,Tyson Vogt [NON],9
+Cass,Avoca,Elm/Mur School Board Mem,Shannon Coleman [NON],3
+Cass,Avoca,Elm/Mur School Board Mem,Melissa Ross [NON],5
+Cass,Avoca,Elm/Mur School Board Mem,Write-in [NON],0
+Cass,Weeping Water 2nd Ward,Elm/Mur School Board Mem,Kathy Frahm [NON],4
+Cass,Weeping Water 2nd Ward,Elm/Mur School Board Mem,Jeff Backemeyer [NON],10
+Cass,Weeping Water 2nd Ward,Elm/Mur School Board Mem,Tyson Vogt [NON],15
+Cass,Weeping Water 2nd Ward,Elm/Mur School Board Mem,Shannon Coleman [NON],3
+Cass,Weeping Water 2nd Ward,Elm/Mur School Board Mem,Melissa Ross [NON],6
+Cass,Weeping Water 2nd Ward,Elm/Mur School Board Mem,Write-in [NON],0
+Cass,South Bend,Louisville School Board Mem,John Winkler [NON],93
+Cass,South Bend,Louisville School Board Mem,Jon Simon [NON],128
+Cass,South Bend,Louisville School Board Mem,Ashley Christiansen [NON],93
+Cass,South Bend,Louisville School Board Mem,Gregory A. Manley [NON],62
+Cass,South Bend,Louisville School Board Mem,Write-in [NON],3
+Cass,Center,Louisville School Board Mem,John Winkler [NON],19
+Cass,Center,Louisville School Board Mem,Jon Simon [NON],23
+Cass,Center,Louisville School Board Mem,Ashley Christiansen [NON],17
+Cass,Center,Louisville School Board Mem,Gregory A. Manley [NON],10
+Cass,Center,Louisville School Board Mem,Write-in [NON],1
+Cass,East Louisville,Louisville School Board Mem,John Winkler [NON],337
+Cass,East Louisville,Louisville School Board Mem,Jon Simon [NON],270
+Cass,East Louisville,Louisville School Board Mem,Ashley Christiansen [NON],302
+Cass,East Louisville,Louisville School Board Mem,Gregory A. Manley [NON],269
+Cass,East Louisville,Louisville School Board Mem,Write-in [NON],23
+Cass,West Louisville,Louisville School Board Mem,John Winkler [NON],380
+Cass,West Louisville,Louisville School Board Mem,Jon Simon [NON],313
+Cass,West Louisville,Louisville School Board Mem,Ashley Christiansen [NON],333
+Cass,West Louisville,Louisville School Board Mem,Gregory A. Manley [NON],291
+Cass,West Louisville,Louisville School Board Mem,Write-in [NON],15
+Cass,Mount Pleasant,Louisville School Board Mem,John Winkler [NON],4
+Cass,Mount Pleasant,Louisville School Board Mem,Jon Simon [NON],6
+Cass,Mount Pleasant,Louisville School Board Mem,Ashley Christiansen [NON],6
+Cass,Mount Pleasant,Louisville School Board Mem,Gregory A. Manley [NON],6
+Cass,Mount Pleasant,Louisville School Board Mem,Write-in [NON],0
+Cass,Eight Mile Grove,Louisville School Board Mem,John Winkler [NON],381
+Cass,Eight Mile Grove,Louisville School Board Mem,Jon Simon [NON],260
+Cass,Eight Mile Grove,Louisville School Board Mem,Ashley Christiansen [NON],305
+Cass,Eight Mile Grove,Louisville School Board Mem,Gregory A. Manley [NON],272
+Cass,Eight Mile Grove,Louisville School Board Mem,Write-in [NON],9
+Cass,Nehawka,Neb City School Board Mem,Jim Nemec [NON],1
+Cass,Nehawka,Neb City School Board Mem,Lisa Chaney [NON],2
+Cass,Nehawka,Neb City School Board Mem,Jeff Frields [NON],1
+Cass,Nehawka,Neb City School Board Mem,Nick Schmitz [NON],1
+Cass,Nehawka,Neb City School Board Mem,Don Loseke [NON],1
+Cass,Nehawka,Neb City School Board Mem,Write-in [NON],0
+Cass,Liberty,Neb City School Board Mem,Jim Nemec [NON],104
+Cass,Liberty,Neb City School Board Mem,Lisa Chaney [NON],115
+Cass,Liberty,Neb City School Board Mem,Jeff Frields [NON],99
+Cass,Liberty,Neb City School Board Mem,Nick Schmitz [NON],116
+Cass,Liberty,Neb City School Board Mem,Don Loseke [NON],88
+Cass,Liberty,Neb City School Board Mem,Write-in [NON],9
+Cass,Buccaneer Bay,Platts School Board Mem,Ken Winters [NON],359
+Cass,Buccaneer Bay,Platts School Board Mem,Matt Glup [NON],440
+Cass,Buccaneer Bay,Platts School Board Mem,Karen Tesarek - Parsons [NON],412
+Cass,Buccaneer Bay,Platts School Board Mem,Jeremey Shuey [NON],391
+Cass,Buccaneer Bay,Platts School Board Mem,Nolan Siemonsma [NON],389
+Cass,Buccaneer Bay,Platts School Board Mem,Brian P. Harvey [NON],550
+Cass,Buccaneer Bay,Platts School Board Mem,Write-in [NON],13
+Cass,Mount Pleasant,Platts School Board Mem,Ken Winters [NON],1
+Cass,Mount Pleasant,Platts School Board Mem,Matt Glup [NON],2
+Cass,Mount Pleasant,Platts School Board Mem,Karen Tesarek - Parsons [NON],3
+Cass,Mount Pleasant,Platts School Board Mem,Jeremey Shuey [NON],1
+Cass,Mount Pleasant,Platts School Board Mem,Nolan Siemonsma [NON],1
+Cass,Mount Pleasant,Platts School Board Mem,Brian P. Harvey [NON],5
+Cass,Mount Pleasant,Platts School Board Mem,Write-in [NON],0
+Cass,Eight Mile Grove,Platts School Board Mem,Ken Winters [NON],28
+Cass,Eight Mile Grove,Platts School Board Mem,Matt Glup [NON],38
+Cass,Eight Mile Grove,Platts School Board Mem,Karen Tesarek - Parsons [NON],34
+Cass,Eight Mile Grove,Platts School Board Mem,Jeremey Shuey [NON],40
+Cass,Eight Mile Grove,Platts School Board Mem,Nolan Siemonsma [NON],48
+Cass,Eight Mile Grove,Platts School Board Mem,Brian P. Harvey [NON],60
+Cass,Eight Mile Grove,Platts School Board Mem,Write-in [NON],0
+Cass,North Rock Bluff,Platts School Board Mem,Ken Winters [NON],5
+Cass,North Rock Bluff,Platts School Board Mem,Matt Glup [NON],4
+Cass,North Rock Bluff,Platts School Board Mem,Karen Tesarek - Parsons [NON],5
+Cass,North Rock Bluff,Platts School Board Mem,Jeremey Shuey [NON],1
+Cass,North Rock Bluff,Platts School Board Mem,Nolan Siemonsma [NON],3
+Cass,North Rock Bluff,Platts School Board Mem,Brian P. Harvey [NON],3
+Cass,North Rock Bluff,Platts School Board Mem,Write-in [NON],0
+Cass,South Rock Bluff,Platts School Board Mem,Ken Winters [NON],0
+Cass,South Rock Bluff,Platts School Board Mem,Matt Glup [NON],0
+Cass,South Rock Bluff,Platts School Board Mem,Karen Tesarek - Parsons [NON],0
+Cass,South Rock Bluff,Platts School Board Mem,Jeremey Shuey [NON],0
+Cass,South Rock Bluff,Platts School Board Mem,Nolan Siemonsma [NON],0
+Cass,South Rock Bluff,Platts School Board Mem,Brian P. Harvey [NON],0
+Cass,South Rock Bluff,Platts School Board Mem,Write-in [NON],0
+Cass,West Rock Bluff,Platts School Board Mem,Ken Winters [NON],2
+Cass,West Rock Bluff,Platts School Board Mem,Matt Glup [NON],1
+Cass,West Rock Bluff,Platts School Board Mem,Karen Tesarek - Parsons [NON],1
+Cass,West Rock Bluff,Platts School Board Mem,Jeremey Shuey [NON],0
+Cass,West Rock Bluff,Platts School Board Mem,Nolan Siemonsma [NON],2
+Cass,West Rock Bluff,Platts School Board Mem,Brian P. Harvey [NON],3
+Cass,West Rock Bluff,Platts School Board Mem,Write-in [NON],0
+Cass,North Plattsmouth,Platts School Board Mem,Ken Winters [NON],238
+Cass,North Plattsmouth,Platts School Board Mem,Matt Glup [NON],290
+Cass,North Plattsmouth,Platts School Board Mem,Karen Tesarek - Parsons [NON],254
+Cass,North Plattsmouth,Platts School Board Mem,Jeremey Shuey [NON],259
+Cass,North Plattsmouth,Platts School Board Mem,Nolan Siemonsma [NON],267
+Cass,North Plattsmouth,Platts School Board Mem,Brian P. Harvey [NON],378
+Cass,North Plattsmouth,Platts School Board Mem,Write-in [NON],4
+Cass,South Plattsmouth,Platts School Board Mem,Ken Winters [NON],311
+Cass,South Plattsmouth,Platts School Board Mem,Matt Glup [NON],379
+Cass,South Plattsmouth,Platts School Board Mem,Karen Tesarek - Parsons [NON],310
+Cass,South Plattsmouth,Platts School Board Mem,Jeremey Shuey [NON],369
+Cass,South Plattsmouth,Platts School Board Mem,Nolan Siemonsma [NON],371
+Cass,South Plattsmouth,Platts School Board Mem,Brian P. Harvey [NON],527
+Cass,South Plattsmouth,Platts School Board Mem,Write-in [NON],12
+Cass,1st Ward - 1st Precinct,Platts School Board Mem,Ken Winters [NON],168
+Cass,1st Ward - 1st Precinct,Platts School Board Mem,Matt Glup [NON],192
+Cass,1st Ward - 1st Precinct,Platts School Board Mem,Karen Tesarek - Parsons [NON],183
+Cass,1st Ward - 1st Precinct,Platts School Board Mem,Jeremey Shuey [NON],161
+Cass,1st Ward - 1st Precinct,Platts School Board Mem,Nolan Siemonsma [NON],177
+Cass,1st Ward - 1st Precinct,Platts School Board Mem,Brian P. Harvey [NON],238
+Cass,1st Ward - 1st Precinct,Platts School Board Mem,Write-in [NON],3
+Cass,1st Ward - 2nd Precinct,Platts School Board Mem,Ken Winters [NON],169
+Cass,1st Ward - 2nd Precinct,Platts School Board Mem,Matt Glup [NON],190
+Cass,1st Ward - 2nd Precinct,Platts School Board Mem,Karen Tesarek - Parsons [NON],164
+Cass,1st Ward - 2nd Precinct,Platts School Board Mem,Jeremey Shuey [NON],146
+Cass,1st Ward - 2nd Precinct,Platts School Board Mem,Nolan Siemonsma [NON],168
+Cass,1st Ward - 2nd Precinct,Platts School Board Mem,Brian P. Harvey [NON],247
+Cass,1st Ward - 2nd Precinct,Platts School Board Mem,Write-in [NON],9
+Cass,2nd Ward - 1st Precinct,Platts School Board Mem,Ken Winters [NON],179
+Cass,2nd Ward - 1st Precinct,Platts School Board Mem,Matt Glup [NON],200
+Cass,2nd Ward - 1st Precinct,Platts School Board Mem,Karen Tesarek - Parsons [NON],190
+Cass,2nd Ward - 1st Precinct,Platts School Board Mem,Jeremey Shuey [NON],165
+Cass,2nd Ward - 1st Precinct,Platts School Board Mem,Nolan Siemonsma [NON],190
+Cass,2nd Ward - 1st Precinct,Platts School Board Mem,Brian P. Harvey [NON],264
+Cass,2nd Ward - 1st Precinct,Platts School Board Mem,Write-in [NON],15
+Cass,2nd Ward - 2nd Precinct,Platts School Board Mem,Ken Winters [NON],188
+Cass,2nd Ward - 2nd Precinct,Platts School Board Mem,Matt Glup [NON],199
+Cass,2nd Ward - 2nd Precinct,Platts School Board Mem,Karen Tesarek - Parsons [NON],166
+Cass,2nd Ward - 2nd Precinct,Platts School Board Mem,Jeremey Shuey [NON],161
+Cass,2nd Ward - 2nd Precinct,Platts School Board Mem,Nolan Siemonsma [NON],169
+Cass,2nd Ward - 2nd Precinct,Platts School Board Mem,Brian P. Harvey [NON],239
+Cass,2nd Ward - 2nd Precinct,Platts School Board Mem,Write-in [NON],2
+Cass,3rd Ward - 1st Precinct,Platts School Board Mem,Ken Winters [NON],183
+Cass,3rd Ward - 1st Precinct,Platts School Board Mem,Matt Glup [NON],214
+Cass,3rd Ward - 1st Precinct,Platts School Board Mem,Karen Tesarek - Parsons [NON],172
+Cass,3rd Ward - 1st Precinct,Platts School Board Mem,Jeremey Shuey [NON],177
+Cass,3rd Ward - 1st Precinct,Platts School Board Mem,Nolan Siemonsma [NON],218
+Cass,3rd Ward - 1st Precinct,Platts School Board Mem,Brian P. Harvey [NON],267
+Cass,3rd Ward - 1st Precinct,Platts School Board Mem,Write-in [NON],7
+Cass,3rd Ward - 2nd Precinct,Platts School Board Mem,Ken Winters [NON],176
+Cass,3rd Ward - 2nd Precinct,Platts School Board Mem,Matt Glup [NON],189
+Cass,3rd Ward - 2nd Precinct,Platts School Board Mem,Karen Tesarek - Parsons [NON],178
+Cass,3rd Ward - 2nd Precinct,Platts School Board Mem,Jeremey Shuey [NON],129
+Cass,3rd Ward - 2nd Precinct,Platts School Board Mem,Nolan Siemonsma [NON],167
+Cass,3rd Ward - 2nd Precinct,Platts School Board Mem,Brian P. Harvey [NON],226
+Cass,3rd Ward - 2nd Precinct,Platts School Board Mem,Write-in [NON],7
+Cass,4th Ward - 1st Precinct,Platts School Board Mem,Ken Winters [NON],106
+Cass,4th Ward - 1st Precinct,Platts School Board Mem,Matt Glup [NON],143
+Cass,4th Ward - 1st Precinct,Platts School Board Mem,Karen Tesarek - Parsons [NON],123
+Cass,4th Ward - 1st Precinct,Platts School Board Mem,Jeremey Shuey [NON],89
+Cass,4th Ward - 1st Precinct,Platts School Board Mem,Nolan Siemonsma [NON],109
+Cass,4th Ward - 1st Precinct,Platts School Board Mem,Brian P. Harvey [NON],150
+Cass,4th Ward - 1st Precinct,Platts School Board Mem,Write-in [NON],4
+Cass,4th Ward - 2nd Precinct,Platts School Board Mem,Ken Winters [NON],187
+Cass,4th Ward - 2nd Precinct,Platts School Board Mem,Matt Glup [NON],208
+Cass,4th Ward - 2nd Precinct,Platts School Board Mem,Karen Tesarek - Parsons [NON],176
+Cass,4th Ward - 2nd Precinct,Platts School Board Mem,Jeremey Shuey [NON],178
+Cass,4th Ward - 2nd Precinct,Platts School Board Mem,Nolan Siemonsma [NON],170
+Cass,4th Ward - 2nd Precinct,Platts School Board Mem,Brian P. Harvey [NON],240
+Cass,4th Ward - 2nd Precinct,Platts School Board Mem,Write-in [NON],2
+Cass,Stove Creek,Syr/Dun/Avoca School Board Mem,Andrew Burr [NON],0
+Cass,Stove Creek,Syr/Dun/Avoca School Board Mem,Sheila Shramek [NON],0
+Cass,Stove Creek,Syr/Dun/Avoca School Board Mem,Justin Stark [NON],0
+Cass,Stove Creek,Syr/Dun/Avoca School Board Mem,Brianne A. Wilhelm [NON],0
+Cass,Stove Creek,Syr/Dun/Avoca School Board Mem,Katie Tonkin [NON],0
+Cass,Stove Creek,Syr/Dun/Avoca School Board Mem,Write-in [NON],0
+Cass,Avoca,Syr/Dun/Avoca School Board Mem,Andrew Burr [NON],83
+Cass,Avoca,Syr/Dun/Avoca School Board Mem,Sheila Shramek [NON],38
+Cass,Avoca,Syr/Dun/Avoca School Board Mem,Justin Stark [NON],38
+Cass,Avoca,Syr/Dun/Avoca School Board Mem,Brianne A. Wilhelm [NON],80
+Cass,Avoca,Syr/Dun/Avoca School Board Mem,Katie Tonkin [NON],40
+Cass,Avoca,Syr/Dun/Avoca School Board Mem,Write-in [NON],1
+Cass,Tipton,Wav Ward 2 School Board Mem,Robin Kappler [NON],282
+Cass,Tipton,Wav Ward 2 School Board Mem,Nora Lenz [NON],162
+Cass,Tipton,Wav Ward 2 School Board Mem,Write-in [NON],4
+Cass,McKelverly,Wav Ward 6 School Board Mem,Cheryl K. Landon [NON],36
+Cass,McKelverly,Wav Ward 6 School Board Mem,Write-in [NON],0
+Cass,Salt Creek,Wav Ward 6 School Board Mem,Cheryl K. Landon [NON],17
+Cass,Salt Creek,Wav Ward 6 School Board Mem,Write-in [NON],0
+Cass,Stove Creek,Weep Water School Board Mem,Brenda Ferguson [NON],1
+Cass,Stove Creek,Weep Water School Board Mem,Adam DeMike [NON],0
+Cass,Stove Creek,Weep Water School Board Mem,Jason Brack [NON],1
+Cass,Stove Creek,Weep Water School Board Mem,Neil Huskey [NON],1
+Cass,Stove Creek,Weep Water School Board Mem,Betty L. Harms [NON],1
+Cass,Stove Creek,Weep Water School Board Mem,Write-in [NON],0
+Cass,Murdock,Weep Water School Board Mem,Brenda Ferguson [NON],0
+Cass,Murdock,Weep Water School Board Mem,Adam DeMike [NON],0
+Cass,Murdock,Weep Water School Board Mem,Jason Brack [NON],0
+Cass,Murdock,Weep Water School Board Mem,Neil Huskey [NON],0
+Cass,Murdock,Weep Water School Board Mem,Betty L. Harms [NON],0
+Cass,Murdock,Weep Water School Board Mem,Write-in [NON],0
+Cass,Center,Weep Water School Board Mem,Brenda Ferguson [NON],85
+Cass,Center,Weep Water School Board Mem,Adam DeMike [NON],92
+Cass,Center,Weep Water School Board Mem,Jason Brack [NON],117
+Cass,Center,Weep Water School Board Mem,Neil Huskey [NON],105
+Cass,Center,Weep Water School Board Mem,Betty L. Harms [NON],114
+Cass,Center,Weep Water School Board Mem,Write-in [NON],16
+Cass,East Louisville,Weep Water School Board Mem,Brenda Ferguson [NON],0
+Cass,East Louisville,Weep Water School Board Mem,Adam DeMike [NON],0
+Cass,East Louisville,Weep Water School Board Mem,Jason Brack [NON],0
+Cass,East Louisville,Weep Water School Board Mem,Neil Huskey [NON],1
+Cass,East Louisville,Weep Water School Board Mem,Betty L. Harms [NON],0
+Cass,East Louisville,Weep Water School Board Mem,Write-in [NON],0
+Cass,Avoca,Weep Water School Board Mem,Brenda Ferguson [NON],31
+Cass,Avoca,Weep Water School Board Mem,Adam DeMike [NON],35
+Cass,Avoca,Weep Water School Board Mem,Jason Brack [NON],40
+Cass,Avoca,Weep Water School Board Mem,Neil Huskey [NON],62
+Cass,Avoca,Weep Water School Board Mem,Betty L. Harms [NON],59
+Cass,Avoca,Weep Water School Board Mem,Write-in [NON],11
+Cass,Mount Pleasant,Weep Water School Board Mem,Brenda Ferguson [NON],40
+Cass,Mount Pleasant,Weep Water School Board Mem,Adam DeMike [NON],59
+Cass,Mount Pleasant,Weep Water School Board Mem,Jason Brack [NON],60
+Cass,Mount Pleasant,Weep Water School Board Mem,Neil Huskey [NON],58
+Cass,Mount Pleasant,Weep Water School Board Mem,Betty L. Harms [NON],54
+Cass,Mount Pleasant,Weep Water School Board Mem,Write-in [NON],10
+Cass,West Rock Bluff,Weep Water School Board Mem,Brenda Ferguson [NON],0
+Cass,West Rock Bluff,Weep Water School Board Mem,Adam DeMike [NON],5
+Cass,West Rock Bluff,Weep Water School Board Mem,Jason Brack [NON],4
+Cass,West Rock Bluff,Weep Water School Board Mem,Neil Huskey [NON],1
+Cass,West Rock Bluff,Weep Water School Board Mem,Betty L. Harms [NON],3
+Cass,West Rock Bluff,Weep Water School Board Mem,Write-in [NON],0
+Cass,Weeping Water 1st Ward,Weep Water School Board Mem,Brenda Ferguson [NON],115
+Cass,Weeping Water 1st Ward,Weep Water School Board Mem,Adam DeMike [NON],189
+Cass,Weeping Water 1st Ward,Weep Water School Board Mem,Jason Brack [NON],154
+Cass,Weeping Water 1st Ward,Weep Water School Board Mem,Neil Huskey [NON],206
+Cass,Weeping Water 1st Ward,Weep Water School Board Mem,Betty L. Harms [NON],163
+Cass,Weeping Water 1st Ward,Weep Water School Board Mem,Write-in [NON],45
+Cass,Weeping Water 2nd Ward,Weep Water School Board Mem,Brenda Ferguson [NON],121
+Cass,Weeping Water 2nd Ward,Weep Water School Board Mem,Adam DeMike [NON],156
+Cass,Weeping Water 2nd Ward,Weep Water School Board Mem,Jason Brack [NON],138
+Cass,Weeping Water 2nd Ward,Weep Water School Board Mem,Neil Huskey [NON],204
+Cass,Weeping Water 2nd Ward,Weep Water School Board Mem,Betty L. Harms [NON],136
+Cass,Weeping Water 2nd Ward,Weep Water School Board Mem,Write-in [NON],52
+Cass,East Louisville,Louisville Mayor,Rod Petersen [NON],365
+Cass,East Louisville,Louisville Mayor,Write-in [NON],10
+Cass,West Louisville,Louisville Mayor,Rod Petersen [NON],222
+Cass,West Louisville,Louisville Mayor,Write-in [NON],14
+Cass,East Louisville,Louisville City Council,Martyn Myers [NON],142
+Cass,East Louisville,Louisville City Council,Ron Armbrust III [NON],126
+Cass,East Louisville,Louisville City Council,Jamion Biesterfeld [NON],259
+Cass,East Louisville,Louisville City Council,Write-in [NON],13
+Cass,West Louisville,Louisville City Council,Martyn Myers [NON],106
+Cass,West Louisville,Louisville City Council,Ron Armbrust III [NON],82
+Cass,West Louisville,Louisville City Council,Jamion Biesterfeld [NON],160
+Cass,West Louisville,Louisville City Council,Write-in [NON],3
+Cass,1st Ward - 1st Precinct,Plattsmouth City Council 1,Steve Riese [NON],277
+Cass,1st Ward - 1st Precinct,Plattsmouth City Council 1,Write-in [NON],5
+Cass,1st Ward - 2nd Precinct,Plattsmouth City Council 1,Steve Riese [NON],256
+Cass,1st Ward - 2nd Precinct,Plattsmouth City Council 1,Write-in [NON],4
+Cass,2nd Ward - 1st Precinct,Plattsmouth City Council 2,Bryan Clark [NON],159
+Cass,2nd Ward - 1st Precinct,Plattsmouth City Council 2,Mike Bowman [NON],160
+Cass,2nd Ward - 1st Precinct,Plattsmouth City Council 2,Write-in [NON],4
+Cass,2nd Ward - 2nd Precinct,Plattsmouth City Council 2,Bryan Clark [NON],157
+Cass,2nd Ward - 2nd Precinct,Plattsmouth City Council 2,Mike Bowman [NON],143
+Cass,2nd Ward - 2nd Precinct,Plattsmouth City Council 2,Write-in [NON],2
+Cass,3rd Ward - 1st Precinct,Plattsmouth City Council 3,Jeff Kindig [NON],114
+Cass,3rd Ward - 1st Precinct,Plattsmouth City Council 3,Jim Forrest [NON],179
+Cass,3rd Ward - 1st Precinct,Plattsmouth City Council 3,Write-in [NON],3
+Cass,3rd Ward - 2nd Precinct,Plattsmouth City Council 3,Jeff Kindig [NON],116
+Cass,3rd Ward - 2nd Precinct,Plattsmouth City Council 3,Jim Forrest [NON],149
+Cass,3rd Ward - 2nd Precinct,Plattsmouth City Council 3,Write-in [NON],5
+Cass,4th Ward - 1st Precinct,Plattsmouth City Council 4,Terry C. Kerns [NON],200
+Cass,4th Ward - 1st Precinct,Plattsmouth City Council 4,Write-in [NON],2
+Cass,4th Ward - 2nd Precinct,Plattsmouth City Council 4,Terry C. Kerns [NON],305
+Cass,4th Ward - 2nd Precinct,Plattsmouth City Council 4,Write-in [NON],4
+Cass,Weeping Water 1st Ward,Weeping Water City Council,Timron E. Gilfert [NON],99
+Cass,Weeping Water 1st Ward,Weeping Water City Council,Lawrence Mozena [NON],210
+Cass,Weeping Water 1st Ward,Weeping Water City Council,Sharon M. Heneger [NON],178
+Cass,Weeping Water 1st Ward,Weeping Water City Council,Write-in [NON],6
+Cass,Weeping Water 2nd Ward,Weeping Water City Council,Timron E. Gilfert [NON],64
+Cass,Weeping Water 2nd Ward,Weeping Water City Council,Lawrence Mozena [NON],163
+Cass,Weeping Water 2nd Ward,Weeping Water City Council,Sharon M. Heneger [NON],141
+Cass,Weeping Water 2nd Ward,Weeping Water City Council,Write-in [NON],4
+Cass,1st Ward - 1st Precinct,Plattsmouth Airport Authority,Kevin Faris [NON],273
+Cass,1st Ward - 1st Precinct,Plattsmouth Airport Authority,Write-in [NON],17
+Cass,1st Ward - 2nd Precinct,Plattsmouth Airport Authority,Kevin Faris [NON],252
+Cass,1st Ward - 2nd Precinct,Plattsmouth Airport Authority,Write-in [NON],15
+Cass,2nd Ward - 1st Precinct,Plattsmouth Airport Authority,Kevin Faris [NON],278
+Cass,2nd Ward - 1st Precinct,Plattsmouth Airport Authority,Write-in [NON],18
+Cass,2nd Ward - 2nd Precinct,Plattsmouth Airport Authority,Kevin Faris [NON],272
+Cass,2nd Ward - 2nd Precinct,Plattsmouth Airport Authority,Write-in [NON],11
+Cass,3rd Ward - 1st Precinct,Plattsmouth Airport Authority,Kevin Faris [NON],291
+Cass,3rd Ward - 1st Precinct,Plattsmouth Airport Authority,Write-in [NON],2
+Cass,3rd Ward - 2nd Precinct,Plattsmouth Airport Authority,Kevin Faris [NON],255
+Cass,3rd Ward - 2nd Precinct,Plattsmouth Airport Authority,Write-in [NON],7
+Cass,4th Ward - 1st Precinct,Plattsmouth Airport Authority,Kevin Faris [NON],198
+Cass,4th Ward - 1st Precinct,Plattsmouth Airport Authority,Write-in [NON],6
+Cass,4th Ward - 2nd Precinct,Plattsmouth Airport Authority,Kevin Faris [NON],283
+Cass,4th Ward - 2nd Precinct,Plattsmouth Airport Authority,Write-in [NON],5
+Cass,McKelverly,Alvo Village Board,Karen Morgan [NON],11
+Cass,McKelverly,Alvo Village Board,Larry Langer [NON],31
+Cass,McKelverly,Alvo Village Board,Gary L. Marcoe [NON],38
+Cass,McKelverly,Alvo Village Board,Write-in [NON],8
+Cass,Avoca,Avoca Village Board,Harold Ehmke [NON],63
+Cass,Avoca,Avoca Village Board,Rich Moses [NON],57
+Cass,Avoca,Avoca Village Board,Write-in [NON],14
+Cass,Eight Mile Grove,Cedar Creek Village Board,Fred Brdicko [NON],221
+Cass,Eight Mile Grove,Cedar Creek Village Board,Justin Peacock [NON],255
+Cass,Eight Mile Grove,Cedar Creek Village Board,Write-in [NON],7
+Cass,Tipton,Eagle Village Board,Travis L. Moore [NON],252
+Cass,Tipton,Eagle Village Board,Gayle Butch Schukei [NON],231
+Cass,Tipton,Eagle Village Board,Dan Meier [NON],309
+Cass,Tipton,Eagle Village Board,Marcus Hochstein [NON],150
+Cass,Tipton,Eagle Village Board,Jenn Caylor [NON],267
+Cass,Tipton,Eagle Village Board,Write-in [NON],16
+Cass,Stove Creek,Elmwood Village Board,Renee Holland [NON],272
+Cass,Stove Creek,Elmwood Village Board,Write-in [NON],73
+Cass,Salt Creek,Greenwood Village Board,Kevin Gerlach [NON],196
+Cass,Salt Creek,Greenwood Village Board,Nathan Ahlman [NON],76
+Cass,Salt Creek,Greenwood Village Board,Roger Kubik [NON],199
+Cass,Salt Creek,Greenwood Village Board,Lynn Ahlman [NON],107
+Cass,Salt Creek,Greenwood Village Board,Write-in [NON],45
+Cass,Center,Manley Village Board,Mickey Dalton [NON],29
+Cass,Center,Manley Village Board,Denise Swenson [NON],49
+Cass,Center,Manley Village Board,Phillip M. Tapp [NON],41
+Cass,Center,Manley Village Board,Patricia I. Gruber [NON],50
+Cass,Center,Manley Village Board,Adam Goble [NON],34
+Cass,Center,Manley Village Board,Write-in [NON],42
+Cass,Center,Manley Tax Issue,"Yes, For said Sales and Use Tax [NON]",50
+Cass,Center,Manley Tax Issue,"No, Against said Sales and Use Tax [NON]",47
+Cass,Murdock,Murdock Village Board,John Stroy [NON],133
+Cass,Murdock,Murdock Village Board,Write-in [NON],43
+Cass,West Rock Bluff,Murray Village Board,George W. Blessing [NON],151
+Cass,West Rock Bluff,Murray Village Board,Donald W. Strong [NON],153
+Cass,West Rock Bluff,Murray Village Board,Write-in [NON],16
+Cass,Nehawka,Nehawka Village Board,Allen Gansemer [NON],42
+Cass,Nehawka,Nehawka Village Board,Write-in [NON],22
+Cass,South Bend,South Bend Village Board,Brad M. Graham [NON],37
+Cass,South Bend,South Bend Village Board,Write-in [NON],22
+Cass,Liberty,Union Village Board,Charles J. Seyler II [NON],66
+Cass,Liberty,Union Village Board,Jeffrey W. Ruby [NON],69
+Cass,Liberty,Union Village Board,Laura Lee Hill [NON],51
+Cass,Liberty,Union Village Board,Write-in [NON],12
+Cass,Tipton,Proposed Amendment No. 1,For [NON],773
+Cass,Tipton,Proposed Amendment No. 1,Against [NON],400
+Cass,McKelverly,Proposed Amendment No. 1,For [NON],150
+Cass,McKelverly,Proposed Amendment No. 1,Against [NON],107
+Cass,Salt Creek,Proposed Amendment No. 1,For [NON],309
+Cass,Salt Creek,Proposed Amendment No. 1,Against [NON],175
+Cass,Stove Creek,Proposed Amendment No. 1,For [NON],348
+Cass,Stove Creek,Proposed Amendment No. 1,Against [NON],209
+Cass,Murdock,Proposed Amendment No. 1,For [NON],246
+Cass,Murdock,Proposed Amendment No. 1,Against [NON],135
+Cass,South Bend,Proposed Amendment No. 1,For [NON],412
+Cass,South Bend,Proposed Amendment No. 1,Against [NON],189
+Cass,Buccaneer Bay,Proposed Amendment No. 1,For [NON],650
+Cass,Buccaneer Bay,Proposed Amendment No. 1,Against [NON],223
+Cass,Center,Proposed Amendment No. 1,For [NON],188
+Cass,Center,Proposed Amendment No. 1,Against [NON],130
+Cass,East Louisville,Proposed Amendment No. 1,For [NON],340
+Cass,East Louisville,Proposed Amendment No. 1,Against [NON],152
+Cass,West Louisville,Proposed Amendment No. 1,For [NON],374
+Cass,West Louisville,Proposed Amendment No. 1,Against [NON],226
+Cass,Avoca,Proposed Amendment No. 1,For [NON],163
+Cass,Avoca,Proposed Amendment No. 1,Against [NON],102
+Cass,Mount Pleasant,Proposed Amendment No. 1,For [NON],79
+Cass,Mount Pleasant,Proposed Amendment No. 1,Against [NON],58
+Cass,Eight Mile Grove,Proposed Amendment No. 1,For [NON],446
+Cass,Eight Mile Grove,Proposed Amendment No. 1,Against [NON],213
+Cass,Nehawka,Proposed Amendment No. 1,For [NON],106
+Cass,Nehawka,Proposed Amendment No. 1,Against [NON],79
+Cass,Liberty,Proposed Amendment No. 1,For [NON],213
+Cass,Liberty,Proposed Amendment No. 1,Against [NON],129
+Cass,North Rock Bluff,Proposed Amendment No. 1,For [NON],441
+Cass,North Rock Bluff,Proposed Amendment No. 1,Against [NON],184
+Cass,South Rock Bluff,Proposed Amendment No. 1,For [NON],716
+Cass,South Rock Bluff,Proposed Amendment No. 1,Against [NON],347
+Cass,West Rock Bluff,Proposed Amendment No. 1,For [NON],217
+Cass,West Rock Bluff,Proposed Amendment No. 1,Against [NON],133
+Cass,North Plattsmouth,Proposed Amendment No. 1,For [NON],369
+Cass,North Plattsmouth,Proposed Amendment No. 1,Against [NON],167
+Cass,South Plattsmouth,Proposed Amendment No. 1,For [NON],497
+Cass,South Plattsmouth,Proposed Amendment No. 1,Against [NON],301
+Cass,Weeping Water 1st Ward,Proposed Amendment No. 1,For [NON],183
+Cass,Weeping Water 1st Ward,Proposed Amendment No. 1,Against [NON],105
+Cass,Weeping Water 2nd Ward,Proposed Amendment No. 1,For [NON],204
+Cass,Weeping Water 2nd Ward,Proposed Amendment No. 1,Against [NON],90
+Cass,1st Ward - 1st Precinct,Proposed Amendment No. 1,For [NON],253
+Cass,1st Ward - 1st Precinct,Proposed Amendment No. 1,Against [NON],97
+Cass,1st Ward - 2nd Precinct,Proposed Amendment No. 1,For [NON],192
+Cass,1st Ward - 2nd Precinct,Proposed Amendment No. 1,Against [NON],138
+Cass,2nd Ward - 1st Precinct,Proposed Amendment No. 1,For [NON],241
+Cass,2nd Ward - 1st Precinct,Proposed Amendment No. 1,Against [NON],134
+Cass,2nd Ward - 2nd Precinct,Proposed Amendment No. 1,For [NON],217
+Cass,2nd Ward - 2nd Precinct,Proposed Amendment No. 1,Against [NON],119
+Cass,3rd Ward - 1st Precinct,Proposed Amendment No. 1,For [NON],232
+Cass,3rd Ward - 1st Precinct,Proposed Amendment No. 1,Against [NON],132
+Cass,3rd Ward - 2nd Precinct,Proposed Amendment No. 1,For [NON],216
+Cass,3rd Ward - 2nd Precinct,Proposed Amendment No. 1,Against [NON],115
+Cass,4th Ward - 1st Precinct,Proposed Amendment No. 1,For [NON],171
+Cass,4th Ward - 1st Precinct,Proposed Amendment No. 1,Against [NON],85
+Cass,4th Ward - 2nd Precinct,Proposed Amendment No. 1,For [NON],233
+Cass,4th Ward - 2nd Precinct,Proposed Amendment No. 1,Against [NON],117
+Cass,Tipton,Proposed Amendment No. 2,For [NON],667
+Cass,Tipton,Proposed Amendment No. 2,Against [NON],456
+Cass,McKelverly,Proposed Amendment No. 2,For [NON],118
+Cass,McKelverly,Proposed Amendment No. 2,Against [NON],120
+Cass,Salt Creek,Proposed Amendment No. 2,For [NON],266
+Cass,Salt Creek,Proposed Amendment No. 2,Against [NON],194
+Cass,Stove Creek,Proposed Amendment No. 2,For [NON],281
+Cass,Stove Creek,Proposed Amendment No. 2,Against [NON],244
+Cass,Murdock,Proposed Amendment No. 2,For [NON],204
+Cass,Murdock,Proposed Amendment No. 2,Against [NON],146
+Cass,South Bend,Proposed Amendment No. 2,For [NON],319
+Cass,South Bend,Proposed Amendment No. 2,Against [NON],242
+Cass,Buccaneer Bay,Proposed Amendment No. 2,For [NON],505
+Cass,Buccaneer Bay,Proposed Amendment No. 2,Against [NON],320
+Cass,Center,Proposed Amendment No. 2,For [NON],159
+Cass,Center,Proposed Amendment No. 2,Against [NON],139
+Cass,East Louisville,Proposed Amendment No. 2,For [NON],273
+Cass,East Louisville,Proposed Amendment No. 2,Against [NON],199
+Cass,West Louisville,Proposed Amendment No. 2,For [NON],277
+Cass,West Louisville,Proposed Amendment No. 2,Against [NON],309
+Cass,Avoca,Proposed Amendment No. 2,For [NON],132
+Cass,Avoca,Proposed Amendment No. 2,Against [NON],121
+Cass,Mount Pleasant,Proposed Amendment No. 2,For [NON],69
+Cass,Mount Pleasant,Proposed Amendment No. 2,Against [NON],58
+Cass,Eight Mile Grove,Proposed Amendment No. 2,For [NON],346
+Cass,Eight Mile Grove,Proposed Amendment No. 2,Against [NON],280
+Cass,Nehawka,Proposed Amendment No. 2,For [NON],90
+Cass,Nehawka,Proposed Amendment No. 2,Against [NON],79
+Cass,Liberty,Proposed Amendment No. 2,For [NON],214
+Cass,Liberty,Proposed Amendment No. 2,Against [NON],118
+Cass,North Rock Bluff,Proposed Amendment No. 2,For [NON],343
+Cass,North Rock Bluff,Proposed Amendment No. 2,Against [NON],255
+Cass,South Rock Bluff,Proposed Amendment No. 2,For [NON],626
+Cass,South Rock Bluff,Proposed Amendment No. 2,Against [NON],400
+Cass,West Rock Bluff,Proposed Amendment No. 2,For [NON],187
+Cass,West Rock Bluff,Proposed Amendment No. 2,Against [NON],147
+Cass,North Plattsmouth,Proposed Amendment No. 2,For [NON],297
+Cass,North Plattsmouth,Proposed Amendment No. 2,Against [NON],216
+Cass,South Plattsmouth,Proposed Amendment No. 2,For [NON],422
+Cass,South Plattsmouth,Proposed Amendment No. 2,Against [NON],336
+Cass,Weeping Water 1st Ward,Proposed Amendment No. 2,For [NON],162
+Cass,Weeping Water 1st Ward,Proposed Amendment No. 2,Against [NON],110
+Cass,Weeping Water 2nd Ward,Proposed Amendment No. 2,For [NON],176
+Cass,Weeping Water 2nd Ward,Proposed Amendment No. 2,Against [NON],106
+Cass,1st Ward - 1st Precinct,Proposed Amendment No. 2,For [NON],248
+Cass,1st Ward - 1st Precinct,Proposed Amendment No. 2,Against [NON],100
+Cass,1st Ward - 2nd Precinct,Proposed Amendment No. 2,For [NON],180
+Cass,1st Ward - 2nd Precinct,Proposed Amendment No. 2,Against [NON],138
+Cass,2nd Ward - 1st Precinct,Proposed Amendment No. 2,For [NON],220
+Cass,2nd Ward - 1st Precinct,Proposed Amendment No. 2,Against [NON],144
+Cass,2nd Ward - 2nd Precinct,Proposed Amendment No. 2,For [NON],218
+Cass,2nd Ward - 2nd Precinct,Proposed Amendment No. 2,Against [NON],107
+Cass,3rd Ward - 1st Precinct,Proposed Amendment No. 2,For [NON],212
+Cass,3rd Ward - 1st Precinct,Proposed Amendment No. 2,Against [NON],143
+Cass,3rd Ward - 2nd Precinct,Proposed Amendment No. 2,For [NON],190
+Cass,3rd Ward - 2nd Precinct,Proposed Amendment No. 2,Against [NON],123
+Cass,4th Ward - 1st Precinct,Proposed Amendment No. 2,For [NON],148
+Cass,4th Ward - 1st Precinct,Proposed Amendment No. 2,Against [NON],90
+Cass,4th Ward - 2nd Precinct,Proposed Amendment No. 2,For [NON],206
+Cass,4th Ward - 2nd Precinct,Proposed Amendment No. 2,Against [NON],140
+Cass,Tipton,Initiative Measure 428,For [NON],960
+Cass,Tipton,Initiative Measure 428,Against [NON],197
+Cass,McKelverly,Initiative Measure 428,For [NON],193
+Cass,McKelverly,Initiative Measure 428,Against [NON],58
+Cass,Salt Creek,Initiative Measure 428,For [NON],390
+Cass,Salt Creek,Initiative Measure 428,Against [NON],86
+Cass,Stove Creek,Initiative Measure 428,For [NON],428
+Cass,Stove Creek,Initiative Measure 428,Against [NON],117
+Cass,Murdock,Initiative Measure 428,For [NON],303
+Cass,Murdock,Initiative Measure 428,Against [NON],64
+Cass,South Bend,Initiative Measure 428,For [NON],495
+Cass,South Bend,Initiative Measure 428,Against [NON],82
+Cass,Buccaneer Bay,Initiative Measure 428,For [NON],716
+Cass,Buccaneer Bay,Initiative Measure 428,Against [NON],152
+Cass,Center,Initiative Measure 428,For [NON],244
+Cass,Center,Initiative Measure 428,Against [NON],67
+Cass,East Louisville,Initiative Measure 428,For [NON],406
+Cass,East Louisville,Initiative Measure 428,Against [NON],76
+Cass,West Louisville,Initiative Measure 428,For [NON],472
+Cass,West Louisville,Initiative Measure 428,Against [NON],114
+Cass,Avoca,Initiative Measure 428,For [NON],200
+Cass,Avoca,Initiative Measure 428,Against [NON],60
+Cass,Mount Pleasant,Initiative Measure 428,For [NON],108
+Cass,Mount Pleasant,Initiative Measure 428,Against [NON],22
+Cass,Eight Mile Grove,Initiative Measure 428,For [NON],556
+Cass,Eight Mile Grove,Initiative Measure 428,Against [NON],97
+Cass,Nehawka,Initiative Measure 428,For [NON],143
+Cass,Nehawka,Initiative Measure 428,Against [NON],38
+Cass,Liberty,Initiative Measure 428,For [NON],292
+Cass,Liberty,Initiative Measure 428,Against [NON],54
+Cass,North Rock Bluff,Initiative Measure 428,For [NON],514
+Cass,North Rock Bluff,Initiative Measure 428,Against [NON],101
+Cass,South Rock Bluff,Initiative Measure 428,For [NON],889
+Cass,South Rock Bluff,Initiative Measure 428,Against [NON],162
+Cass,West Rock Bluff,Initiative Measure 428,For [NON],284
+Cass,West Rock Bluff,Initiative Measure 428,Against [NON],56
+Cass,North Plattsmouth,Initiative Measure 428,For [NON],456
+Cass,North Plattsmouth,Initiative Measure 428,Against [NON],79
+Cass,South Plattsmouth,Initiative Measure 428,For [NON],656
+Cass,South Plattsmouth,Initiative Measure 428,Against [NON],119
+Cass,Weeping Water 1st Ward,Initiative Measure 428,For [NON],237
+Cass,Weeping Water 1st Ward,Initiative Measure 428,Against [NON],44
+Cass,Weeping Water 2nd Ward,Initiative Measure 428,For [NON],257
+Cass,Weeping Water 2nd Ward,Initiative Measure 428,Against [NON],39
+Cass,1st Ward - 1st Precinct,Initiative Measure 428,For [NON],302
+Cass,1st Ward - 1st Precinct,Initiative Measure 428,Against [NON],54
+Cass,1st Ward - 2nd Precinct,Initiative Measure 428,For [NON],257
+Cass,1st Ward - 2nd Precinct,Initiative Measure 428,Against [NON],67
+Cass,2nd Ward - 1st Precinct,Initiative Measure 428,For [NON],299
+Cass,2nd Ward - 1st Precinct,Initiative Measure 428,Against [NON],68
+Cass,2nd Ward - 2nd Precinct,Initiative Measure 428,For [NON],280
+Cass,2nd Ward - 2nd Precinct,Initiative Measure 428,Against [NON],62
+Cass,3rd Ward - 1st Precinct,Initiative Measure 428,For [NON],292
+Cass,3rd Ward - 1st Precinct,Initiative Measure 428,Against [NON],69
+Cass,3rd Ward - 2nd Precinct,Initiative Measure 428,For [NON],269
+Cass,3rd Ward - 2nd Precinct,Initiative Measure 428,Against [NON],54
+Cass,4th Ward - 1st Precinct,Initiative Measure 428,For [NON],214
+Cass,4th Ward - 1st Precinct,Initiative Measure 428,Against [NON],36
+Cass,4th Ward - 2nd Precinct,Initiative Measure 428,For [NON],280
+Cass,4th Ward - 2nd Precinct,Initiative Measure 428,Against [NON],76
+Cass,Tipton,Initiative Measure 429,For [NON],817
+Cass,Tipton,Initiative Measure 429,Against [NON],390
+Cass,McKelverly,Initiative Measure 429,For [NON],172
+Cass,McKelverly,Initiative Measure 429,Against [NON],93
+Cass,Salt Creek,Initiative Measure 429,For [NON],361
+Cass,Salt Creek,Initiative Measure 429,Against [NON],138
+Cass,Stove Creek,Initiative Measure 429,For [NON],386
+Cass,Stove Creek,Initiative Measure 429,Against [NON],190
+Cass,Murdock,Initiative Measure 429,For [NON],248
+Cass,Murdock,Initiative Measure 429,Against [NON],135
+Cass,South Bend,Initiative Measure 429,For [NON],438
+Cass,South Bend,Initiative Measure 429,Against [NON],176
+Cass,Buccaneer Bay,Initiative Measure 429,For [NON],655
+Cass,Buccaneer Bay,Initiative Measure 429,Against [NON],241
+Cass,Center,Initiative Measure 429,For [NON],219
+Cass,Center,Initiative Measure 429,Against [NON],112
+Cass,East Louisville,Initiative Measure 429,For [NON],370
+Cass,East Louisville,Initiative Measure 429,Against [NON],140
+Cass,West Louisville,Initiative Measure 429,For [NON],414
+Cass,West Louisville,Initiative Measure 429,Against [NON],207
+Cass,Avoca,Initiative Measure 429,For [NON],178
+Cass,Avoca,Initiative Measure 429,Against [NON],98
+Cass,Mount Pleasant,Initiative Measure 429,For [NON],98
+Cass,Mount Pleasant,Initiative Measure 429,Against [NON],41
+Cass,Eight Mile Grove,Initiative Measure 429,For [NON],508
+Cass,Eight Mile Grove,Initiative Measure 429,Against [NON],169
+Cass,Nehawka,Initiative Measure 429,For [NON],134
+Cass,Nehawka,Initiative Measure 429,Against [NON],56
+Cass,Liberty,Initiative Measure 429,For [NON],261
+Cass,Liberty,Initiative Measure 429,Against [NON],89
+Cass,North Rock Bluff,Initiative Measure 429,For [NON],424
+Cass,North Rock Bluff,Initiative Measure 429,Against [NON],206
+Cass,South Rock Bluff,Initiative Measure 429,For [NON],750
+Cass,South Rock Bluff,Initiative Measure 429,Against [NON],343
+Cass,West Rock Bluff,Initiative Measure 429,For [NON],244
+Cass,West Rock Bluff,Initiative Measure 429,Against [NON],129
+Cass,North Plattsmouth,Initiative Measure 429,For [NON],354
+Cass,North Plattsmouth,Initiative Measure 429,Against [NON],195
+Cass,South Plattsmouth,Initiative Measure 429,For [NON],521
+Cass,South Plattsmouth,Initiative Measure 429,Against [NON],289
+Cass,Weeping Water 1st Ward,Initiative Measure 429,For [NON],217
+Cass,Weeping Water 1st Ward,Initiative Measure 429,Against [NON],82
+Cass,Weeping Water 2nd Ward,Initiative Measure 429,For [NON],233
+Cass,Weeping Water 2nd Ward,Initiative Measure 429,Against [NON],73
+Cass,1st Ward - 1st Precinct,Initiative Measure 429,For [NON],254
+Cass,1st Ward - 1st Precinct,Initiative Measure 429,Against [NON],111
+Cass,1st Ward - 2nd Precinct,Initiative Measure 429,For [NON],224
+Cass,1st Ward - 2nd Precinct,Initiative Measure 429,Against [NON],114
+Cass,2nd Ward - 1st Precinct,Initiative Measure 429,For [NON],267
+Cass,2nd Ward - 1st Precinct,Initiative Measure 429,Against [NON],122
+Cass,2nd Ward - 2nd Precinct,Initiative Measure 429,For [NON],232
+Cass,2nd Ward - 2nd Precinct,Initiative Measure 429,Against [NON],116
+Cass,3rd Ward - 1st Precinct,Initiative Measure 429,For [NON],257
+Cass,3rd Ward - 1st Precinct,Initiative Measure 429,Against [NON],113
+Cass,3rd Ward - 2nd Precinct,Initiative Measure 429,For [NON],237
+Cass,3rd Ward - 2nd Precinct,Initiative Measure 429,Against [NON],102
+Cass,4th Ward - 1st Precinct,Initiative Measure 429,For [NON],190
+Cass,4th Ward - 1st Precinct,Initiative Measure 429,Against [NON],71
+Cass,4th Ward - 2nd Precinct,Initiative Measure 429,For [NON],252
+Cass,4th Ward - 2nd Precinct,Initiative Measure 429,Against [NON],108
+Cass,Tipton,Initiative Measure 430,For [NON],838
+Cass,Tipton,Initiative Measure 430,Against [NON],374
+Cass,McKelverly,Initiative Measure 430,For [NON],180
+Cass,McKelverly,Initiative Measure 430,Against [NON],87
+Cass,Salt Creek,Initiative Measure 430,For [NON],361
+Cass,Salt Creek,Initiative Measure 430,Against [NON],147
+Cass,Stove Creek,Initiative Measure 430,For [NON],394
+Cass,Stove Creek,Initiative Measure 430,Against [NON],185
+Cass,Murdock,Initiative Measure 430,For [NON],254
+Cass,Murdock,Initiative Measure 430,Against [NON],135
+Cass,South Bend,Initiative Measure 430,For [NON],441
+Cass,South Bend,Initiative Measure 430,Against [NON],178
+Cass,Buccaneer Bay,Initiative Measure 430,For [NON],667
+Cass,Buccaneer Bay,Initiative Measure 430,Against [NON],229
+Cass,Center,Initiative Measure 430,For [NON],215
+Cass,Center,Initiative Measure 430,Against [NON],114
+Cass,East Louisville,Initiative Measure 430,For [NON],378
+Cass,East Louisville,Initiative Measure 430,Against [NON],137
+Cass,West Louisville,Initiative Measure 430,For [NON],410
+Cass,West Louisville,Initiative Measure 430,Against [NON],216
+Cass,Avoca,Initiative Measure 430,For [NON],166
+Cass,Avoca,Initiative Measure 430,Against [NON],108
+Cass,Mount Pleasant,Initiative Measure 430,For [NON],96
+Cass,Mount Pleasant,Initiative Measure 430,Against [NON],47
+Cass,Eight Mile Grove,Initiative Measure 430,For [NON],511
+Cass,Eight Mile Grove,Initiative Measure 430,Against [NON],168
+Cass,Nehawka,Initiative Measure 430,For [NON],144
+Cass,Nehawka,Initiative Measure 430,Against [NON],50
+Cass,Liberty,Initiative Measure 430,For [NON],253
+Cass,Liberty,Initiative Measure 430,Against [NON],100
+Cass,North Rock Bluff,Initiative Measure 430,For [NON],442
+Cass,North Rock Bluff,Initiative Measure 430,Against [NON],197
+Cass,South Rock Bluff,Initiative Measure 430,For [NON],756
+Cass,South Rock Bluff,Initiative Measure 430,Against [NON],343
+Cass,West Rock Bluff,Initiative Measure 430,For [NON],239
+Cass,West Rock Bluff,Initiative Measure 430,Against [NON],138
+Cass,North Plattsmouth,Initiative Measure 430,For [NON],356
+Cass,North Plattsmouth,Initiative Measure 430,Against [NON],193
+Cass,South Plattsmouth,Initiative Measure 430,For [NON],515
+Cass,South Plattsmouth,Initiative Measure 430,Against [NON],299
+Cass,Weeping Water 1st Ward,Initiative Measure 430,For [NON],222
+Cass,Weeping Water 1st Ward,Initiative Measure 430,Against [NON],79
+Cass,Weeping Water 2nd Ward,Initiative Measure 430,For [NON],236
+Cass,Weeping Water 2nd Ward,Initiative Measure 430,Against [NON],70
+Cass,1st Ward - 1st Precinct,Initiative Measure 430,For [NON],261
+Cass,1st Ward - 1st Precinct,Initiative Measure 430,Against [NON],110
+Cass,1st Ward - 2nd Precinct,Initiative Measure 430,For [NON],236
+Cass,1st Ward - 2nd Precinct,Initiative Measure 430,Against [NON],108
+Cass,2nd Ward - 1st Precinct,Initiative Measure 430,For [NON],255
+Cass,2nd Ward - 1st Precinct,Initiative Measure 430,Against [NON],139
+Cass,2nd Ward - 2nd Precinct,Initiative Measure 430,For [NON],244
+Cass,2nd Ward - 2nd Precinct,Initiative Measure 430,Against [NON],112
+Cass,3rd Ward - 1st Precinct,Initiative Measure 430,For [NON],257
+Cass,3rd Ward - 1st Precinct,Initiative Measure 430,Against [NON],115
+Cass,3rd Ward - 2nd Precinct,Initiative Measure 430,For [NON],239
+Cass,3rd Ward - 2nd Precinct,Initiative Measure 430,Against [NON],97
+Cass,4th Ward - 1st Precinct,Initiative Measure 430,For [NON],206
+Cass,4th Ward - 1st Precinct,Initiative Measure 430,Against [NON],59
+Cass,4th Ward - 2nd Precinct,Initiative Measure 430,For [NON],259
+Cass,4th Ward - 2nd Precinct,Initiative Measure 430,Against [NON],102
+Cass,Tipton,Initiative Measure 431,For [NON],853
+Cass,Tipton,Initiative Measure 431,Against [NON],348
+Cass,McKelverly,Initiative Measure 431,For [NON],184
+Cass,McKelverly,Initiative Measure 431,Against [NON],80
+Cass,Salt Creek,Initiative Measure 431,For [NON],382
+Cass,Salt Creek,Initiative Measure 431,Against [NON],122
+Cass,Stove Creek,Initiative Measure 431,For [NON],419
+Cass,Stove Creek,Initiative Measure 431,Against [NON],157
+Cass,Murdock,Initiative Measure 431,For [NON],262
+Cass,Murdock,Initiative Measure 431,Against [NON],122
+Cass,South Bend,Initiative Measure 431,For [NON],459
+Cass,South Bend,Initiative Measure 431,Against [NON],159
+Cass,Buccaneer Bay,Initiative Measure 431,For [NON],703
+Cass,Buccaneer Bay,Initiative Measure 431,Against [NON],192
+Cass,Center,Initiative Measure 431,For [NON],230
+Cass,Center,Initiative Measure 431,Against [NON],102
+Cass,East Louisville,Initiative Measure 431,For [NON],398
+Cass,East Louisville,Initiative Measure 431,Against [NON],118
+Cass,West Louisville,Initiative Measure 431,For [NON],442
+Cass,West Louisville,Initiative Measure 431,Against [NON],182
+Cass,Avoca,Initiative Measure 431,For [NON],177
+Cass,Avoca,Initiative Measure 431,Against [NON],96
+Cass,Mount Pleasant,Initiative Measure 431,For [NON],104
+Cass,Mount Pleasant,Initiative Measure 431,Against [NON],36
+Cass,Eight Mile Grove,Initiative Measure 431,For [NON],521
+Cass,Eight Mile Grove,Initiative Measure 431,Against [NON],152
+Cass,Nehawka,Initiative Measure 431,For [NON],140
+Cass,Nehawka,Initiative Measure 431,Against [NON],53
+Cass,Liberty,Initiative Measure 431,For [NON],269
+Cass,Liberty,Initiative Measure 431,Against [NON],82
+Cass,North Rock Bluff,Initiative Measure 431,For [NON],450
+Cass,North Rock Bluff,Initiative Measure 431,Against [NON],183
+Cass,South Rock Bluff,Initiative Measure 431,For [NON],791
+Cass,South Rock Bluff,Initiative Measure 431,Against [NON],301
+Cass,West Rock Bluff,Initiative Measure 431,For [NON],253
+Cass,West Rock Bluff,Initiative Measure 431,Against [NON],112
+Cass,North Plattsmouth,Initiative Measure 431,For [NON],384
+Cass,North Plattsmouth,Initiative Measure 431,Against [NON],161
+Cass,South Plattsmouth,Initiative Measure 431,For [NON],561
+Cass,South Plattsmouth,Initiative Measure 431,Against [NON],248
+Cass,Weeping Water 1st Ward,Initiative Measure 431,For [NON],233
+Cass,Weeping Water 1st Ward,Initiative Measure 431,Against [NON],68
+Cass,Weeping Water 2nd Ward,Initiative Measure 431,For [NON],241
+Cass,Weeping Water 2nd Ward,Initiative Measure 431,Against [NON],67
+Cass,1st Ward - 1st Precinct,Initiative Measure 431,For [NON],273
+Cass,1st Ward - 1st Precinct,Initiative Measure 431,Against [NON],91
+Cass,1st Ward - 2nd Precinct,Initiative Measure 431,For [NON],246
+Cass,1st Ward - 2nd Precinct,Initiative Measure 431,Against [NON],95
+Cass,2nd Ward - 1st Precinct,Initiative Measure 431,For [NON],269
+Cass,2nd Ward - 1st Precinct,Initiative Measure 431,Against [NON],121
+Cass,2nd Ward - 2nd Precinct,Initiative Measure 431,For [NON],240
+Cass,2nd Ward - 2nd Precinct,Initiative Measure 431,Against [NON],110
+Cass,3rd Ward - 1st Precinct,Initiative Measure 431,For [NON],273
+Cass,3rd Ward - 1st Precinct,Initiative Measure 431,Against [NON],95
+Cass,3rd Ward - 2nd Precinct,Initiative Measure 431,For [NON],253
+Cass,3rd Ward - 2nd Precinct,Initiative Measure 431,Against [NON],82
+Cass,4th Ward - 1st Precinct,Initiative Measure 431,For [NON],189
+Cass,4th Ward - 1st Precinct,Initiative Measure 431,Against [NON],74
+Cass,4th Ward - 2nd Precinct,Initiative Measure 431,For [NON],256
+Cass,4th Ward - 2nd Precinct,Initiative Measure 431,Against [NON],100

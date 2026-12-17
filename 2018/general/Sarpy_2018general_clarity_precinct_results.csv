@@ -1,0 +1,3628 @@
+county,precinct,contest,candidate,votes
+Sarpy,Precinct 1,US Senator,Deb Fischer,375
+Sarpy,Precinct 1,US Senator,Jane Raybould,402
+Sarpy,Precinct 1,US Senator,Jim Schultz,27
+Sarpy,Precinct 1,US Senator,WRITE-IN,1
+Sarpy,Precinct 2,US Senator,Deb Fischer,482
+Sarpy,Precinct 2,US Senator,Jane Raybould,287
+Sarpy,Precinct 2,US Senator,Jim Schultz,25
+Sarpy,Precinct 2,US Senator,WRITE-IN,0
+Sarpy,Precinct 3,US Senator,Deb Fischer,611
+Sarpy,Precinct 3,US Senator,Jane Raybould,527
+Sarpy,Precinct 3,US Senator,Jim Schultz,65
+Sarpy,Precinct 3,US Senator,WRITE-IN,4
+Sarpy,Precinct 4,US Senator,Deb Fischer,594
+Sarpy,Precinct 4,US Senator,Jane Raybould,443
+Sarpy,Precinct 4,US Senator,Jim Schultz,43
+Sarpy,Precinct 4,US Senator,WRITE-IN,2
+Sarpy,Precinct 5,US Senator,Deb Fischer,484
+Sarpy,Precinct 5,US Senator,Jane Raybould,357
+Sarpy,Precinct 5,US Senator,Jim Schultz,35
+Sarpy,Precinct 5,US Senator,WRITE-IN,0
+Sarpy,Precinct 6,US Senator,Deb Fischer,544
+Sarpy,Precinct 6,US Senator,Jane Raybould,443
+Sarpy,Precinct 6,US Senator,Jim Schultz,42
+Sarpy,Precinct 6,US Senator,WRITE-IN,2
+Sarpy,Precinct 7,US Senator,Deb Fischer,506
+Sarpy,Precinct 7,US Senator,Jane Raybould,348
+Sarpy,Precinct 7,US Senator,Jim Schultz,49
+Sarpy,Precinct 7,US Senator,WRITE-IN,1
+Sarpy,Precinct 8,US Senator,Deb Fischer,609
+Sarpy,Precinct 8,US Senator,Jane Raybould,323
+Sarpy,Precinct 8,US Senator,Jim Schultz,30
+Sarpy,Precinct 8,US Senator,WRITE-IN,1
+Sarpy,Precinct 9,US Senator,Deb Fischer,460
+Sarpy,Precinct 9,US Senator,Jane Raybould,357
+Sarpy,Precinct 9,US Senator,Jim Schultz,49
+Sarpy,Precinct 9,US Senator,WRITE-IN,2
+Sarpy,Precinct 10,US Senator,Deb Fischer,365
+Sarpy,Precinct 10,US Senator,Jane Raybould,261
+Sarpy,Precinct 10,US Senator,Jim Schultz,37
+Sarpy,Precinct 10,US Senator,WRITE-IN,1
+Sarpy,Precinct 11,US Senator,Deb Fischer,868
+Sarpy,Precinct 11,US Senator,Jane Raybould,519
+Sarpy,Precinct 11,US Senator,Jim Schultz,63
+Sarpy,Precinct 11,US Senator,WRITE-IN,3
+Sarpy,Precinct 12,US Senator,Deb Fischer,823
+Sarpy,Precinct 12,US Senator,Jane Raybould,442
+Sarpy,Precinct 12,US Senator,Jim Schultz,45
+Sarpy,Precinct 12,US Senator,WRITE-IN,0
+Sarpy,Precinct 13,US Senator,Deb Fischer,849
+Sarpy,Precinct 13,US Senator,Jane Raybould,521
+Sarpy,Precinct 13,US Senator,Jim Schultz,56
+Sarpy,Precinct 13,US Senator,WRITE-IN,1
+Sarpy,Precinct 16,US Senator,Deb Fischer,576
+Sarpy,Precinct 16,US Senator,Jane Raybould,506
+Sarpy,Precinct 16,US Senator,Jim Schultz,44
+Sarpy,Precinct 16,US Senator,WRITE-IN,0
+Sarpy,Precinct 17,US Senator,Deb Fischer,587
+Sarpy,Precinct 17,US Senator,Jane Raybould,498
+Sarpy,Precinct 17,US Senator,Jim Schultz,35
+Sarpy,Precinct 17,US Senator,WRITE-IN,2
+Sarpy,Precinct 18,US Senator,Deb Fischer,389
+Sarpy,Precinct 18,US Senator,Jane Raybould,427
+Sarpy,Precinct 18,US Senator,Jim Schultz,36
+Sarpy,Precinct 18,US Senator,WRITE-IN,0
+Sarpy,Precinct 19,US Senator,Deb Fischer,1139
+Sarpy,Precinct 19,US Senator,Jane Raybould,683
+Sarpy,Precinct 19,US Senator,Jim Schultz,55
+Sarpy,Precinct 19,US Senator,WRITE-IN,2
+Sarpy,Precinct 20,US Senator,Deb Fischer,646
+Sarpy,Precinct 20,US Senator,Jane Raybould,599
+Sarpy,Precinct 20,US Senator,Jim Schultz,42
+Sarpy,Precinct 20,US Senator,WRITE-IN,1
+Sarpy,Precinct 21,US Senator,Deb Fischer,1158
+Sarpy,Precinct 21,US Senator,Jane Raybould,631
+Sarpy,Precinct 21,US Senator,Jim Schultz,60
+Sarpy,Precinct 21,US Senator,WRITE-IN,0
+Sarpy,Precinct 22,US Senator,Deb Fischer,531
+Sarpy,Precinct 22,US Senator,Jane Raybould,471
+Sarpy,Precinct 22,US Senator,Jim Schultz,61
+Sarpy,Precinct 22,US Senator,WRITE-IN,2
+Sarpy,Precinct 23,US Senator,Deb Fischer,1125
+Sarpy,Precinct 23,US Senator,Jane Raybould,573
+Sarpy,Precinct 23,US Senator,Jim Schultz,65
+Sarpy,Precinct 23,US Senator,WRITE-IN,1
+Sarpy,Precinct 24,US Senator,Deb Fischer,545
+Sarpy,Precinct 24,US Senator,Jane Raybould,281
+Sarpy,Precinct 24,US Senator,Jim Schultz,36
+Sarpy,Precinct 24,US Senator,WRITE-IN,0
+Sarpy,Precinct 25,US Senator,Deb Fischer,482
+Sarpy,Precinct 25,US Senator,Jane Raybould,359
+Sarpy,Precinct 25,US Senator,Jim Schultz,45
+Sarpy,Precinct 25,US Senator,WRITE-IN,3
+Sarpy,Precinct 26,US Senator,Deb Fischer,589
+Sarpy,Precinct 26,US Senator,Jane Raybould,411
+Sarpy,Precinct 26,US Senator,Jim Schultz,58
+Sarpy,Precinct 26,US Senator,WRITE-IN,1
+Sarpy,Precinct 31,US Senator,Deb Fischer,1265
+Sarpy,Precinct 31,US Senator,Jane Raybould,846
+Sarpy,Precinct 31,US Senator,Jim Schultz,73
+Sarpy,Precinct 31,US Senator,WRITE-IN,1
+Sarpy,Precinct 32,US Senator,Deb Fischer,554
+Sarpy,Precinct 32,US Senator,Jane Raybould,417
+Sarpy,Precinct 32,US Senator,Jim Schultz,44
+Sarpy,Precinct 32,US Senator,WRITE-IN,0
+Sarpy,Precinct 33,US Senator,Deb Fischer,578
+Sarpy,Precinct 33,US Senator,Jane Raybould,561
+Sarpy,Precinct 33,US Senator,Jim Schultz,49
+Sarpy,Precinct 33,US Senator,WRITE-IN,0
+Sarpy,Precinct 34,US Senator,Deb Fischer,611
+Sarpy,Precinct 34,US Senator,Jane Raybould,573
+Sarpy,Precinct 34,US Senator,Jim Schultz,75
+Sarpy,Precinct 34,US Senator,WRITE-IN,0
+Sarpy,Precinct 35,US Senator,Deb Fischer,640
+Sarpy,Precinct 35,US Senator,Jane Raybould,491
+Sarpy,Precinct 35,US Senator,Jim Schultz,47
+Sarpy,Precinct 35,US Senator,WRITE-IN,3
+Sarpy,Precinct 36,US Senator,Deb Fischer,858
+Sarpy,Precinct 36,US Senator,Jane Raybould,383
+Sarpy,Precinct 36,US Senator,Jim Schultz,33
+Sarpy,Precinct 36,US Senator,WRITE-IN,2
+Sarpy,Precinct 37,US Senator,Deb Fischer,1250
+Sarpy,Precinct 37,US Senator,Jane Raybould,711
+Sarpy,Precinct 37,US Senator,Jim Schultz,70
+Sarpy,Precinct 37,US Senator,WRITE-IN,2
+Sarpy,Precinct 38,US Senator,Deb Fischer,704
+Sarpy,Precinct 38,US Senator,Jane Raybould,481
+Sarpy,Precinct 38,US Senator,Jim Schultz,51
+Sarpy,Precinct 38,US Senator,WRITE-IN,1
+Sarpy,Precinct 39,US Senator,Deb Fischer,851
+Sarpy,Precinct 39,US Senator,Jane Raybould,500
+Sarpy,Precinct 39,US Senator,Jim Schultz,47
+Sarpy,Precinct 39,US Senator,WRITE-IN,0
+Sarpy,Precinct 40,US Senator,Deb Fischer,686
+Sarpy,Precinct 40,US Senator,Jane Raybould,447
+Sarpy,Precinct 40,US Senator,Jim Schultz,55
+Sarpy,Precinct 40,US Senator,WRITE-IN,1
+Sarpy,Precinct 41,US Senator,Deb Fischer,1037
+Sarpy,Precinct 41,US Senator,Jane Raybould,593
+Sarpy,Precinct 41,US Senator,Jim Schultz,58
+Sarpy,Precinct 41,US Senator,WRITE-IN,0
+Sarpy,Precinct 42,US Senator,Deb Fischer,721
+Sarpy,Precinct 42,US Senator,Jane Raybould,487
+Sarpy,Precinct 42,US Senator,Jim Schultz,64
+Sarpy,Precinct 42,US Senator,WRITE-IN,1
+Sarpy,Precinct 46,US Senator,Deb Fischer,733
+Sarpy,Precinct 46,US Senator,Jane Raybould,250
+Sarpy,Precinct 46,US Senator,Jim Schultz,36
+Sarpy,Precinct 46,US Senator,WRITE-IN,0
+Sarpy,Precinct 47,US Senator,Deb Fischer,417
+Sarpy,Precinct 47,US Senator,Jane Raybould,187
+Sarpy,Precinct 47,US Senator,Jim Schultz,25
+Sarpy,Precinct 47,US Senator,WRITE-IN,0
+Sarpy,Precinct 48,US Senator,Deb Fischer,1134
+Sarpy,Precinct 48,US Senator,Jane Raybould,551
+Sarpy,Precinct 48,US Senator,Jim Schultz,58
+Sarpy,Precinct 48,US Senator,WRITE-IN,0
+Sarpy,Precinct 49,US Senator,Deb Fischer,856
+Sarpy,Precinct 49,US Senator,Jane Raybould,538
+Sarpy,Precinct 49,US Senator,Jim Schultz,59
+Sarpy,Precinct 49,US Senator,WRITE-IN,0
+Sarpy,Precinct 51,US Senator,Deb Fischer,1319
+Sarpy,Precinct 51,US Senator,Jane Raybould,773
+Sarpy,Precinct 51,US Senator,Jim Schultz,61
+Sarpy,Precinct 51,US Senator,WRITE-IN,0
+Sarpy,Precinct 52,US Senator,Deb Fischer,1131
+Sarpy,Precinct 52,US Senator,Jane Raybould,745
+Sarpy,Precinct 52,US Senator,Jim Schultz,66
+Sarpy,Precinct 52,US Senator,WRITE-IN,2
+Sarpy,Precinct 53,US Senator,Deb Fischer,807
+Sarpy,Precinct 53,US Senator,Jane Raybould,696
+Sarpy,Precinct 53,US Senator,Jim Schultz,55
+Sarpy,Precinct 53,US Senator,WRITE-IN,0
+Sarpy,Precinct 54,US Senator,Deb Fischer,813
+Sarpy,Precinct 54,US Senator,Jane Raybould,620
+Sarpy,Precinct 54,US Senator,Jim Schultz,55
+Sarpy,Precinct 54,US Senator,WRITE-IN,1
+Sarpy,Precinct 55,US Senator,Deb Fischer,992
+Sarpy,Precinct 55,US Senator,Jane Raybould,689
+Sarpy,Precinct 55,US Senator,Jim Schultz,56
+Sarpy,Precinct 55,US Senator,WRITE-IN,1
+Sarpy,Precinct 56,US Senator,Deb Fischer,661
+Sarpy,Precinct 56,US Senator,Jane Raybould,457
+Sarpy,Precinct 56,US Senator,Jim Schultz,47
+Sarpy,Precinct 56,US Senator,WRITE-IN,0
+Sarpy,Precinct 57,US Senator,Deb Fischer,538
+Sarpy,Precinct 57,US Senator,Jane Raybould,488
+Sarpy,Precinct 57,US Senator,Jim Schultz,42
+Sarpy,Precinct 57,US Senator,WRITE-IN,0
+Sarpy,Precinct 58,US Senator,Deb Fischer,693
+Sarpy,Precinct 58,US Senator,Jane Raybould,269
+Sarpy,Precinct 58,US Senator,Jim Schultz,17
+Sarpy,Precinct 58,US Senator,WRITE-IN,1
+Sarpy,Precinct 59,US Senator,Deb Fischer,715
+Sarpy,Precinct 59,US Senator,Jane Raybould,287
+Sarpy,Precinct 59,US Senator,Jim Schultz,45
+Sarpy,Precinct 59,US Senator,WRITE-IN,0
+Sarpy,Precinct 60,US Senator,Deb Fischer,567
+Sarpy,Precinct 60,US Senator,Jane Raybould,346
+Sarpy,Precinct 60,US Senator,Jim Schultz,36
+Sarpy,Precinct 60,US Senator,WRITE-IN,1
+Sarpy,Precinct 61,US Senator,Deb Fischer,1753
+Sarpy,Precinct 61,US Senator,Jane Raybould,808
+Sarpy,Precinct 61,US Senator,Jim Schultz,70
+Sarpy,Precinct 61,US Senator,WRITE-IN,2
+Sarpy,Precinct 62,US Senator,Deb Fischer,759
+Sarpy,Precinct 62,US Senator,Jane Raybould,573
+Sarpy,Precinct 62,US Senator,Jim Schultz,67
+Sarpy,Precinct 62,US Senator,WRITE-IN,2
+Sarpy,Precinct 1,US Representative District 1,Jeff Fortenberry,397
+Sarpy,Precinct 1,US Representative District 1,Jessica McClure,406
+Sarpy,Precinct 1,US Representative District 1,WRITE-IN,0
+Sarpy,Precinct 2,US Representative District 1,Jeff Fortenberry,514
+Sarpy,Precinct 2,US Representative District 1,Jessica McClure,274
+Sarpy,Precinct 2,US Representative District 1,WRITE-IN,1
+Sarpy,Precinct 3,US Representative District 1,Jeff Fortenberry,642
+Sarpy,Precinct 3,US Representative District 1,Jessica McClure,558
+Sarpy,Precinct 3,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 4,US Representative District 1,Jeff Fortenberry,626
+Sarpy,Precinct 4,US Representative District 1,Jessica McClure,453
+Sarpy,Precinct 4,US Representative District 1,WRITE-IN,2
+Sarpy,Precinct 5,US Representative District 1,Jeff Fortenberry,510
+Sarpy,Precinct 5,US Representative District 1,Jessica McClure,362
+Sarpy,Precinct 5,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 6,US Representative District 1,Jeff Fortenberry,566
+Sarpy,Precinct 6,US Representative District 1,Jessica McClure,462
+Sarpy,Precinct 6,US Representative District 1,WRITE-IN,2
+Sarpy,Precinct 7,US Representative District 1,Jeff Fortenberry,531
+Sarpy,Precinct 7,US Representative District 1,Jessica McClure,369
+Sarpy,Precinct 7,US Representative District 1,WRITE-IN,2
+Sarpy,Precinct 8,US Representative District 1,Jeff Fortenberry,641
+Sarpy,Precinct 8,US Representative District 1,Jessica McClure,314
+Sarpy,Precinct 8,US Representative District 1,WRITE-IN,1
+Sarpy,Precinct 9,US Representative District 1,Jeff Fortenberry,484
+Sarpy,Precinct 9,US Representative District 1,Jessica McClure,385
+Sarpy,Precinct 9,US Representative District 1,WRITE-IN,1
+Sarpy,Precinct 10,US Representative District 1,Jeff Fortenberry,393
+Sarpy,Precinct 10,US Representative District 1,Jessica McClure,267
+Sarpy,Precinct 10,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 11,US Representative District 1,Jeff Fortenberry,900
+Sarpy,Precinct 11,US Representative District 1,Jessica McClure,541
+Sarpy,Precinct 11,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 12,US Representative District 1,Jeff Fortenberry,857
+Sarpy,Precinct 12,US Representative District 1,Jessica McClure,453
+Sarpy,Precinct 12,US Representative District 1,WRITE-IN,1
+Sarpy,Precinct 13,US Representative District 1,Jeff Fortenberry,887
+Sarpy,Precinct 13,US Representative District 1,Jessica McClure,534
+Sarpy,Precinct 13,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 16,US Representative District 1,Jeff Fortenberry,615
+Sarpy,Precinct 16,US Representative District 1,Jessica McClure,502
+Sarpy,Precinct 16,US Representative District 1,WRITE-IN,1
+Sarpy,Precinct 17,US Representative District 1,Jeff Fortenberry,629
+Sarpy,Precinct 17,US Representative District 1,Jessica McClure,487
+Sarpy,Precinct 17,US Representative District 1,WRITE-IN,5
+Sarpy,Precinct 18,US Representative District 1,Jeff Fortenberry,423
+Sarpy,Precinct 18,US Representative District 1,Jessica McClure,429
+Sarpy,Precinct 18,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 19,US Representative District 1,Jeff Fortenberry,580
+Sarpy,Precinct 19,US Representative District 1,Jessica McClure,393
+Sarpy,Precinct 19,US Representative District 1,WRITE-IN,1
+Sarpy,Precinct 20,US Representative District 1,Jeff Fortenberry,682
+Sarpy,Precinct 20,US Representative District 1,Jessica McClure,602
+Sarpy,Precinct 20,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 21,US Representative District 1,Jeff Fortenberry,426
+Sarpy,Precinct 21,US Representative District 1,Jessica McClure,276
+Sarpy,Precinct 21,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 22,US Representative District 1,Jeff Fortenberry,574
+Sarpy,Precinct 22,US Representative District 1,Jessica McClure,490
+Sarpy,Precinct 22,US Representative District 1,WRITE-IN,2
+Sarpy,Precinct 24,US Representative District 1,Jeff Fortenberry,564
+Sarpy,Precinct 24,US Representative District 1,Jessica McClure,294
+Sarpy,Precinct 24,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 25,US Representative District 1,Jeff Fortenberry,498
+Sarpy,Precinct 25,US Representative District 1,Jessica McClure,387
+Sarpy,Precinct 25,US Representative District 1,WRITE-IN,3
+Sarpy,Precinct 26,US Representative District 1,Jeff Fortenberry,626
+Sarpy,Precinct 26,US Representative District 1,Jessica McClure,428
+Sarpy,Precinct 26,US Representative District 1,WRITE-IN,4
+Sarpy,Precinct 19,US Representative District 2,Don Bacon,609
+Sarpy,Precinct 19,US Representative District 2,Kara Eastman,293
+Sarpy,Precinct 19,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 21,US Representative District 2,Don Bacon,808
+Sarpy,Precinct 21,US Representative District 2,Kara Eastman,341
+Sarpy,Precinct 21,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 23,US Representative District 2,Don Bacon,1196
+Sarpy,Precinct 23,US Representative District 2,Kara Eastman,566
+Sarpy,Precinct 23,US Representative District 2,WRITE-IN,3
+Sarpy,Precinct 31,US Representative District 2,Don Bacon,1340
+Sarpy,Precinct 31,US Representative District 2,Kara Eastman,849
+Sarpy,Precinct 31,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 32,US Representative District 2,Don Bacon,583
+Sarpy,Precinct 32,US Representative District 2,Kara Eastman,430
+Sarpy,Precinct 32,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 33,US Representative District 2,Don Bacon,618
+Sarpy,Precinct 33,US Representative District 2,Kara Eastman,572
+Sarpy,Precinct 33,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 34,US Representative District 2,Don Bacon,676
+Sarpy,Precinct 34,US Representative District 2,Kara Eastman,587
+Sarpy,Precinct 34,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 35,US Representative District 2,Don Bacon,682
+Sarpy,Precinct 35,US Representative District 2,Kara Eastman,493
+Sarpy,Precinct 35,US Representative District 2,WRITE-IN,6
+Sarpy,Precinct 36,US Representative District 2,Don Bacon,866
+Sarpy,Precinct 36,US Representative District 2,Kara Eastman,408
+Sarpy,Precinct 36,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 37,US Representative District 2,Don Bacon,1307
+Sarpy,Precinct 37,US Representative District 2,Kara Eastman,736
+Sarpy,Precinct 37,US Representative District 2,WRITE-IN,0
+Sarpy,Precinct 38,US Representative District 2,Don Bacon,735
+Sarpy,Precinct 38,US Representative District 2,Kara Eastman,505
+Sarpy,Precinct 38,US Representative District 2,WRITE-IN,0
+Sarpy,Precinct 39,US Representative District 2,Don Bacon,898
+Sarpy,Precinct 39,US Representative District 2,Kara Eastman,502
+Sarpy,Precinct 39,US Representative District 2,WRITE-IN,0
+Sarpy,Precinct 40,US Representative District 2,Don Bacon,735
+Sarpy,Precinct 40,US Representative District 2,Kara Eastman,456
+Sarpy,Precinct 40,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 41,US Representative District 2,Don Bacon,1091
+Sarpy,Precinct 41,US Representative District 2,Kara Eastman,602
+Sarpy,Precinct 41,US Representative District 2,WRITE-IN,0
+Sarpy,Precinct 42,US Representative District 2,Don Bacon,775
+Sarpy,Precinct 42,US Representative District 2,Kara Eastman,499
+Sarpy,Precinct 42,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 46,US Representative District 2,Don Bacon,785
+Sarpy,Precinct 46,US Representative District 2,Kara Eastman,236
+Sarpy,Precinct 46,US Representative District 2,WRITE-IN,0
+Sarpy,Precinct 47,US Representative District 2,Don Bacon,440
+Sarpy,Precinct 47,US Representative District 2,Kara Eastman,198
+Sarpy,Precinct 47,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 48,US Representative District 2,Don Bacon,1196
+Sarpy,Precinct 48,US Representative District 2,Kara Eastman,545
+Sarpy,Precinct 48,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 49,US Representative District 2,Don Bacon,905
+Sarpy,Precinct 49,US Representative District 2,Kara Eastman,554
+Sarpy,Precinct 49,US Representative District 2,WRITE-IN,0
+Sarpy,Precinct 51,US Representative District 2,Don Bacon,1383
+Sarpy,Precinct 51,US Representative District 2,Kara Eastman,772
+Sarpy,Precinct 51,US Representative District 2,WRITE-IN,0
+Sarpy,Precinct 52,US Representative District 2,Don Bacon,1196
+Sarpy,Precinct 52,US Representative District 2,Kara Eastman,756
+Sarpy,Precinct 52,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 53,US Representative District 2,Don Bacon,866
+Sarpy,Precinct 53,US Representative District 2,Kara Eastman,694
+Sarpy,Precinct 53,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 54,US Representative District 2,Don Bacon,853
+Sarpy,Precinct 54,US Representative District 2,Kara Eastman,637
+Sarpy,Precinct 54,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 55,US Representative District 2,Don Bacon,1053
+Sarpy,Precinct 55,US Representative District 2,Kara Eastman,686
+Sarpy,Precinct 55,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 56,US Representative District 2,Don Bacon,707
+Sarpy,Precinct 56,US Representative District 2,Kara Eastman,462
+Sarpy,Precinct 56,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 57,US Representative District 2,Don Bacon,565
+Sarpy,Precinct 57,US Representative District 2,Kara Eastman,505
+Sarpy,Precinct 57,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 58,US Representative District 2,Don Bacon,724
+Sarpy,Precinct 58,US Representative District 2,Kara Eastman,257
+Sarpy,Precinct 58,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 59,US Representative District 2,Don Bacon,743
+Sarpy,Precinct 59,US Representative District 2,Kara Eastman,307
+Sarpy,Precinct 59,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 60,US Representative District 2,Don Bacon,618
+Sarpy,Precinct 60,US Representative District 2,Kara Eastman,334
+Sarpy,Precinct 60,US Representative District 2,WRITE-IN,1
+Sarpy,Precinct 61,US Representative District 2,Don Bacon,1830
+Sarpy,Precinct 61,US Representative District 2,Kara Eastman,812
+Sarpy,Precinct 61,US Representative District 2,WRITE-IN,3
+Sarpy,Precinct 62,US Representative District 2,Don Bacon,811
+Sarpy,Precinct 62,US Representative District 2,Kara Eastman,593
+Sarpy,Precinct 62,US Representative District 2,WRITE-IN,2
+Sarpy,Precinct 1,Governor and Lt. Governor,Ricketts/Foley,388
+Sarpy,Precinct 1,Governor and Lt. Governor,Krist/Walz,413
+Sarpy,Precinct 1,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 2,Governor and Lt. Governor,Ricketts/Foley,488
+Sarpy,Precinct 2,Governor and Lt. Governor,Krist/Walz,305
+Sarpy,Precinct 2,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 3,Governor and Lt. Governor,Ricketts/Foley,629
+Sarpy,Precinct 3,Governor and Lt. Governor,Krist/Walz,582
+Sarpy,Precinct 3,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 4,Governor and Lt. Governor,Ricketts/Foley,600
+Sarpy,Precinct 4,Governor and Lt. Governor,Krist/Walz,478
+Sarpy,Precinct 4,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 5,Governor and Lt. Governor,Ricketts/Foley,484
+Sarpy,Precinct 5,Governor and Lt. Governor,Krist/Walz,386
+Sarpy,Precinct 5,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 6,Governor and Lt. Governor,Ricketts/Foley,545
+Sarpy,Precinct 6,Governor and Lt. Governor,Krist/Walz,484
+Sarpy,Precinct 6,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 7,Governor and Lt. Governor,Ricketts/Foley,512
+Sarpy,Precinct 7,Governor and Lt. Governor,Krist/Walz,384
+Sarpy,Precinct 7,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 8,Governor and Lt. Governor,Ricketts/Foley,589
+Sarpy,Precinct 8,Governor and Lt. Governor,Krist/Walz,369
+Sarpy,Precinct 8,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 9,Governor and Lt. Governor,Ricketts/Foley,480
+Sarpy,Precinct 9,Governor and Lt. Governor,Krist/Walz,387
+Sarpy,Precinct 9,Governor and Lt. Governor,WRITE-IN,0
+Sarpy,Precinct 10,Governor and Lt. Governor,Ricketts/Foley,392
+Sarpy,Precinct 10,Governor and Lt. Governor,Krist/Walz,272
+Sarpy,Precinct 10,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 11,Governor and Lt. Governor,Ricketts/Foley,856
+Sarpy,Precinct 11,Governor and Lt. Governor,Krist/Walz,599
+Sarpy,Precinct 11,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 12,Governor and Lt. Governor,Ricketts/Foley,802
+Sarpy,Precinct 12,Governor and Lt. Governor,Krist/Walz,504
+Sarpy,Precinct 12,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 13,Governor and Lt. Governor,Ricketts/Foley,836
+Sarpy,Precinct 13,Governor and Lt. Governor,Krist/Walz,587
+Sarpy,Precinct 13,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 16,Governor and Lt. Governor,Ricketts/Foley,594
+Sarpy,Precinct 16,Governor and Lt. Governor,Krist/Walz,530
+Sarpy,Precinct 16,Governor and Lt. Governor,WRITE-IN,0
+Sarpy,Precinct 17,Governor and Lt. Governor,Ricketts/Foley,607
+Sarpy,Precinct 17,Governor and Lt. Governor,Krist/Walz,510
+Sarpy,Precinct 17,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 18,Governor and Lt. Governor,Ricketts/Foley,407
+Sarpy,Precinct 18,Governor and Lt. Governor,Krist/Walz,442
+Sarpy,Precinct 18,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 19,Governor and Lt. Governor,Ricketts/Foley,1150
+Sarpy,Precinct 19,Governor and Lt. Governor,Krist/Walz,725
+Sarpy,Precinct 19,Governor and Lt. Governor,WRITE-IN,5
+Sarpy,Precinct 20,Governor and Lt. Governor,Ricketts/Foley,668
+Sarpy,Precinct 20,Governor and Lt. Governor,Krist/Walz,619
+Sarpy,Precinct 20,Governor and Lt. Governor,WRITE-IN,0
+Sarpy,Precinct 21,Governor and Lt. Governor,Ricketts/Foley,1154
+Sarpy,Precinct 21,Governor and Lt. Governor,Krist/Walz,692
+Sarpy,Precinct 21,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 22,Governor and Lt. Governor,Ricketts/Foley,563
+Sarpy,Precinct 22,Governor and Lt. Governor,Krist/Walz,503
+Sarpy,Precinct 22,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 23,Governor and Lt. Governor,Ricketts/Foley,1153
+Sarpy,Precinct 23,Governor and Lt. Governor,Krist/Walz,608
+Sarpy,Precinct 23,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 24,Governor and Lt. Governor,Ricketts/Foley,536
+Sarpy,Precinct 24,Governor and Lt. Governor,Krist/Walz,326
+Sarpy,Precinct 24,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 25,Governor and Lt. Governor,Ricketts/Foley,478
+Sarpy,Precinct 25,Governor and Lt. Governor,Krist/Walz,411
+Sarpy,Precinct 25,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 26,Governor and Lt. Governor,Ricketts/Foley,587
+Sarpy,Precinct 26,Governor and Lt. Governor,Krist/Walz,468
+Sarpy,Precinct 26,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 31,Governor and Lt. Governor,Ricketts/Foley,1308
+Sarpy,Precinct 31,Governor and Lt. Governor,Krist/Walz,873
+Sarpy,Precinct 31,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 32,Governor and Lt. Governor,Ricketts/Foley,558
+Sarpy,Precinct 32,Governor and Lt. Governor,Krist/Walz,455
+Sarpy,Precinct 32,Governor and Lt. Governor,WRITE-IN,0
+Sarpy,Precinct 33,Governor and Lt. Governor,Ricketts/Foley,602
+Sarpy,Precinct 33,Governor and Lt. Governor,Krist/Walz,575
+Sarpy,Precinct 33,Governor and Lt. Governor,WRITE-IN,6
+Sarpy,Precinct 34,Governor and Lt. Governor,Ricketts/Foley,668
+Sarpy,Precinct 34,Governor and Lt. Governor,Krist/Walz,587
+Sarpy,Precinct 34,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 35,Governor and Lt. Governor,Ricketts/Foley,671
+Sarpy,Precinct 35,Governor and Lt. Governor,Krist/Walz,508
+Sarpy,Precinct 35,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 36,Governor and Lt. Governor,Ricketts/Foley,848
+Sarpy,Precinct 36,Governor and Lt. Governor,Krist/Walz,427
+Sarpy,Precinct 36,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 37,Governor and Lt. Governor,Ricketts/Foley,1265
+Sarpy,Precinct 37,Governor and Lt. Governor,Krist/Walz,774
+Sarpy,Precinct 37,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 38,Governor and Lt. Governor,Ricketts/Foley,699
+Sarpy,Precinct 38,Governor and Lt. Governor,Krist/Walz,535
+Sarpy,Precinct 38,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 39,Governor and Lt. Governor,Ricketts/Foley,855
+Sarpy,Precinct 39,Governor and Lt. Governor,Krist/Walz,539
+Sarpy,Precinct 39,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 40,Governor and Lt. Governor,Ricketts/Foley,706
+Sarpy,Precinct 40,Governor and Lt. Governor,Krist/Walz,482
+Sarpy,Precinct 40,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 41,Governor and Lt. Governor,Ricketts/Foley,1047
+Sarpy,Precinct 41,Governor and Lt. Governor,Krist/Walz,641
+Sarpy,Precinct 41,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 42,Governor and Lt. Governor,Ricketts/Foley,730
+Sarpy,Precinct 42,Governor and Lt. Governor,Krist/Walz,537
+Sarpy,Precinct 42,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 46,Governor and Lt. Governor,Ricketts/Foley,745
+Sarpy,Precinct 46,Governor and Lt. Governor,Krist/Walz,269
+Sarpy,Precinct 46,Governor and Lt. Governor,WRITE-IN,0
+Sarpy,Precinct 47,Governor and Lt. Governor,Ricketts/Foley,412
+Sarpy,Precinct 47,Governor and Lt. Governor,Krist/Walz,224
+Sarpy,Precinct 47,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 48,Governor and Lt. Governor,Ricketts/Foley,1160
+Sarpy,Precinct 48,Governor and Lt. Governor,Krist/Walz,578
+Sarpy,Precinct 48,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 49,Governor and Lt. Governor,Ricketts/Foley,864
+Sarpy,Precinct 49,Governor and Lt. Governor,Krist/Walz,583
+Sarpy,Precinct 49,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 51,Governor and Lt. Governor,Ricketts/Foley,1333
+Sarpy,Precinct 51,Governor and Lt. Governor,Krist/Walz,818
+Sarpy,Precinct 51,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 52,Governor and Lt. Governor,Ricketts/Foley,1180
+Sarpy,Precinct 52,Governor and Lt. Governor,Krist/Walz,759
+Sarpy,Precinct 52,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 53,Governor and Lt. Governor,Ricketts/Foley,839
+Sarpy,Precinct 53,Governor and Lt. Governor,Krist/Walz,716
+Sarpy,Precinct 53,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 54,Governor and Lt. Governor,Ricketts/Foley,847
+Sarpy,Precinct 54,Governor and Lt. Governor,Krist/Walz,635
+Sarpy,Precinct 54,Governor and Lt. Governor,WRITE-IN,4
+Sarpy,Precinct 55,Governor and Lt. Governor,Ricketts/Foley,1021
+Sarpy,Precinct 55,Governor and Lt. Governor,Krist/Walz,717
+Sarpy,Precinct 55,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 56,Governor and Lt. Governor,Ricketts/Foley,667
+Sarpy,Precinct 56,Governor and Lt. Governor,Krist/Walz,499
+Sarpy,Precinct 56,Governor and Lt. Governor,WRITE-IN,0
+Sarpy,Precinct 57,Governor and Lt. Governor,Ricketts/Foley,555
+Sarpy,Precinct 57,Governor and Lt. Governor,Krist/Walz,512
+Sarpy,Precinct 57,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 58,Governor and Lt. Governor,Ricketts/Foley,696
+Sarpy,Precinct 58,Governor and Lt. Governor,Krist/Walz,284
+Sarpy,Precinct 58,Governor and Lt. Governor,WRITE-IN,0
+Sarpy,Precinct 59,Governor and Lt. Governor,Ricketts/Foley,708
+Sarpy,Precinct 59,Governor and Lt. Governor,Krist/Walz,339
+Sarpy,Precinct 59,Governor and Lt. Governor,WRITE-IN,1
+Sarpy,Precinct 60,Governor and Lt. Governor,Ricketts/Foley,576
+Sarpy,Precinct 60,Governor and Lt. Governor,Krist/Walz,371
+Sarpy,Precinct 60,Governor and Lt. Governor,WRITE-IN,3
+Sarpy,Precinct 61,Governor and Lt. Governor,Ricketts/Foley,1757
+Sarpy,Precinct 61,Governor and Lt. Governor,Krist/Walz,880
+Sarpy,Precinct 61,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 62,Governor and Lt. Governor,Ricketts/Foley,785
+Sarpy,Precinct 62,Governor and Lt. Governor,Krist/Walz,617
+Sarpy,Precinct 62,Governor and Lt. Governor,WRITE-IN,2
+Sarpy,Precinct 1,Secretary of State,Bob Evnen,373
+Sarpy,Precinct 1,Secretary of State,Spencer Danner,417
+Sarpy,Precinct 1,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 2,Secretary of State,Bob Evnen,491
+Sarpy,Precinct 2,Secretary of State,Spencer Danner,289
+Sarpy,Precinct 2,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 3,Secretary of State,Bob Evnen,633
+Sarpy,Precinct 3,Secretary of State,Spencer Danner,552
+Sarpy,Precinct 3,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 4,Secretary of State,Bob Evnen,609
+Sarpy,Precinct 4,Secretary of State,Spencer Danner,451
+Sarpy,Precinct 4,Secretary of State,WRITE-IN,3
+Sarpy,Precinct 5,Secretary of State,Bob Evnen,475
+Sarpy,Precinct 5,Secretary of State,Spencer Danner,382
+Sarpy,Precinct 5,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 6,Secretary of State,Bob Evnen,546
+Sarpy,Precinct 6,Secretary of State,Spencer Danner,457
+Sarpy,Precinct 6,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 7,Secretary of State,Bob Evnen,497
+Sarpy,Precinct 7,Secretary of State,Spencer Danner,385
+Sarpy,Precinct 7,Secretary of State,WRITE-IN,3
+Sarpy,Precinct 8,Secretary of State,Bob Evnen,596
+Sarpy,Precinct 8,Secretary of State,Spencer Danner,339
+Sarpy,Precinct 8,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 9,Secretary of State,Bob Evnen,472
+Sarpy,Precinct 9,Secretary of State,Spencer Danner,381
+Sarpy,Precinct 9,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 10,Secretary of State,Bob Evnen,373
+Sarpy,Precinct 10,Secretary of State,Spencer Danner,277
+Sarpy,Precinct 10,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 11,Secretary of State,Bob Evnen,857
+Sarpy,Precinct 11,Secretary of State,Spencer Danner,562
+Sarpy,Precinct 11,Secretary of State,WRITE-IN,4
+Sarpy,Precinct 12,Secretary of State,Bob Evnen,817
+Sarpy,Precinct 12,Secretary of State,Spencer Danner,461
+Sarpy,Precinct 12,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 13,Secretary of State,Bob Evnen,857
+Sarpy,Precinct 13,Secretary of State,Spencer Danner,540
+Sarpy,Precinct 13,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 16,Secretary of State,Bob Evnen,583
+Sarpy,Precinct 16,Secretary of State,Spencer Danner,514
+Sarpy,Precinct 16,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 17,Secretary of State,Bob Evnen,586
+Sarpy,Precinct 17,Secretary of State,Spencer Danner,510
+Sarpy,Precinct 17,Secretary of State,WRITE-IN,3
+Sarpy,Precinct 18,Secretary of State,Bob Evnen,367
+Sarpy,Precinct 18,Secretary of State,Spencer Danner,464
+Sarpy,Precinct 18,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 19,Secretary of State,Bob Evnen,1140
+Sarpy,Precinct 19,Secretary of State,Spencer Danner,688
+Sarpy,Precinct 19,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 20,Secretary of State,Bob Evnen,651
+Sarpy,Precinct 20,Secretary of State,Spencer Danner,616
+Sarpy,Precinct 20,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 21,Secretary of State,Bob Evnen,1168
+Sarpy,Precinct 21,Secretary of State,Spencer Danner,638
+Sarpy,Precinct 21,Secretary of State,WRITE-IN,3
+Sarpy,Precinct 22,Secretary of State,Bob Evnen,547
+Sarpy,Precinct 22,Secretary of State,Spencer Danner,491
+Sarpy,Precinct 22,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 23,Secretary of State,Bob Evnen,1120
+Sarpy,Precinct 23,Secretary of State,Spencer Danner,590
+Sarpy,Precinct 23,Secretary of State,WRITE-IN,3
+Sarpy,Precinct 24,Secretary of State,Bob Evnen,539
+Sarpy,Precinct 24,Secretary of State,Spencer Danner,299
+Sarpy,Precinct 24,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 25,Secretary of State,Bob Evnen,485
+Sarpy,Precinct 25,Secretary of State,Spencer Danner,390
+Sarpy,Precinct 25,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 26,Secretary of State,Bob Evnen,604
+Sarpy,Precinct 26,Secretary of State,Spencer Danner,427
+Sarpy,Precinct 26,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 31,Secretary of State,Bob Evnen,1285
+Sarpy,Precinct 31,Secretary of State,Spencer Danner,825
+Sarpy,Precinct 31,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 32,Secretary of State,Bob Evnen,531
+Sarpy,Precinct 32,Secretary of State,Spencer Danner,449
+Sarpy,Precinct 32,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 33,Secretary of State,Bob Evnen,588
+Sarpy,Precinct 33,Secretary of State,Spencer Danner,572
+Sarpy,Precinct 33,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 34,Secretary of State,Bob Evnen,629
+Sarpy,Precinct 34,Secretary of State,Spencer Danner,605
+Sarpy,Precinct 34,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 35,Secretary of State,Bob Evnen,644
+Sarpy,Precinct 35,Secretary of State,Spencer Danner,502
+Sarpy,Precinct 35,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 36,Secretary of State,Bob Evnen,827
+Sarpy,Precinct 36,Secretary of State,Spencer Danner,393
+Sarpy,Precinct 36,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 37,Secretary of State,Bob Evnen,1242
+Sarpy,Precinct 37,Secretary of State,Spencer Danner,738
+Sarpy,Precinct 37,Secretary of State,WRITE-IN,3
+Sarpy,Precinct 38,Secretary of State,Bob Evnen,694
+Sarpy,Precinct 38,Secretary of State,Spencer Danner,506
+Sarpy,Precinct 38,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 39,Secretary of State,Bob Evnen,859
+Sarpy,Precinct 39,Secretary of State,Spencer Danner,497
+Sarpy,Precinct 39,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 40,Secretary of State,Bob Evnen,676
+Sarpy,Precinct 40,Secretary of State,Spencer Danner,475
+Sarpy,Precinct 40,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 41,Secretary of State,Bob Evnen,1036
+Sarpy,Precinct 41,Secretary of State,Spencer Danner,586
+Sarpy,Precinct 41,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 42,Secretary of State,Bob Evnen,745
+Sarpy,Precinct 42,Secretary of State,Spencer Danner,498
+Sarpy,Precinct 42,Secretary of State,WRITE-IN,3
+Sarpy,Precinct 46,Secretary of State,Bob Evnen,725
+Sarpy,Precinct 46,Secretary of State,Spencer Danner,254
+Sarpy,Precinct 46,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 47,Secretary of State,Bob Evnen,409
+Sarpy,Precinct 47,Secretary of State,Spencer Danner,203
+Sarpy,Precinct 47,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 48,Secretary of State,Bob Evnen,1131
+Sarpy,Precinct 48,Secretary of State,Spencer Danner,555
+Sarpy,Precinct 48,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 49,Secretary of State,Bob Evnen,847
+Sarpy,Precinct 49,Secretary of State,Spencer Danner,568
+Sarpy,Precinct 49,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 51,Secretary of State,Bob Evnen,1324
+Sarpy,Precinct 51,Secretary of State,Spencer Danner,765
+Sarpy,Precinct 51,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 52,Secretary of State,Bob Evnen,1157
+Sarpy,Precinct 52,Secretary of State,Spencer Danner,719
+Sarpy,Precinct 52,Secretary of State,WRITE-IN,4
+Sarpy,Precinct 53,Secretary of State,Bob Evnen,830
+Sarpy,Precinct 53,Secretary of State,Spencer Danner,686
+Sarpy,Precinct 53,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 54,Secretary of State,Bob Evnen,817
+Sarpy,Precinct 54,Secretary of State,Spencer Danner,630
+Sarpy,Precinct 54,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 55,Secretary of State,Bob Evnen,1008
+Sarpy,Precinct 55,Secretary of State,Spencer Danner,678
+Sarpy,Precinct 55,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 56,Secretary of State,Bob Evnen,682
+Sarpy,Precinct 56,Secretary of State,Spencer Danner,448
+Sarpy,Precinct 56,Secretary of State,WRITE-IN,3
+Sarpy,Precinct 57,Secretary of State,Bob Evnen,548
+Sarpy,Precinct 57,Secretary of State,Spencer Danner,497
+Sarpy,Precinct 57,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 58,Secretary of State,Bob Evnen,679
+Sarpy,Precinct 58,Secretary of State,Spencer Danner,246
+Sarpy,Precinct 58,Secretary of State,WRITE-IN,0
+Sarpy,Precinct 59,Secretary of State,Bob Evnen,695
+Sarpy,Precinct 59,Secretary of State,Spencer Danner,308
+Sarpy,Precinct 59,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 60,Secretary of State,Bob Evnen,582
+Sarpy,Precinct 60,Secretary of State,Spencer Danner,344
+Sarpy,Precinct 60,Secretary of State,WRITE-IN,1
+Sarpy,Precinct 61,Secretary of State,Bob Evnen,1747
+Sarpy,Precinct 61,Secretary of State,Spencer Danner,782
+Sarpy,Precinct 61,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 62,Secretary of State,Bob Evnen,782
+Sarpy,Precinct 62,Secretary of State,Spencer Danner,585
+Sarpy,Precinct 62,Secretary of State,WRITE-IN,2
+Sarpy,Precinct 1,State Treasurer,John Murante,553
+Sarpy,Precinct 1,State Treasurer,WRITE-IN,49
+Sarpy,Precinct 2,State Treasurer,John Murante,609
+Sarpy,Precinct 2,State Treasurer,WRITE-IN,22
+Sarpy,Precinct 3,State Treasurer,John Murante,850
+Sarpy,Precinct 3,State Treasurer,WRITE-IN,55
+Sarpy,Precinct 4,State Treasurer,John Murante,781
+Sarpy,Precinct 4,State Treasurer,WRITE-IN,61
+Sarpy,Precinct 5,State Treasurer,John Murante,662
+Sarpy,Precinct 5,State Treasurer,WRITE-IN,34
+Sarpy,Precinct 6,State Treasurer,John Murante,764
+Sarpy,Precinct 6,State Treasurer,WRITE-IN,53
+Sarpy,Precinct 7,State Treasurer,John Murante,678
+Sarpy,Precinct 7,State Treasurer,WRITE-IN,43
+Sarpy,Precinct 8,State Treasurer,John Murante,733
+Sarpy,Precinct 8,State Treasurer,WRITE-IN,33
+Sarpy,Precinct 9,State Treasurer,John Murante,660
+Sarpy,Precinct 9,State Treasurer,WRITE-IN,36
+Sarpy,Precinct 10,State Treasurer,John Murante,519
+Sarpy,Precinct 10,State Treasurer,WRITE-IN,33
+Sarpy,Precinct 11,State Treasurer,John Murante,1103
+Sarpy,Precinct 11,State Treasurer,WRITE-IN,56
+Sarpy,Precinct 12,State Treasurer,John Murante,1027
+Sarpy,Precinct 12,State Treasurer,WRITE-IN,30
+Sarpy,Precinct 13,State Treasurer,John Murante,1064
+Sarpy,Precinct 13,State Treasurer,WRITE-IN,63
+Sarpy,Precinct 16,State Treasurer,John Murante,792
+Sarpy,Precinct 16,State Treasurer,WRITE-IN,62
+Sarpy,Precinct 17,State Treasurer,John Murante,828
+Sarpy,Precinct 17,State Treasurer,WRITE-IN,33
+Sarpy,Precinct 18,State Treasurer,John Murante,586
+Sarpy,Precinct 18,State Treasurer,WRITE-IN,47
+Sarpy,Precinct 19,State Treasurer,John Murante,1429
+Sarpy,Precinct 19,State Treasurer,WRITE-IN,77
+Sarpy,Precinct 20,State Treasurer,John Murante,936
+Sarpy,Precinct 20,State Treasurer,WRITE-IN,54
+Sarpy,Precinct 21,State Treasurer,John Murante,1430
+Sarpy,Precinct 21,State Treasurer,WRITE-IN,49
+Sarpy,Precinct 22,State Treasurer,John Murante,793
+Sarpy,Precinct 22,State Treasurer,WRITE-IN,51
+Sarpy,Precinct 23,State Treasurer,John Murante,1380
+Sarpy,Precinct 23,State Treasurer,WRITE-IN,44
+Sarpy,Precinct 24,State Treasurer,John Murante,648
+Sarpy,Precinct 24,State Treasurer,WRITE-IN,34
+Sarpy,Precinct 25,State Treasurer,John Murante,661
+Sarpy,Precinct 25,State Treasurer,WRITE-IN,36
+Sarpy,Precinct 26,State Treasurer,John Murante,788
+Sarpy,Precinct 26,State Treasurer,WRITE-IN,49
+Sarpy,Precinct 31,State Treasurer,John Murante,1640
+Sarpy,Precinct 31,State Treasurer,WRITE-IN,56
+Sarpy,Precinct 32,State Treasurer,John Murante,736
+Sarpy,Precinct 32,State Treasurer,WRITE-IN,30
+Sarpy,Precinct 33,State Treasurer,John Murante,814
+Sarpy,Precinct 33,State Treasurer,WRITE-IN,69
+Sarpy,Precinct 34,State Treasurer,John Murante,936
+Sarpy,Precinct 34,State Treasurer,WRITE-IN,40
+Sarpy,Precinct 35,State Treasurer,John Murante,869
+Sarpy,Precinct 35,State Treasurer,WRITE-IN,36
+Sarpy,Precinct 36,State Treasurer,John Murante,1014
+Sarpy,Precinct 36,State Treasurer,WRITE-IN,23
+Sarpy,Precinct 37,State Treasurer,John Murante,1576
+Sarpy,Precinct 37,State Treasurer,WRITE-IN,57
+Sarpy,Precinct 38,State Treasurer,John Murante,907
+Sarpy,Precinct 38,State Treasurer,WRITE-IN,54
+Sarpy,Precinct 39,State Treasurer,John Murante,1088
+Sarpy,Precinct 39,State Treasurer,WRITE-IN,30
+Sarpy,Precinct 40,State Treasurer,John Murante,888
+Sarpy,Precinct 40,State Treasurer,WRITE-IN,36
+Sarpy,Precinct 41,State Treasurer,John Murante,1266
+Sarpy,Precinct 41,State Treasurer,WRITE-IN,41
+Sarpy,Precinct 42,State Treasurer,John Murante,930
+Sarpy,Precinct 42,State Treasurer,WRITE-IN,48
+Sarpy,Precinct 46,State Treasurer,John Murante,834
+Sarpy,Precinct 46,State Treasurer,WRITE-IN,15
+Sarpy,Precinct 47,State Treasurer,John Murante,511
+Sarpy,Precinct 47,State Treasurer,WRITE-IN,13
+Sarpy,Precinct 48,State Treasurer,John Murante,1389
+Sarpy,Precinct 48,State Treasurer,WRITE-IN,33
+Sarpy,Precinct 49,State Treasurer,John Murante,1088
+Sarpy,Precinct 49,State Treasurer,WRITE-IN,51
+Sarpy,Precinct 51,State Treasurer,John Murante,1685
+Sarpy,Precinct 51,State Treasurer,WRITE-IN,79
+Sarpy,Precinct 52,State Treasurer,John Murante,1453
+Sarpy,Precinct 52,State Treasurer,WRITE-IN,76
+Sarpy,Precinct 53,State Treasurer,John Murante,1094
+Sarpy,Precinct 53,State Treasurer,WRITE-IN,50
+Sarpy,Precinct 54,State Treasurer,John Murante,1126
+Sarpy,Precinct 54,State Treasurer,WRITE-IN,54
+Sarpy,Precinct 55,State Treasurer,John Murante,1324
+Sarpy,Precinct 55,State Treasurer,WRITE-IN,71
+Sarpy,Precinct 56,State Treasurer,John Murante,847
+Sarpy,Precinct 56,State Treasurer,WRITE-IN,39
+Sarpy,Precinct 57,State Treasurer,John Murante,772
+Sarpy,Precinct 57,State Treasurer,WRITE-IN,41
+Sarpy,Precinct 58,State Treasurer,John Murante,791
+Sarpy,Precinct 58,State Treasurer,WRITE-IN,18
+Sarpy,Precinct 59,State Treasurer,John Murante,837
+Sarpy,Precinct 59,State Treasurer,WRITE-IN,27
+Sarpy,Precinct 60,State Treasurer,John Murante,770
+Sarpy,Precinct 60,State Treasurer,WRITE-IN,23
+Sarpy,Precinct 61,State Treasurer,John Murante,2067
+Sarpy,Precinct 61,State Treasurer,WRITE-IN,53
+Sarpy,Precinct 62,State Treasurer,John Murante,1056
+Sarpy,Precinct 62,State Treasurer,WRITE-IN,43
+Sarpy,Precinct 1,Attorney General,Doug Peterson,550
+Sarpy,Precinct 1,Attorney General,WRITE-IN,44
+Sarpy,Precinct 2,Attorney General,Doug Peterson,608
+Sarpy,Precinct 2,Attorney General,WRITE-IN,20
+Sarpy,Precinct 3,Attorney General,Doug Peterson,852
+Sarpy,Precinct 3,Attorney General,WRITE-IN,50
+Sarpy,Precinct 4,Attorney General,Doug Peterson,778
+Sarpy,Precinct 4,Attorney General,WRITE-IN,61
+Sarpy,Precinct 5,Attorney General,Doug Peterson,665
+Sarpy,Precinct 5,Attorney General,WRITE-IN,26
+Sarpy,Precinct 6,Attorney General,Doug Peterson,757
+Sarpy,Precinct 6,Attorney General,WRITE-IN,56
+Sarpy,Precinct 7,Attorney General,Doug Peterson,670
+Sarpy,Precinct 7,Attorney General,WRITE-IN,42
+Sarpy,Precinct 8,Attorney General,Doug Peterson,733
+Sarpy,Precinct 8,Attorney General,WRITE-IN,32
+Sarpy,Precinct 9,Attorney General,Doug Peterson,653
+Sarpy,Precinct 9,Attorney General,WRITE-IN,37
+Sarpy,Precinct 10,Attorney General,Doug Peterson,514
+Sarpy,Precinct 10,Attorney General,WRITE-IN,30
+Sarpy,Precinct 11,Attorney General,Doug Peterson,1099
+Sarpy,Precinct 11,Attorney General,WRITE-IN,55
+Sarpy,Precinct 12,Attorney General,Doug Peterson,1026
+Sarpy,Precinct 12,Attorney General,WRITE-IN,34
+Sarpy,Precinct 13,Attorney General,Doug Peterson,1058
+Sarpy,Precinct 13,Attorney General,WRITE-IN,58
+Sarpy,Precinct 16,Attorney General,Doug Peterson,784
+Sarpy,Precinct 16,Attorney General,WRITE-IN,63
+Sarpy,Precinct 17,Attorney General,Doug Peterson,828
+Sarpy,Precinct 17,Attorney General,WRITE-IN,30
+Sarpy,Precinct 18,Attorney General,Doug Peterson,584
+Sarpy,Precinct 18,Attorney General,WRITE-IN,40
+Sarpy,Precinct 19,Attorney General,Doug Peterson,1424
+Sarpy,Precinct 19,Attorney General,WRITE-IN,71
+Sarpy,Precinct 20,Attorney General,Doug Peterson,921
+Sarpy,Precinct 20,Attorney General,WRITE-IN,54
+Sarpy,Precinct 21,Attorney General,Doug Peterson,1421
+Sarpy,Precinct 21,Attorney General,WRITE-IN,52
+Sarpy,Precinct 22,Attorney General,Doug Peterson,788
+Sarpy,Precinct 22,Attorney General,WRITE-IN,48
+Sarpy,Precinct 23,Attorney General,Doug Peterson,1375
+Sarpy,Precinct 23,Attorney General,WRITE-IN,42
+Sarpy,Precinct 24,Attorney General,Doug Peterson,648
+Sarpy,Precinct 24,Attorney General,WRITE-IN,33
+Sarpy,Precinct 25,Attorney General,Doug Peterson,659
+Sarpy,Precinct 25,Attorney General,WRITE-IN,34
+Sarpy,Precinct 26,Attorney General,Doug Peterson,783
+Sarpy,Precinct 26,Attorney General,WRITE-IN,51
+Sarpy,Precinct 31,Attorney General,Doug Peterson,1640
+Sarpy,Precinct 31,Attorney General,WRITE-IN,60
+Sarpy,Precinct 32,Attorney General,Doug Peterson,729
+Sarpy,Precinct 32,Attorney General,WRITE-IN,33
+Sarpy,Precinct 33,Attorney General,Doug Peterson,824
+Sarpy,Precinct 33,Attorney General,WRITE-IN,71
+Sarpy,Precinct 34,Attorney General,Doug Peterson,918
+Sarpy,Precinct 34,Attorney General,WRITE-IN,44
+Sarpy,Precinct 35,Attorney General,Doug Peterson,858
+Sarpy,Precinct 35,Attorney General,WRITE-IN,40
+Sarpy,Precinct 36,Attorney General,Doug Peterson,1006
+Sarpy,Precinct 36,Attorney General,WRITE-IN,22
+Sarpy,Precinct 37,Attorney General,Doug Peterson,1574
+Sarpy,Precinct 37,Attorney General,WRITE-IN,62
+Sarpy,Precinct 38,Attorney General,Doug Peterson,904
+Sarpy,Precinct 38,Attorney General,WRITE-IN,50
+Sarpy,Precinct 39,Attorney General,Doug Peterson,1079
+Sarpy,Precinct 39,Attorney General,WRITE-IN,39
+Sarpy,Precinct 40,Attorney General,Doug Peterson,892
+Sarpy,Precinct 40,Attorney General,WRITE-IN,35
+Sarpy,Precinct 41,Attorney General,Doug Peterson,1272
+Sarpy,Precinct 41,Attorney General,WRITE-IN,43
+Sarpy,Precinct 42,Attorney General,Doug Peterson,933
+Sarpy,Precinct 42,Attorney General,WRITE-IN,48
+Sarpy,Precinct 46,Attorney General,Doug Peterson,829
+Sarpy,Precinct 46,Attorney General,WRITE-IN,12
+Sarpy,Precinct 47,Attorney General,Doug Peterson,512
+Sarpy,Precinct 47,Attorney General,WRITE-IN,14
+Sarpy,Precinct 48,Attorney General,Doug Peterson,1387
+Sarpy,Precinct 48,Attorney General,WRITE-IN,29
+Sarpy,Precinct 49,Attorney General,Doug Peterson,1091
+Sarpy,Precinct 49,Attorney General,WRITE-IN,48
+Sarpy,Precinct 51,Attorney General,Doug Peterson,1678
+Sarpy,Precinct 51,Attorney General,WRITE-IN,71
+Sarpy,Precinct 52,Attorney General,Doug Peterson,1447
+Sarpy,Precinct 52,Attorney General,WRITE-IN,66
+Sarpy,Precinct 53,Attorney General,Doug Peterson,1091
+Sarpy,Precinct 53,Attorney General,WRITE-IN,47
+Sarpy,Precinct 54,Attorney General,Doug Peterson,1126
+Sarpy,Precinct 54,Attorney General,WRITE-IN,46
+Sarpy,Precinct 55,Attorney General,Doug Peterson,1316
+Sarpy,Precinct 55,Attorney General,WRITE-IN,69
+Sarpy,Precinct 56,Attorney General,Doug Peterson,849
+Sarpy,Precinct 56,Attorney General,WRITE-IN,34
+Sarpy,Precinct 57,Attorney General,Doug Peterson,771
+Sarpy,Precinct 57,Attorney General,WRITE-IN,32
+Sarpy,Precinct 58,Attorney General,Doug Peterson,792
+Sarpy,Precinct 58,Attorney General,WRITE-IN,14
+Sarpy,Precinct 59,Attorney General,Doug Peterson,825
+Sarpy,Precinct 59,Attorney General,WRITE-IN,21
+Sarpy,Precinct 60,Attorney General,Doug Peterson,754
+Sarpy,Precinct 60,Attorney General,WRITE-IN,26
+Sarpy,Precinct 61,Attorney General,Doug Peterson,2077
+Sarpy,Precinct 61,Attorney General,WRITE-IN,40
+Sarpy,Precinct 62,Attorney General,Doug Peterson,1040
+Sarpy,Precinct 62,Attorney General,WRITE-IN,44
+Sarpy,Precinct 1,Auditor,Charlie Janssen,353
+Sarpy,Precinct 1,Auditor,Jane Skinner,432
+Sarpy,Precinct 1,Auditor,WRITE-IN,2
+Sarpy,Precinct 2,Auditor,Charlie Janssen,452
+Sarpy,Precinct 2,Auditor,Jane Skinner,310
+Sarpy,Precinct 2,Auditor,WRITE-IN,1
+Sarpy,Precinct 3,Auditor,Charlie Janssen,599
+Sarpy,Precinct 3,Auditor,Jane Skinner,570
+Sarpy,Precinct 3,Auditor,WRITE-IN,3
+Sarpy,Precinct 4,Auditor,Charlie Janssen,564
+Sarpy,Precinct 4,Auditor,Jane Skinner,480
+Sarpy,Precinct 4,Auditor,WRITE-IN,7
+Sarpy,Precinct 5,Auditor,Charlie Janssen,455
+Sarpy,Precinct 5,Auditor,Jane Skinner,393
+Sarpy,Precinct 5,Auditor,WRITE-IN,1
+Sarpy,Precinct 6,Auditor,Charlie Janssen,500
+Sarpy,Precinct 6,Auditor,Jane Skinner,492
+Sarpy,Precinct 6,Auditor,WRITE-IN,2
+Sarpy,Precinct 7,Auditor,Charlie Janssen,473
+Sarpy,Precinct 7,Auditor,Jane Skinner,401
+Sarpy,Precinct 7,Auditor,WRITE-IN,3
+Sarpy,Precinct 8,Auditor,Charlie Janssen,570
+Sarpy,Precinct 8,Auditor,Jane Skinner,356
+Sarpy,Precinct 8,Auditor,WRITE-IN,1
+Sarpy,Precinct 9,Auditor,Charlie Janssen,452
+Sarpy,Precinct 9,Auditor,Jane Skinner,390
+Sarpy,Precinct 9,Auditor,WRITE-IN,4
+Sarpy,Precinct 10,Auditor,Charlie Janssen,352
+Sarpy,Precinct 10,Auditor,Jane Skinner,293
+Sarpy,Precinct 10,Auditor,WRITE-IN,2
+Sarpy,Precinct 11,Auditor,Charlie Janssen,832
+Sarpy,Precinct 11,Auditor,Jane Skinner,568
+Sarpy,Precinct 11,Auditor,WRITE-IN,3
+Sarpy,Precinct 12,Auditor,Charlie Janssen,777
+Sarpy,Precinct 12,Auditor,Jane Skinner,484
+Sarpy,Precinct 12,Auditor,WRITE-IN,3
+Sarpy,Precinct 13,Auditor,Charlie Janssen,796
+Sarpy,Precinct 13,Auditor,Jane Skinner,576
+Sarpy,Precinct 13,Auditor,WRITE-IN,1
+Sarpy,Precinct 16,Auditor,Charlie Janssen,559
+Sarpy,Precinct 16,Auditor,Jane Skinner,525
+Sarpy,Precinct 16,Auditor,WRITE-IN,3
+Sarpy,Precinct 17,Auditor,Charlie Janssen,565
+Sarpy,Precinct 17,Auditor,Jane Skinner,525
+Sarpy,Precinct 17,Auditor,WRITE-IN,1
+Sarpy,Precinct 18,Auditor,Charlie Janssen,369
+Sarpy,Precinct 18,Auditor,Jane Skinner,458
+Sarpy,Precinct 18,Auditor,WRITE-IN,4
+Sarpy,Precinct 19,Auditor,Charlie Janssen,1056
+Sarpy,Precinct 19,Auditor,Jane Skinner,745
+Sarpy,Precinct 19,Auditor,WRITE-IN,1
+Sarpy,Precinct 20,Auditor,Charlie Janssen,608
+Sarpy,Precinct 20,Auditor,Jane Skinner,638
+Sarpy,Precinct 20,Auditor,WRITE-IN,5
+Sarpy,Precinct 21,Auditor,Charlie Janssen,1102
+Sarpy,Precinct 21,Auditor,Jane Skinner,682
+Sarpy,Precinct 21,Auditor,WRITE-IN,3
+Sarpy,Precinct 22,Auditor,Charlie Janssen,525
+Sarpy,Precinct 22,Auditor,Jane Skinner,512
+Sarpy,Precinct 22,Auditor,WRITE-IN,3
+Sarpy,Precinct 23,Auditor,Charlie Janssen,1051
+Sarpy,Precinct 23,Auditor,Jane Skinner,626
+Sarpy,Precinct 23,Auditor,WRITE-IN,4
+Sarpy,Precinct 24,Auditor,Charlie Janssen,516
+Sarpy,Precinct 24,Auditor,Jane Skinner,318
+Sarpy,Precinct 24,Auditor,WRITE-IN,0
+Sarpy,Precinct 25,Auditor,Charlie Janssen,452
+Sarpy,Precinct 25,Auditor,Jane Skinner,408
+Sarpy,Precinct 25,Auditor,WRITE-IN,1
+Sarpy,Precinct 26,Auditor,Charlie Janssen,558
+Sarpy,Precinct 26,Auditor,Jane Skinner,465
+Sarpy,Precinct 26,Auditor,WRITE-IN,0
+Sarpy,Precinct 31,Auditor,Charlie Janssen,1182
+Sarpy,Precinct 31,Auditor,Jane Skinner,898
+Sarpy,Precinct 31,Auditor,WRITE-IN,5
+Sarpy,Precinct 32,Auditor,Charlie Janssen,500
+Sarpy,Precinct 32,Auditor,Jane Skinner,468
+Sarpy,Precinct 32,Auditor,WRITE-IN,1
+Sarpy,Precinct 33,Auditor,Charlie Janssen,558
+Sarpy,Precinct 33,Auditor,Jane Skinner,593
+Sarpy,Precinct 33,Auditor,WRITE-IN,1
+Sarpy,Precinct 34,Auditor,Charlie Janssen,590
+Sarpy,Precinct 34,Auditor,Jane Skinner,619
+Sarpy,Precinct 34,Auditor,WRITE-IN,3
+Sarpy,Precinct 35,Auditor,Charlie Janssen,616
+Sarpy,Precinct 35,Auditor,Jane Skinner,513
+Sarpy,Precinct 35,Auditor,WRITE-IN,4
+Sarpy,Precinct 36,Auditor,Charlie Janssen,768
+Sarpy,Precinct 36,Auditor,Jane Skinner,444
+Sarpy,Precinct 36,Auditor,WRITE-IN,1
+Sarpy,Precinct 37,Auditor,Charlie Janssen,1163
+Sarpy,Precinct 37,Auditor,Jane Skinner,789
+Sarpy,Precinct 37,Auditor,WRITE-IN,4
+Sarpy,Precinct 38,Auditor,Charlie Janssen,653
+Sarpy,Precinct 38,Auditor,Jane Skinner,515
+Sarpy,Precinct 38,Auditor,WRITE-IN,1
+Sarpy,Precinct 39,Auditor,Charlie Janssen,799
+Sarpy,Precinct 39,Auditor,Jane Skinner,555
+Sarpy,Precinct 39,Auditor,WRITE-IN,1
+Sarpy,Precinct 40,Auditor,Charlie Janssen,630
+Sarpy,Precinct 40,Auditor,Jane Skinner,494
+Sarpy,Precinct 40,Auditor,WRITE-IN,3
+Sarpy,Precinct 41,Auditor,Charlie Janssen,966
+Sarpy,Precinct 41,Auditor,Jane Skinner,634
+Sarpy,Precinct 41,Auditor,WRITE-IN,3
+Sarpy,Precinct 42,Auditor,Charlie Janssen,691
+Sarpy,Precinct 42,Auditor,Jane Skinner,540
+Sarpy,Precinct 42,Auditor,WRITE-IN,2
+Sarpy,Precinct 46,Auditor,Charlie Janssen,688
+Sarpy,Precinct 46,Auditor,Jane Skinner,269
+Sarpy,Precinct 46,Auditor,WRITE-IN,1
+Sarpy,Precinct 47,Auditor,Charlie Janssen,376
+Sarpy,Precinct 47,Auditor,Jane Skinner,223
+Sarpy,Precinct 47,Auditor,WRITE-IN,1
+Sarpy,Precinct 48,Auditor,Charlie Janssen,1060
+Sarpy,Precinct 48,Auditor,Jane Skinner,601
+Sarpy,Precinct 48,Auditor,WRITE-IN,0
+Sarpy,Precinct 49,Auditor,Charlie Janssen,805
+Sarpy,Precinct 49,Auditor,Jane Skinner,576
+Sarpy,Precinct 49,Auditor,WRITE-IN,4
+Sarpy,Precinct 51,Auditor,Charlie Janssen,1237
+Sarpy,Precinct 51,Auditor,Jane Skinner,817
+Sarpy,Precinct 51,Auditor,WRITE-IN,6
+Sarpy,Precinct 52,Auditor,Charlie Janssen,1080
+Sarpy,Precinct 52,Auditor,Jane Skinner,784
+Sarpy,Precinct 52,Auditor,WRITE-IN,4
+Sarpy,Precinct 53,Auditor,Charlie Janssen,783
+Sarpy,Precinct 53,Auditor,Jane Skinner,696
+Sarpy,Precinct 53,Auditor,WRITE-IN,3
+Sarpy,Precinct 54,Auditor,Charlie Janssen,779
+Sarpy,Precinct 54,Auditor,Jane Skinner,651
+Sarpy,Precinct 54,Auditor,WRITE-IN,1
+Sarpy,Precinct 55,Auditor,Charlie Janssen,944
+Sarpy,Precinct 55,Auditor,Jane Skinner,700
+Sarpy,Precinct 55,Auditor,WRITE-IN,7
+Sarpy,Precinct 56,Auditor,Charlie Janssen,635
+Sarpy,Precinct 56,Auditor,Jane Skinner,480
+Sarpy,Precinct 56,Auditor,WRITE-IN,0
+Sarpy,Precinct 57,Auditor,Charlie Janssen,527
+Sarpy,Precinct 57,Auditor,Jane Skinner,508
+Sarpy,Precinct 57,Auditor,WRITE-IN,2
+Sarpy,Precinct 58,Auditor,Charlie Janssen,634
+Sarpy,Precinct 58,Auditor,Jane Skinner,277
+Sarpy,Precinct 58,Auditor,WRITE-IN,0
+Sarpy,Precinct 59,Auditor,Charlie Janssen,665
+Sarpy,Precinct 59,Auditor,Jane Skinner,322
+Sarpy,Precinct 59,Auditor,WRITE-IN,1
+Sarpy,Precinct 60,Auditor,Charlie Janssen,563
+Sarpy,Precinct 60,Auditor,Jane Skinner,340
+Sarpy,Precinct 60,Auditor,WRITE-IN,1
+Sarpy,Precinct 61,Auditor,Charlie Janssen,1629
+Sarpy,Precinct 61,Auditor,Jane Skinner,866
+Sarpy,Precinct 61,Auditor,WRITE-IN,3
+Sarpy,Precinct 62,Auditor,Charlie Janssen,735
+Sarpy,Precinct 62,Auditor,Jane Skinner,600
+Sarpy,Precinct 62,Auditor,WRITE-IN,6
+Sarpy,Precinct 1,PSC Member Dist 3,Tim Schram,379
+Sarpy,Precinct 1,PSC Member Dist 3,Mike Forsythe,405
+Sarpy,Precinct 1,PSC Member Dist 3,WRITE-IN,3
+Sarpy,Precinct 2,PSC Member Dist 3,Tim Schram,471
+Sarpy,Precinct 2,PSC Member Dist 3,Mike Forsythe,292
+Sarpy,Precinct 2,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 3,PSC Member Dist 3,Tim Schram,635
+Sarpy,Precinct 3,PSC Member Dist 3,Mike Forsythe,537
+Sarpy,Precinct 3,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 4,PSC Member Dist 3,Tim Schram,604
+Sarpy,Precinct 4,PSC Member Dist 3,Mike Forsythe,449
+Sarpy,Precinct 4,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 5,PSC Member Dist 3,Tim Schram,487
+Sarpy,Precinct 5,PSC Member Dist 3,Mike Forsythe,361
+Sarpy,Precinct 5,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 6,PSC Member Dist 3,Tim Schram,539
+Sarpy,Precinct 6,PSC Member Dist 3,Mike Forsythe,458
+Sarpy,Precinct 6,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 7,PSC Member Dist 3,Tim Schram,507
+Sarpy,Precinct 7,PSC Member Dist 3,Mike Forsythe,372
+Sarpy,Precinct 7,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 8,PSC Member Dist 3,Tim Schram,595
+Sarpy,Precinct 8,PSC Member Dist 3,Mike Forsythe,332
+Sarpy,Precinct 8,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 9,PSC Member Dist 3,Tim Schram,463
+Sarpy,Precinct 9,PSC Member Dist 3,Mike Forsythe,380
+Sarpy,Precinct 9,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 10,PSC Member Dist 3,Tim Schram,361
+Sarpy,Precinct 10,PSC Member Dist 3,Mike Forsythe,282
+Sarpy,Precinct 10,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 11,PSC Member Dist 3,Tim Schram,864
+Sarpy,Precinct 11,PSC Member Dist 3,Mike Forsythe,535
+Sarpy,Precinct 11,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 12,PSC Member Dist 3,Tim Schram,820
+Sarpy,Precinct 12,PSC Member Dist 3,Mike Forsythe,446
+Sarpy,Precinct 12,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 13,PSC Member Dist 3,Tim Schram,862
+Sarpy,Precinct 13,PSC Member Dist 3,Mike Forsythe,523
+Sarpy,Precinct 13,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 16,PSC Member Dist 3,Tim Schram,579
+Sarpy,Precinct 16,PSC Member Dist 3,Mike Forsythe,501
+Sarpy,Precinct 16,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 17,PSC Member Dist 3,Tim Schram,600
+Sarpy,Precinct 17,PSC Member Dist 3,Mike Forsythe,491
+Sarpy,Precinct 17,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 18,PSC Member Dist 3,Tim Schram,392
+Sarpy,Precinct 18,PSC Member Dist 3,Mike Forsythe,444
+Sarpy,Precinct 18,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 19,PSC Member Dist 3,Tim Schram,1146
+Sarpy,Precinct 19,PSC Member Dist 3,Mike Forsythe,660
+Sarpy,Precinct 19,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 20,PSC Member Dist 3,Tim Schram,646
+Sarpy,Precinct 20,PSC Member Dist 3,Mike Forsythe,605
+Sarpy,Precinct 20,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 21,PSC Member Dist 3,Tim Schram,1172
+Sarpy,Precinct 21,PSC Member Dist 3,Mike Forsythe,612
+Sarpy,Precinct 21,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 22,PSC Member Dist 3,Tim Schram,553
+Sarpy,Precinct 22,PSC Member Dist 3,Mike Forsythe,482
+Sarpy,Precinct 22,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 23,PSC Member Dist 3,Tim Schram,1127
+Sarpy,Precinct 23,PSC Member Dist 3,Mike Forsythe,549
+Sarpy,Precinct 23,PSC Member Dist 3,WRITE-IN,3
+Sarpy,Precinct 24,PSC Member Dist 3,Tim Schram,531
+Sarpy,Precinct 24,PSC Member Dist 3,Mike Forsythe,309
+Sarpy,Precinct 24,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 25,PSC Member Dist 3,Tim Schram,488
+Sarpy,Precinct 25,PSC Member Dist 3,Mike Forsythe,375
+Sarpy,Precinct 25,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 26,PSC Member Dist 3,Tim Schram,605
+Sarpy,Precinct 26,PSC Member Dist 3,Mike Forsythe,424
+Sarpy,Precinct 26,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 31,PSC Member Dist 3,Tim Schram,1275
+Sarpy,Precinct 31,PSC Member Dist 3,Mike Forsythe,798
+Sarpy,Precinct 31,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 32,PSC Member Dist 3,Tim Schram,551
+Sarpy,Precinct 32,PSC Member Dist 3,Mike Forsythe,427
+Sarpy,Precinct 32,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 33,PSC Member Dist 3,Tim Schram,606
+Sarpy,Precinct 33,PSC Member Dist 3,Mike Forsythe,543
+Sarpy,Precinct 33,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 34,PSC Member Dist 3,Tim Schram,634
+Sarpy,Precinct 34,PSC Member Dist 3,Mike Forsythe,572
+Sarpy,Precinct 34,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 35,PSC Member Dist 3,Tim Schram,635
+Sarpy,Precinct 35,PSC Member Dist 3,Mike Forsythe,484
+Sarpy,Precinct 35,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 36,PSC Member Dist 3,Tim Schram,872
+Sarpy,Precinct 36,PSC Member Dist 3,Mike Forsythe,349
+Sarpy,Precinct 36,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 37,PSC Member Dist 3,Tim Schram,1271
+Sarpy,Precinct 37,PSC Member Dist 3,Mike Forsythe,689
+Sarpy,Precinct 37,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 38,PSC Member Dist 3,Tim Schram,729
+Sarpy,Precinct 38,PSC Member Dist 3,Mike Forsythe,446
+Sarpy,Precinct 38,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 39,PSC Member Dist 3,Tim Schram,882
+Sarpy,Precinct 39,PSC Member Dist 3,Mike Forsythe,474
+Sarpy,Precinct 39,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 40,PSC Member Dist 3,Tim Schram,722
+Sarpy,Precinct 40,PSC Member Dist 3,Mike Forsythe,425
+Sarpy,Precinct 40,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 41,PSC Member Dist 3,Tim Schram,1054
+Sarpy,Precinct 41,PSC Member Dist 3,Mike Forsythe,543
+Sarpy,Precinct 41,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 42,PSC Member Dist 3,Tim Schram,750
+Sarpy,Precinct 42,PSC Member Dist 3,Mike Forsythe,474
+Sarpy,Precinct 42,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 46,PSC Member Dist 3,Tim Schram,790
+Sarpy,Precinct 46,PSC Member Dist 3,Mike Forsythe,211
+Sarpy,Precinct 46,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 47,PSC Member Dist 3,Tim Schram,452
+Sarpy,Precinct 47,PSC Member Dist 3,Mike Forsythe,163
+Sarpy,Precinct 47,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 48,PSC Member Dist 3,Tim Schram,1191
+Sarpy,Precinct 48,PSC Member Dist 3,Mike Forsythe,493
+Sarpy,Precinct 48,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 49,PSC Member Dist 3,Tim Schram,868
+Sarpy,Precinct 49,PSC Member Dist 3,Mike Forsythe,529
+Sarpy,Precinct 49,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 51,PSC Member Dist 3,Tim Schram,1323
+Sarpy,Precinct 51,PSC Member Dist 3,Mike Forsythe,735
+Sarpy,Precinct 51,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 52,PSC Member Dist 3,Tim Schram,1162
+Sarpy,Precinct 52,PSC Member Dist 3,Mike Forsythe,700
+Sarpy,Precinct 52,PSC Member Dist 3,WRITE-IN,4
+Sarpy,Precinct 53,PSC Member Dist 3,Tim Schram,809
+Sarpy,Precinct 53,PSC Member Dist 3,Mike Forsythe,678
+Sarpy,Precinct 53,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 54,PSC Member Dist 3,Tim Schram,814
+Sarpy,Precinct 54,PSC Member Dist 3,Mike Forsythe,615
+Sarpy,Precinct 54,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 55,PSC Member Dist 3,Tim Schram,1004
+Sarpy,Precinct 55,PSC Member Dist 3,Mike Forsythe,653
+Sarpy,Precinct 55,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 56,PSC Member Dist 3,Tim Schram,656
+Sarpy,Precinct 56,PSC Member Dist 3,Mike Forsythe,454
+Sarpy,Precinct 56,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 57,PSC Member Dist 3,Tim Schram,548
+Sarpy,Precinct 57,PSC Member Dist 3,Mike Forsythe,478
+Sarpy,Precinct 57,PSC Member Dist 3,WRITE-IN,3
+Sarpy,Precinct 58,PSC Member Dist 3,Tim Schram,711
+Sarpy,Precinct 58,PSC Member Dist 3,Mike Forsythe,230
+Sarpy,Precinct 58,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 59,PSC Member Dist 3,Tim Schram,772
+Sarpy,Precinct 59,PSC Member Dist 3,Mike Forsythe,239
+Sarpy,Precinct 59,PSC Member Dist 3,WRITE-IN,1
+Sarpy,Precinct 60,PSC Member Dist 3,Tim Schram,642
+Sarpy,Precinct 60,PSC Member Dist 3,Mike Forsythe,289
+Sarpy,Precinct 60,PSC Member Dist 3,WRITE-IN,0
+Sarpy,Precinct 61,PSC Member Dist 3,Tim Schram,1812
+Sarpy,Precinct 61,PSC Member Dist 3,Mike Forsythe,723
+Sarpy,Precinct 61,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 62,PSC Member Dist 3,Tim Schram,788
+Sarpy,Precinct 62,PSC Member Dist 3,Mike Forsythe,551
+Sarpy,Precinct 62,PSC Member Dist 3,WRITE-IN,2
+Sarpy,Precinct 1,County Assessor,Dan Pittman,545
+Sarpy,Precinct 1,County Assessor,WRITE-IN,42
+Sarpy,Precinct 2,County Assessor,Dan Pittman,609
+Sarpy,Precinct 2,County Assessor,WRITE-IN,15
+Sarpy,Precinct 3,County Assessor,Dan Pittman,845
+Sarpy,Precinct 3,County Assessor,WRITE-IN,42
+Sarpy,Precinct 4,County Assessor,Dan Pittman,792
+Sarpy,Precinct 4,County Assessor,WRITE-IN,57
+Sarpy,Precinct 5,County Assessor,Dan Pittman,670
+Sarpy,Precinct 5,County Assessor,WRITE-IN,25
+Sarpy,Precinct 6,County Assessor,Dan Pittman,763
+Sarpy,Precinct 6,County Assessor,WRITE-IN,47
+Sarpy,Precinct 7,County Assessor,Dan Pittman,680
+Sarpy,Precinct 7,County Assessor,WRITE-IN,38
+Sarpy,Precinct 8,County Assessor,Dan Pittman,729
+Sarpy,Precinct 8,County Assessor,WRITE-IN,26
+Sarpy,Precinct 9,County Assessor,Dan Pittman,655
+Sarpy,Precinct 9,County Assessor,WRITE-IN,30
+Sarpy,Precinct 10,County Assessor,Dan Pittman,524
+Sarpy,Precinct 10,County Assessor,WRITE-IN,24
+Sarpy,Precinct 11,County Assessor,Dan Pittman,1087
+Sarpy,Precinct 11,County Assessor,WRITE-IN,56
+Sarpy,Precinct 12,County Assessor,Dan Pittman,1029
+Sarpy,Precinct 12,County Assessor,WRITE-IN,30
+Sarpy,Precinct 13,County Assessor,Dan Pittman,1074
+Sarpy,Precinct 13,County Assessor,WRITE-IN,50
+Sarpy,Precinct 16,County Assessor,Dan Pittman,807
+Sarpy,Precinct 16,County Assessor,WRITE-IN,54
+Sarpy,Precinct 17,County Assessor,Dan Pittman,829
+Sarpy,Precinct 17,County Assessor,WRITE-IN,31
+Sarpy,Precinct 18,County Assessor,Dan Pittman,589
+Sarpy,Precinct 18,County Assessor,WRITE-IN,39
+Sarpy,Precinct 19,County Assessor,Dan Pittman,1430
+Sarpy,Precinct 19,County Assessor,WRITE-IN,78
+Sarpy,Precinct 20,County Assessor,Dan Pittman,930
+Sarpy,Precinct 20,County Assessor,WRITE-IN,45
+Sarpy,Precinct 21,County Assessor,Dan Pittman,1429
+Sarpy,Precinct 21,County Assessor,WRITE-IN,43
+Sarpy,Precinct 22,County Assessor,Dan Pittman,791
+Sarpy,Precinct 22,County Assessor,WRITE-IN,44
+Sarpy,Precinct 23,County Assessor,Dan Pittman,1376
+Sarpy,Precinct 23,County Assessor,WRITE-IN,35
+Sarpy,Precinct 24,County Assessor,Dan Pittman,646
+Sarpy,Precinct 24,County Assessor,WRITE-IN,29
+Sarpy,Precinct 25,County Assessor,Dan Pittman,672
+Sarpy,Precinct 25,County Assessor,WRITE-IN,28
+Sarpy,Precinct 26,County Assessor,Dan Pittman,790
+Sarpy,Precinct 26,County Assessor,WRITE-IN,45
+Sarpy,Precinct 31,County Assessor,Dan Pittman,1627
+Sarpy,Precinct 31,County Assessor,WRITE-IN,50
+Sarpy,Precinct 32,County Assessor,Dan Pittman,739
+Sarpy,Precinct 32,County Assessor,WRITE-IN,31
+Sarpy,Precinct 33,County Assessor,Dan Pittman,821
+Sarpy,Precinct 33,County Assessor,WRITE-IN,63
+Sarpy,Precinct 34,County Assessor,Dan Pittman,931
+Sarpy,Precinct 34,County Assessor,WRITE-IN,31
+Sarpy,Precinct 35,County Assessor,Dan Pittman,866
+Sarpy,Precinct 35,County Assessor,WRITE-IN,32
+Sarpy,Precinct 36,County Assessor,Dan Pittman,1007
+Sarpy,Precinct 36,County Assessor,WRITE-IN,19
+Sarpy,Precinct 37,County Assessor,Dan Pittman,1574
+Sarpy,Precinct 37,County Assessor,WRITE-IN,53
+Sarpy,Precinct 38,County Assessor,Dan Pittman,906
+Sarpy,Precinct 38,County Assessor,WRITE-IN,47
+Sarpy,Precinct 39,County Assessor,Dan Pittman,1088
+Sarpy,Precinct 39,County Assessor,WRITE-IN,32
+Sarpy,Precinct 40,County Assessor,Dan Pittman,909
+Sarpy,Precinct 40,County Assessor,WRITE-IN,26
+Sarpy,Precinct 41,County Assessor,Dan Pittman,1270
+Sarpy,Precinct 41,County Assessor,WRITE-IN,35
+Sarpy,Precinct 42,County Assessor,Dan Pittman,938
+Sarpy,Precinct 42,County Assessor,WRITE-IN,44
+Sarpy,Precinct 46,County Assessor,Dan Pittman,762
+Sarpy,Precinct 46,County Assessor,WRITE-IN,34
+Sarpy,Precinct 47,County Assessor,Dan Pittman,518
+Sarpy,Precinct 47,County Assessor,WRITE-IN,7
+Sarpy,Precinct 48,County Assessor,Dan Pittman,1344
+Sarpy,Precinct 48,County Assessor,WRITE-IN,48
+Sarpy,Precinct 49,County Assessor,Dan Pittman,1091
+Sarpy,Precinct 49,County Assessor,WRITE-IN,38
+Sarpy,Precinct 51,County Assessor,Dan Pittman,1666
+Sarpy,Precinct 51,County Assessor,WRITE-IN,67
+Sarpy,Precinct 52,County Assessor,Dan Pittman,1447
+Sarpy,Precinct 52,County Assessor,WRITE-IN,56
+Sarpy,Precinct 53,County Assessor,Dan Pittman,1068
+Sarpy,Precinct 53,County Assessor,WRITE-IN,42
+Sarpy,Precinct 54,County Assessor,Dan Pittman,1119
+Sarpy,Precinct 54,County Assessor,WRITE-IN,45
+Sarpy,Precinct 55,County Assessor,Dan Pittman,1303
+Sarpy,Precinct 55,County Assessor,WRITE-IN,69
+Sarpy,Precinct 56,County Assessor,Dan Pittman,843
+Sarpy,Precinct 56,County Assessor,WRITE-IN,28
+Sarpy,Precinct 57,County Assessor,Dan Pittman,771
+Sarpy,Precinct 57,County Assessor,WRITE-IN,35
+Sarpy,Precinct 58,County Assessor,Dan Pittman,766
+Sarpy,Precinct 58,County Assessor,WRITE-IN,19
+Sarpy,Precinct 59,County Assessor,Dan Pittman,827
+Sarpy,Precinct 59,County Assessor,WRITE-IN,16
+Sarpy,Precinct 60,County Assessor,Dan Pittman,756
+Sarpy,Precinct 60,County Assessor,WRITE-IN,16
+Sarpy,Precinct 61,County Assessor,Dan Pittman,2050
+Sarpy,Precinct 61,County Assessor,WRITE-IN,40
+Sarpy,Precinct 62,County Assessor,Dan Pittman,1057
+Sarpy,Precinct 62,County Assessor,WRITE-IN,31
+Sarpy,Precinct 1,County Attorney,Lee Polikov,552
+Sarpy,Precinct 1,County Attorney,WRITE-IN,40
+Sarpy,Precinct 2,County Attorney,Lee Polikov,605
+Sarpy,Precinct 2,County Attorney,WRITE-IN,16
+Sarpy,Precinct 3,County Attorney,Lee Polikov,843
+Sarpy,Precinct 3,County Attorney,WRITE-IN,43
+Sarpy,Precinct 4,County Attorney,Lee Polikov,777
+Sarpy,Precinct 4,County Attorney,WRITE-IN,58
+Sarpy,Precinct 5,County Attorney,Lee Polikov,665
+Sarpy,Precinct 5,County Attorney,WRITE-IN,27
+Sarpy,Precinct 6,County Attorney,Lee Polikov,766
+Sarpy,Precinct 6,County Attorney,WRITE-IN,45
+Sarpy,Precinct 7,County Attorney,Lee Polikov,682
+Sarpy,Precinct 7,County Attorney,WRITE-IN,37
+Sarpy,Precinct 8,County Attorney,Lee Polikov,721
+Sarpy,Precinct 8,County Attorney,WRITE-IN,25
+Sarpy,Precinct 9,County Attorney,Lee Polikov,651
+Sarpy,Precinct 9,County Attorney,WRITE-IN,35
+Sarpy,Precinct 10,County Attorney,Lee Polikov,523
+Sarpy,Precinct 10,County Attorney,WRITE-IN,21
+Sarpy,Precinct 11,County Attorney,Lee Polikov,1083
+Sarpy,Precinct 11,County Attorney,WRITE-IN,51
+Sarpy,Precinct 12,County Attorney,Lee Polikov,1027
+Sarpy,Precinct 12,County Attorney,WRITE-IN,30
+Sarpy,Precinct 13,County Attorney,Lee Polikov,1091
+Sarpy,Precinct 13,County Attorney,WRITE-IN,47
+Sarpy,Precinct 16,County Attorney,Lee Polikov,803
+Sarpy,Precinct 16,County Attorney,WRITE-IN,55
+Sarpy,Precinct 17,County Attorney,Lee Polikov,826
+Sarpy,Precinct 17,County Attorney,WRITE-IN,31
+Sarpy,Precinct 18,County Attorney,Lee Polikov,585
+Sarpy,Precinct 18,County Attorney,WRITE-IN,38
+Sarpy,Precinct 19,County Attorney,Lee Polikov,1415
+Sarpy,Precinct 19,County Attorney,WRITE-IN,77
+Sarpy,Precinct 20,County Attorney,Lee Polikov,939
+Sarpy,Precinct 20,County Attorney,WRITE-IN,44
+Sarpy,Precinct 21,County Attorney,Lee Polikov,1422
+Sarpy,Precinct 21,County Attorney,WRITE-IN,42
+Sarpy,Precinct 22,County Attorney,Lee Polikov,779
+Sarpy,Precinct 22,County Attorney,WRITE-IN,48
+Sarpy,Precinct 23,County Attorney,Lee Polikov,1366
+Sarpy,Precinct 23,County Attorney,WRITE-IN,41
+Sarpy,Precinct 24,County Attorney,Lee Polikov,650
+Sarpy,Precinct 24,County Attorney,WRITE-IN,27
+Sarpy,Precinct 25,County Attorney,Lee Polikov,665
+Sarpy,Precinct 25,County Attorney,WRITE-IN,30
+Sarpy,Precinct 26,County Attorney,Lee Polikov,781
+Sarpy,Precinct 26,County Attorney,WRITE-IN,46
+Sarpy,Precinct 31,County Attorney,Lee Polikov,1622
+Sarpy,Precinct 31,County Attorney,WRITE-IN,45
+Sarpy,Precinct 32,County Attorney,Lee Polikov,737
+Sarpy,Precinct 32,County Attorney,WRITE-IN,28
+Sarpy,Precinct 33,County Attorney,Lee Polikov,826
+Sarpy,Precinct 33,County Attorney,WRITE-IN,61
+Sarpy,Precinct 34,County Attorney,Lee Polikov,925
+Sarpy,Precinct 34,County Attorney,WRITE-IN,29
+Sarpy,Precinct 35,County Attorney,Lee Polikov,855
+Sarpy,Precinct 35,County Attorney,WRITE-IN,31
+Sarpy,Precinct 36,County Attorney,Lee Polikov,1004
+Sarpy,Precinct 36,County Attorney,WRITE-IN,21
+Sarpy,Precinct 37,County Attorney,Lee Polikov,1571
+Sarpy,Precinct 37,County Attorney,WRITE-IN,59
+Sarpy,Precinct 38,County Attorney,Lee Polikov,904
+Sarpy,Precinct 38,County Attorney,WRITE-IN,43
+Sarpy,Precinct 39,County Attorney,Lee Polikov,1098
+Sarpy,Precinct 39,County Attorney,WRITE-IN,27
+Sarpy,Precinct 40,County Attorney,Lee Polikov,911
+Sarpy,Precinct 40,County Attorney,WRITE-IN,28
+Sarpy,Precinct 41,County Attorney,Lee Polikov,1271
+Sarpy,Precinct 41,County Attorney,WRITE-IN,35
+Sarpy,Precinct 42,County Attorney,Lee Polikov,940
+Sarpy,Precinct 42,County Attorney,WRITE-IN,42
+Sarpy,Precinct 46,County Attorney,Lee Polikov,818
+Sarpy,Precinct 46,County Attorney,WRITE-IN,17
+Sarpy,Precinct 47,County Attorney,Lee Polikov,517
+Sarpy,Precinct 47,County Attorney,WRITE-IN,10
+Sarpy,Precinct 48,County Attorney,Lee Polikov,1366
+Sarpy,Precinct 48,County Attorney,WRITE-IN,32
+Sarpy,Precinct 49,County Attorney,Lee Polikov,1092
+Sarpy,Precinct 49,County Attorney,WRITE-IN,34
+Sarpy,Precinct 51,County Attorney,Lee Polikov,1675
+Sarpy,Precinct 51,County Attorney,WRITE-IN,57
+Sarpy,Precinct 52,County Attorney,Lee Polikov,1444
+Sarpy,Precinct 52,County Attorney,WRITE-IN,55
+Sarpy,Precinct 53,County Attorney,Lee Polikov,1068
+Sarpy,Precinct 53,County Attorney,WRITE-IN,36
+Sarpy,Precinct 54,County Attorney,Lee Polikov,1098
+Sarpy,Precinct 54,County Attorney,WRITE-IN,51
+Sarpy,Precinct 55,County Attorney,Lee Polikov,1301
+Sarpy,Precinct 55,County Attorney,WRITE-IN,66
+Sarpy,Precinct 56,County Attorney,Lee Polikov,834
+Sarpy,Precinct 56,County Attorney,WRITE-IN,29
+Sarpy,Precinct 57,County Attorney,Lee Polikov,764
+Sarpy,Precinct 57,County Attorney,WRITE-IN,31
+Sarpy,Precinct 58,County Attorney,Lee Polikov,772
+Sarpy,Precinct 58,County Attorney,WRITE-IN,18
+Sarpy,Precinct 59,County Attorney,Lee Polikov,818
+Sarpy,Precinct 59,County Attorney,WRITE-IN,16
+Sarpy,Precinct 60,County Attorney,Lee Polikov,744
+Sarpy,Precinct 60,County Attorney,WRITE-IN,18
+Sarpy,Precinct 61,County Attorney,Lee Polikov,2051
+Sarpy,Precinct 61,County Attorney,WRITE-IN,29
+Sarpy,Precinct 62,County Attorney,Lee Polikov,1048
+Sarpy,Precinct 62,County Attorney,WRITE-IN,32
+Sarpy,Precinct 1,County Clerk Register of Deeds,Deb Houghtaling,559
+Sarpy,Precinct 1,County Clerk Register of Deeds,WRITE-IN,37
+Sarpy,Precinct 2,County Clerk Register of Deeds,Deb Houghtaling,622
+Sarpy,Precinct 2,County Clerk Register of Deeds,WRITE-IN,15
+Sarpy,Precinct 3,County Clerk Register of Deeds,Deb Houghtaling,860
+Sarpy,Precinct 3,County Clerk Register of Deeds,WRITE-IN,38
+Sarpy,Precinct 4,County Clerk Register of Deeds,Deb Houghtaling,802
+Sarpy,Precinct 4,County Clerk Register of Deeds,WRITE-IN,49
+Sarpy,Precinct 5,County Clerk Register of Deeds,Deb Houghtaling,685
+Sarpy,Precinct 5,County Clerk Register of Deeds,WRITE-IN,22
+Sarpy,Precinct 6,County Clerk Register of Deeds,Deb Houghtaling,786
+Sarpy,Precinct 6,County Clerk Register of Deeds,WRITE-IN,41
+Sarpy,Precinct 7,County Clerk Register of Deeds,Deb Houghtaling,690
+Sarpy,Precinct 7,County Clerk Register of Deeds,WRITE-IN,36
+Sarpy,Precinct 8,County Clerk Register of Deeds,Deb Houghtaling,731
+Sarpy,Precinct 8,County Clerk Register of Deeds,WRITE-IN,26
+Sarpy,Precinct 9,County Clerk Register of Deeds,Deb Houghtaling,669
+Sarpy,Precinct 9,County Clerk Register of Deeds,WRITE-IN,33
+Sarpy,Precinct 10,County Clerk Register of Deeds,Deb Houghtaling,540
+Sarpy,Precinct 10,County Clerk Register of Deeds,WRITE-IN,18
+Sarpy,Precinct 11,County Clerk Register of Deeds,Deb Houghtaling,1109
+Sarpy,Precinct 11,County Clerk Register of Deeds,WRITE-IN,46
+Sarpy,Precinct 12,County Clerk Register of Deeds,Deb Houghtaling,1041
+Sarpy,Precinct 12,County Clerk Register of Deeds,WRITE-IN,26
+Sarpy,Precinct 13,County Clerk Register of Deeds,Deb Houghtaling,1110
+Sarpy,Precinct 13,County Clerk Register of Deeds,WRITE-IN,42
+Sarpy,Precinct 16,County Clerk Register of Deeds,Deb Houghtaling,819
+Sarpy,Precinct 16,County Clerk Register of Deeds,WRITE-IN,52
+Sarpy,Precinct 17,County Clerk Register of Deeds,Deb Houghtaling,831
+Sarpy,Precinct 17,County Clerk Register of Deeds,WRITE-IN,29
+Sarpy,Precinct 18,County Clerk Register of Deeds,Deb Houghtaling,593
+Sarpy,Precinct 18,County Clerk Register of Deeds,WRITE-IN,33
+Sarpy,Precinct 19,County Clerk Register of Deeds,Deb Houghtaling,1447
+Sarpy,Precinct 19,County Clerk Register of Deeds,WRITE-IN,60
+Sarpy,Precinct 20,County Clerk Register of Deeds,Deb Houghtaling,937
+Sarpy,Precinct 20,County Clerk Register of Deeds,WRITE-IN,44
+Sarpy,Precinct 21,County Clerk Register of Deeds,Deb Houghtaling,1451
+Sarpy,Precinct 21,County Clerk Register of Deeds,WRITE-IN,37
+Sarpy,Precinct 22,County Clerk Register of Deeds,Deb Houghtaling,792
+Sarpy,Precinct 22,County Clerk Register of Deeds,WRITE-IN,46
+Sarpy,Precinct 23,County Clerk Register of Deeds,Deb Houghtaling,1383
+Sarpy,Precinct 23,County Clerk Register of Deeds,WRITE-IN,29
+Sarpy,Precinct 24,County Clerk Register of Deeds,Deb Houghtaling,663
+Sarpy,Precinct 24,County Clerk Register of Deeds,WRITE-IN,26
+Sarpy,Precinct 25,County Clerk Register of Deeds,Deb Houghtaling,672
+Sarpy,Precinct 25,County Clerk Register of Deeds,WRITE-IN,30
+Sarpy,Precinct 26,County Clerk Register of Deeds,Deb Houghtaling,784
+Sarpy,Precinct 26,County Clerk Register of Deeds,WRITE-IN,45
+Sarpy,Precinct 31,County Clerk Register of Deeds,Deb Houghtaling,1638
+Sarpy,Precinct 31,County Clerk Register of Deeds,WRITE-IN,41
+Sarpy,Precinct 32,County Clerk Register of Deeds,Deb Houghtaling,743
+Sarpy,Precinct 32,County Clerk Register of Deeds,WRITE-IN,33
+Sarpy,Precinct 33,County Clerk Register of Deeds,Deb Houghtaling,826
+Sarpy,Precinct 33,County Clerk Register of Deeds,WRITE-IN,57
+Sarpy,Precinct 34,County Clerk Register of Deeds,Deb Houghtaling,939
+Sarpy,Precinct 34,County Clerk Register of Deeds,WRITE-IN,31
+Sarpy,Precinct 35,County Clerk Register of Deeds,Deb Houghtaling,865
+Sarpy,Precinct 35,County Clerk Register of Deeds,WRITE-IN,26
+Sarpy,Precinct 36,County Clerk Register of Deeds,Deb Houghtaling,1013
+Sarpy,Precinct 36,County Clerk Register of Deeds,WRITE-IN,19
+Sarpy,Precinct 37,County Clerk Register of Deeds,Deb Houghtaling,1583
+Sarpy,Precinct 37,County Clerk Register of Deeds,WRITE-IN,43
+Sarpy,Precinct 38,County Clerk Register of Deeds,Deb Houghtaling,918
+Sarpy,Precinct 38,County Clerk Register of Deeds,WRITE-IN,37
+Sarpy,Precinct 39,County Clerk Register of Deeds,Deb Houghtaling,1105
+Sarpy,Precinct 39,County Clerk Register of Deeds,WRITE-IN,28
+Sarpy,Precinct 40,County Clerk Register of Deeds,Deb Houghtaling,920
+Sarpy,Precinct 40,County Clerk Register of Deeds,WRITE-IN,26
+Sarpy,Precinct 41,County Clerk Register of Deeds,Deb Houghtaling,1288
+Sarpy,Precinct 41,County Clerk Register of Deeds,WRITE-IN,30
+Sarpy,Precinct 42,County Clerk Register of Deeds,Deb Houghtaling,953
+Sarpy,Precinct 42,County Clerk Register of Deeds,WRITE-IN,36
+Sarpy,Precinct 46,County Clerk Register of Deeds,Deb Houghtaling,829
+Sarpy,Precinct 46,County Clerk Register of Deeds,WRITE-IN,13
+Sarpy,Precinct 47,County Clerk Register of Deeds,Deb Houghtaling,527
+Sarpy,Precinct 47,County Clerk Register of Deeds,WRITE-IN,8
+Sarpy,Precinct 48,County Clerk Register of Deeds,Deb Houghtaling,1395
+Sarpy,Precinct 48,County Clerk Register of Deeds,WRITE-IN,23
+Sarpy,Precinct 49,County Clerk Register of Deeds,Deb Houghtaling,1094
+Sarpy,Precinct 49,County Clerk Register of Deeds,WRITE-IN,29
+Sarpy,Precinct 51,County Clerk Register of Deeds,Deb Houghtaling,1685
+Sarpy,Precinct 51,County Clerk Register of Deeds,WRITE-IN,50
+Sarpy,Precinct 52,County Clerk Register of Deeds,Deb Houghtaling,1443
+Sarpy,Precinct 52,County Clerk Register of Deeds,WRITE-IN,54
+Sarpy,Precinct 53,County Clerk Register of Deeds,Deb Houghtaling,1072
+Sarpy,Precinct 53,County Clerk Register of Deeds,WRITE-IN,35
+Sarpy,Precinct 54,County Clerk Register of Deeds,Deb Houghtaling,1122
+Sarpy,Precinct 54,County Clerk Register of Deeds,WRITE-IN,43
+Sarpy,Precinct 55,County Clerk Register of Deeds,Deb Houghtaling,1314
+Sarpy,Precinct 55,County Clerk Register of Deeds,WRITE-IN,60
+Sarpy,Precinct 56,County Clerk Register of Deeds,Deb Houghtaling,836
+Sarpy,Precinct 56,County Clerk Register of Deeds,WRITE-IN,28
+Sarpy,Precinct 57,County Clerk Register of Deeds,Deb Houghtaling,775
+Sarpy,Precinct 57,County Clerk Register of Deeds,WRITE-IN,30
+Sarpy,Precinct 58,County Clerk Register of Deeds,Deb Houghtaling,781
+Sarpy,Precinct 58,County Clerk Register of Deeds,WRITE-IN,15
+Sarpy,Precinct 59,County Clerk Register of Deeds,Deb Houghtaling,841
+Sarpy,Precinct 59,County Clerk Register of Deeds,WRITE-IN,13
+Sarpy,Precinct 60,County Clerk Register of Deeds,Deb Houghtaling,759
+Sarpy,Precinct 60,County Clerk Register of Deeds,WRITE-IN,15
+Sarpy,Precinct 61,County Clerk Register of Deeds,Deb Houghtaling,2071
+Sarpy,Precinct 61,County Clerk Register of Deeds,WRITE-IN,27
+Sarpy,Precinct 62,County Clerk Register of Deeds,Deb Houghtaling,1058
+Sarpy,Precinct 62,County Clerk Register of Deeds,WRITE-IN,29
+Sarpy,Precinct 1,Clerk of District Court,Dori Heath,551
+Sarpy,Precinct 1,Clerk of District Court,WRITE-IN,40
+Sarpy,Precinct 2,Clerk of District Court,Dori Heath,598
+Sarpy,Precinct 2,Clerk of District Court,WRITE-IN,18
+Sarpy,Precinct 3,Clerk of District Court,Dori Heath,841
+Sarpy,Precinct 3,Clerk of District Court,WRITE-IN,40
+Sarpy,Precinct 4,Clerk of District Court,Dori Heath,777
+Sarpy,Precinct 4,Clerk of District Court,WRITE-IN,52
+Sarpy,Precinct 5,Clerk of District Court,Dori Heath,670
+Sarpy,Precinct 5,Clerk of District Court,WRITE-IN,26
+Sarpy,Precinct 6,Clerk of District Court,Dori Heath,769
+Sarpy,Precinct 6,Clerk of District Court,WRITE-IN,40
+Sarpy,Precinct 7,Clerk of District Court,Dori Heath,668
+Sarpy,Precinct 7,Clerk of District Court,WRITE-IN,37
+Sarpy,Precinct 8,Clerk of District Court,Dori Heath,724
+Sarpy,Precinct 8,Clerk of District Court,WRITE-IN,26
+Sarpy,Precinct 9,Clerk of District Court,Dori Heath,649
+Sarpy,Precinct 9,Clerk of District Court,WRITE-IN,30
+Sarpy,Precinct 10,Clerk of District Court,Dori Heath,523
+Sarpy,Precinct 10,Clerk of District Court,WRITE-IN,21
+Sarpy,Precinct 11,Clerk of District Court,Dori Heath,1092
+Sarpy,Precinct 11,Clerk of District Court,WRITE-IN,47
+Sarpy,Precinct 12,Clerk of District Court,Dori Heath,1032
+Sarpy,Precinct 12,Clerk of District Court,WRITE-IN,28
+Sarpy,Precinct 13,Clerk of District Court,Dori Heath,1084
+Sarpy,Precinct 13,Clerk of District Court,WRITE-IN,42
+Sarpy,Precinct 16,Clerk of District Court,Dori Heath,802
+Sarpy,Precinct 16,Clerk of District Court,WRITE-IN,53
+Sarpy,Precinct 17,Clerk of District Court,Dori Heath,818
+Sarpy,Precinct 17,Clerk of District Court,WRITE-IN,28
+Sarpy,Precinct 18,Clerk of District Court,Dori Heath,586
+Sarpy,Precinct 18,Clerk of District Court,WRITE-IN,32
+Sarpy,Precinct 19,Clerk of District Court,Dori Heath,1418
+Sarpy,Precinct 19,Clerk of District Court,WRITE-IN,60
+Sarpy,Precinct 20,Clerk of District Court,Dori Heath,928
+Sarpy,Precinct 20,Clerk of District Court,WRITE-IN,44
+Sarpy,Precinct 21,Clerk of District Court,Dori Heath,1426
+Sarpy,Precinct 21,Clerk of District Court,WRITE-IN,39
+Sarpy,Precinct 22,Clerk of District Court,Dori Heath,779
+Sarpy,Precinct 22,Clerk of District Court,WRITE-IN,50
+Sarpy,Precinct 23,Clerk of District Court,Dori Heath,1363
+Sarpy,Precinct 23,Clerk of District Court,WRITE-IN,30
+Sarpy,Precinct 24,Clerk of District Court,Dori Heath,657
+Sarpy,Precinct 24,Clerk of District Court,WRITE-IN,26
+Sarpy,Precinct 25,Clerk of District Court,Dori Heath,662
+Sarpy,Precinct 25,Clerk of District Court,WRITE-IN,28
+Sarpy,Precinct 26,Clerk of District Court,Dori Heath,778
+Sarpy,Precinct 26,Clerk of District Court,WRITE-IN,50
+Sarpy,Precinct 31,Clerk of District Court,Dori Heath,1621
+Sarpy,Precinct 31,Clerk of District Court,WRITE-IN,42
+Sarpy,Precinct 32,Clerk of District Court,Dori Heath,734
+Sarpy,Precinct 32,Clerk of District Court,WRITE-IN,32
+Sarpy,Precinct 33,Clerk of District Court,Dori Heath,816
+Sarpy,Precinct 33,Clerk of District Court,WRITE-IN,55
+Sarpy,Precinct 34,Clerk of District Court,Dori Heath,920
+Sarpy,Precinct 34,Clerk of District Court,WRITE-IN,34
+Sarpy,Precinct 35,Clerk of District Court,Dori Heath,852
+Sarpy,Precinct 35,Clerk of District Court,WRITE-IN,23
+Sarpy,Precinct 36,Clerk of District Court,Dori Heath,992
+Sarpy,Precinct 36,Clerk of District Court,WRITE-IN,18
+Sarpy,Precinct 37,Clerk of District Court,Dori Heath,1557
+Sarpy,Precinct 37,Clerk of District Court,WRITE-IN,45
+Sarpy,Precinct 38,Clerk of District Court,Dori Heath,896
+Sarpy,Precinct 38,Clerk of District Court,WRITE-IN,37
+Sarpy,Precinct 39,Clerk of District Court,Dori Heath,1074
+Sarpy,Precinct 39,Clerk of District Court,WRITE-IN,31
+Sarpy,Precinct 40,Clerk of District Court,Dori Heath,895
+Sarpy,Precinct 40,Clerk of District Court,WRITE-IN,34
+Sarpy,Precinct 41,Clerk of District Court,Dori Heath,1258
+Sarpy,Precinct 41,Clerk of District Court,WRITE-IN,34
+Sarpy,Precinct 42,Clerk of District Court,Dori Heath,932
+Sarpy,Precinct 42,Clerk of District Court,WRITE-IN,41
+Sarpy,Precinct 46,Clerk of District Court,Dori Heath,811
+Sarpy,Precinct 46,Clerk of District Court,WRITE-IN,12
+Sarpy,Precinct 47,Clerk of District Court,Dori Heath,515
+Sarpy,Precinct 47,Clerk of District Court,WRITE-IN,9
+Sarpy,Precinct 48,Clerk of District Court,Dori Heath,1368
+Sarpy,Precinct 48,Clerk of District Court,WRITE-IN,24
+Sarpy,Precinct 49,Clerk of District Court,Dori Heath,1082
+Sarpy,Precinct 49,Clerk of District Court,WRITE-IN,31
+Sarpy,Precinct 51,Clerk of District Court,Dori Heath,1671
+Sarpy,Precinct 51,Clerk of District Court,WRITE-IN,53
+Sarpy,Precinct 52,Clerk of District Court,Dori Heath,1434
+Sarpy,Precinct 52,Clerk of District Court,WRITE-IN,58
+Sarpy,Precinct 53,Clerk of District Court,Dori Heath,1070
+Sarpy,Precinct 53,Clerk of District Court,WRITE-IN,29
+Sarpy,Precinct 54,Clerk of District Court,Dori Heath,1111
+Sarpy,Precinct 54,Clerk of District Court,WRITE-IN,42
+Sarpy,Precinct 55,Clerk of District Court,Dori Heath,1314
+Sarpy,Precinct 55,Clerk of District Court,WRITE-IN,57
+Sarpy,Precinct 56,Clerk of District Court,Dori Heath,837
+Sarpy,Precinct 56,Clerk of District Court,WRITE-IN,29
+Sarpy,Precinct 57,Clerk of District Court,Dori Heath,761
+Sarpy,Precinct 57,Clerk of District Court,WRITE-IN,31
+Sarpy,Precinct 58,Clerk of District Court,Dori Heath,766
+Sarpy,Precinct 58,Clerk of District Court,WRITE-IN,12
+Sarpy,Precinct 59,Clerk of District Court,Dori Heath,825
+Sarpy,Precinct 59,Clerk of District Court,WRITE-IN,14
+Sarpy,Precinct 60,Clerk of District Court,Dori Heath,752
+Sarpy,Precinct 60,Clerk of District Court,WRITE-IN,16
+Sarpy,Precinct 61,Clerk of District Court,Dori Heath,2057
+Sarpy,Precinct 61,Clerk of District Court,WRITE-IN,27
+Sarpy,Precinct 62,Clerk of District Court,Dori Heath,1041
+Sarpy,Precinct 62,Clerk of District Court,WRITE-IN,30
+Sarpy,Precinct 1,County Treasurer,Brian Zuger,535
+Sarpy,Precinct 1,County Treasurer,WRITE-IN,42
+Sarpy,Precinct 2,County Treasurer,Brian Zuger,599
+Sarpy,Precinct 2,County Treasurer,WRITE-IN,14
+Sarpy,Precinct 3,County Treasurer,Brian Zuger,844
+Sarpy,Precinct 3,County Treasurer,WRITE-IN,42
+Sarpy,Precinct 4,County Treasurer,Brian Zuger,781
+Sarpy,Precinct 4,County Treasurer,WRITE-IN,47
+Sarpy,Precinct 5,County Treasurer,Brian Zuger,660
+Sarpy,Precinct 5,County Treasurer,WRITE-IN,27
+Sarpy,Precinct 6,County Treasurer,Brian Zuger,764
+Sarpy,Precinct 6,County Treasurer,WRITE-IN,39
+Sarpy,Precinct 7,County Treasurer,Brian Zuger,671
+Sarpy,Precinct 7,County Treasurer,WRITE-IN,36
+Sarpy,Precinct 8,County Treasurer,Brian Zuger,710
+Sarpy,Precinct 8,County Treasurer,WRITE-IN,30
+Sarpy,Precinct 9,County Treasurer,Brian Zuger,645
+Sarpy,Precinct 9,County Treasurer,WRITE-IN,29
+Sarpy,Precinct 10,County Treasurer,Brian Zuger,513
+Sarpy,Precinct 10,County Treasurer,WRITE-IN,23
+Sarpy,Precinct 11,County Treasurer,Brian Zuger,1084
+Sarpy,Precinct 11,County Treasurer,WRITE-IN,49
+Sarpy,Precinct 12,County Treasurer,Brian Zuger,1005
+Sarpy,Precinct 12,County Treasurer,WRITE-IN,32
+Sarpy,Precinct 13,County Treasurer,Brian Zuger,1067
+Sarpy,Precinct 13,County Treasurer,WRITE-IN,46
+Sarpy,Precinct 16,County Treasurer,Brian Zuger,789
+Sarpy,Precinct 16,County Treasurer,WRITE-IN,56
+Sarpy,Precinct 17,County Treasurer,Brian Zuger,807
+Sarpy,Precinct 17,County Treasurer,WRITE-IN,26
+Sarpy,Precinct 18,County Treasurer,Brian Zuger,575
+Sarpy,Precinct 18,County Treasurer,WRITE-IN,31
+Sarpy,Precinct 19,County Treasurer,Brian Zuger,1400
+Sarpy,Precinct 19,County Treasurer,WRITE-IN,63
+Sarpy,Precinct 20,County Treasurer,Brian Zuger,918
+Sarpy,Precinct 20,County Treasurer,WRITE-IN,50
+Sarpy,Precinct 21,County Treasurer,Brian Zuger,1407
+Sarpy,Precinct 21,County Treasurer,WRITE-IN,36
+Sarpy,Precinct 22,County Treasurer,Brian Zuger,775
+Sarpy,Precinct 22,County Treasurer,WRITE-IN,45
+Sarpy,Precinct 23,County Treasurer,Brian Zuger,1349
+Sarpy,Precinct 23,County Treasurer,WRITE-IN,35
+Sarpy,Precinct 24,County Treasurer,Brian Zuger,640
+Sarpy,Precinct 24,County Treasurer,WRITE-IN,28
+Sarpy,Precinct 25,County Treasurer,Brian Zuger,655
+Sarpy,Precinct 25,County Treasurer,WRITE-IN,29
+Sarpy,Precinct 26,County Treasurer,Brian Zuger,771
+Sarpy,Precinct 26,County Treasurer,WRITE-IN,47
+Sarpy,Precinct 31,County Treasurer,Brian Zuger,1599
+Sarpy,Precinct 31,County Treasurer,WRITE-IN,40
+Sarpy,Precinct 32,County Treasurer,Brian Zuger,718
+Sarpy,Precinct 32,County Treasurer,WRITE-IN,30
+Sarpy,Precinct 33,County Treasurer,Brian Zuger,815
+Sarpy,Precinct 33,County Treasurer,WRITE-IN,55
+Sarpy,Precinct 34,County Treasurer,Brian Zuger,918
+Sarpy,Precinct 34,County Treasurer,WRITE-IN,29
+Sarpy,Precinct 35,County Treasurer,Brian Zuger,851
+Sarpy,Precinct 35,County Treasurer,WRITE-IN,30
+Sarpy,Precinct 36,County Treasurer,Brian Zuger,994
+Sarpy,Precinct 36,County Treasurer,WRITE-IN,18
+Sarpy,Precinct 37,County Treasurer,Brian Zuger,1546
+Sarpy,Precinct 37,County Treasurer,WRITE-IN,40
+Sarpy,Precinct 38,County Treasurer,Brian Zuger,893
+Sarpy,Precinct 38,County Treasurer,WRITE-IN,39
+Sarpy,Precinct 39,County Treasurer,Brian Zuger,1068
+Sarpy,Precinct 39,County Treasurer,WRITE-IN,26
+Sarpy,Precinct 40,County Treasurer,Brian Zuger,882
+Sarpy,Precinct 40,County Treasurer,WRITE-IN,25
+Sarpy,Precinct 41,County Treasurer,Brian Zuger,1253
+Sarpy,Precinct 41,County Treasurer,WRITE-IN,32
+Sarpy,Precinct 42,County Treasurer,Brian Zuger,917
+Sarpy,Precinct 42,County Treasurer,WRITE-IN,41
+Sarpy,Precinct 46,County Treasurer,Brian Zuger,801
+Sarpy,Precinct 46,County Treasurer,WRITE-IN,13
+Sarpy,Precinct 47,County Treasurer,Brian Zuger,508
+Sarpy,Precinct 47,County Treasurer,WRITE-IN,9
+Sarpy,Precinct 48,County Treasurer,Brian Zuger,1360
+Sarpy,Precinct 48,County Treasurer,WRITE-IN,21
+Sarpy,Precinct 49,County Treasurer,Brian Zuger,1076
+Sarpy,Precinct 49,County Treasurer,WRITE-IN,32
+Sarpy,Precinct 51,County Treasurer,Brian Zuger,1665
+Sarpy,Precinct 51,County Treasurer,WRITE-IN,47
+Sarpy,Precinct 52,County Treasurer,Brian Zuger,1421
+Sarpy,Precinct 52,County Treasurer,WRITE-IN,53
+Sarpy,Precinct 53,County Treasurer,Brian Zuger,1052
+Sarpy,Precinct 53,County Treasurer,WRITE-IN,35
+Sarpy,Precinct 54,County Treasurer,Brian Zuger,1104
+Sarpy,Precinct 54,County Treasurer,WRITE-IN,41
+Sarpy,Precinct 55,County Treasurer,Brian Zuger,1293
+Sarpy,Precinct 55,County Treasurer,WRITE-IN,57
+Sarpy,Precinct 56,County Treasurer,Brian Zuger,828
+Sarpy,Precinct 56,County Treasurer,WRITE-IN,32
+Sarpy,Precinct 57,County Treasurer,Brian Zuger,756
+Sarpy,Precinct 57,County Treasurer,WRITE-IN,33
+Sarpy,Precinct 58,County Treasurer,Brian Zuger,763
+Sarpy,Precinct 58,County Treasurer,WRITE-IN,12
+Sarpy,Precinct 59,County Treasurer,Brian Zuger,818
+Sarpy,Precinct 59,County Treasurer,WRITE-IN,12
+Sarpy,Precinct 60,County Treasurer,Brian Zuger,747
+Sarpy,Precinct 60,County Treasurer,WRITE-IN,17
+Sarpy,Precinct 61,County Treasurer,Brian Zuger,2035
+Sarpy,Precinct 61,County Treasurer,WRITE-IN,23
+Sarpy,Precinct 62,County Treasurer,Brian Zuger,1040
+Sarpy,Precinct 62,County Treasurer,WRITE-IN,29
+Sarpy,Precinct 1,County Sheriff,Jeffrey L Davis,545
+Sarpy,Precinct 1,County Sheriff,WRITE-IN,40
+Sarpy,Precinct 2,County Sheriff,Jeffrey L Davis,617
+Sarpy,Precinct 2,County Sheriff,WRITE-IN,13
+Sarpy,Precinct 3,County Sheriff,Jeffrey L Davis,856
+Sarpy,Precinct 3,County Sheriff,WRITE-IN,42
+Sarpy,Precinct 4,County Sheriff,Jeffrey L Davis,788
+Sarpy,Precinct 4,County Sheriff,WRITE-IN,47
+Sarpy,Precinct 5,County Sheriff,Jeffrey L Davis,674
+Sarpy,Precinct 5,County Sheriff,WRITE-IN,30
+Sarpy,Precinct 6,County Sheriff,Jeffrey L Davis,779
+Sarpy,Precinct 6,County Sheriff,WRITE-IN,40
+Sarpy,Precinct 7,County Sheriff,Jeffrey L Davis,695
+Sarpy,Precinct 7,County Sheriff,WRITE-IN,34
+Sarpy,Precinct 8,County Sheriff,Jeffrey L Davis,725
+Sarpy,Precinct 8,County Sheriff,WRITE-IN,29
+Sarpy,Precinct 9,County Sheriff,Jeffrey L Davis,657
+Sarpy,Precinct 9,County Sheriff,WRITE-IN,28
+Sarpy,Precinct 10,County Sheriff,Jeffrey L Davis,526
+Sarpy,Precinct 10,County Sheriff,WRITE-IN,19
+Sarpy,Precinct 11,County Sheriff,Jeffrey L Davis,1100
+Sarpy,Precinct 11,County Sheriff,WRITE-IN,54
+Sarpy,Precinct 12,County Sheriff,Jeffrey L Davis,1034
+Sarpy,Precinct 12,County Sheriff,WRITE-IN,26
+Sarpy,Precinct 13,County Sheriff,Jeffrey L Davis,1079
+Sarpy,Precinct 13,County Sheriff,WRITE-IN,45
+Sarpy,Precinct 16,County Sheriff,Jeffrey L Davis,810
+Sarpy,Precinct 16,County Sheriff,WRITE-IN,50
+Sarpy,Precinct 17,County Sheriff,Jeffrey L Davis,817
+Sarpy,Precinct 17,County Sheriff,WRITE-IN,30
+Sarpy,Precinct 18,County Sheriff,Jeffrey L Davis,585
+Sarpy,Precinct 18,County Sheriff,WRITE-IN,30
+Sarpy,Precinct 19,County Sheriff,Jeffrey L Davis,1429
+Sarpy,Precinct 19,County Sheriff,WRITE-IN,67
+Sarpy,Precinct 20,County Sheriff,Jeffrey L Davis,936
+Sarpy,Precinct 20,County Sheriff,WRITE-IN,43
+Sarpy,Precinct 21,County Sheriff,Jeffrey L Davis,1438
+Sarpy,Precinct 21,County Sheriff,WRITE-IN,34
+Sarpy,Precinct 22,County Sheriff,Jeffrey L Davis,786
+Sarpy,Precinct 22,County Sheriff,WRITE-IN,44
+Sarpy,Precinct 23,County Sheriff,Jeffrey L Davis,1389
+Sarpy,Precinct 23,County Sheriff,WRITE-IN,33
+Sarpy,Precinct 24,County Sheriff,Jeffrey L Davis,655
+Sarpy,Precinct 24,County Sheriff,WRITE-IN,25
+Sarpy,Precinct 25,County Sheriff,Jeffrey L Davis,661
+Sarpy,Precinct 25,County Sheriff,WRITE-IN,32
+Sarpy,Precinct 26,County Sheriff,Jeffrey L Davis,781
+Sarpy,Precinct 26,County Sheriff,WRITE-IN,48
+Sarpy,Precinct 31,County Sheriff,Jeffrey L Davis,1625
+Sarpy,Precinct 31,County Sheriff,WRITE-IN,44
+Sarpy,Precinct 32,County Sheriff,Jeffrey L Davis,745
+Sarpy,Precinct 32,County Sheriff,WRITE-IN,25
+Sarpy,Precinct 33,County Sheriff,Jeffrey L Davis,826
+Sarpy,Precinct 33,County Sheriff,WRITE-IN,53
+Sarpy,Precinct 34,County Sheriff,Jeffrey L Davis,927
+Sarpy,Precinct 34,County Sheriff,WRITE-IN,30
+Sarpy,Precinct 35,County Sheriff,Jeffrey L Davis,864
+Sarpy,Precinct 35,County Sheriff,WRITE-IN,31
+Sarpy,Precinct 36,County Sheriff,Jeffrey L Davis,1019
+Sarpy,Precinct 36,County Sheriff,WRITE-IN,21
+Sarpy,Precinct 37,County Sheriff,Jeffrey L Davis,1569
+Sarpy,Precinct 37,County Sheriff,WRITE-IN,51
+Sarpy,Precinct 38,County Sheriff,Jeffrey L Davis,925
+Sarpy,Precinct 38,County Sheriff,WRITE-IN,39
+Sarpy,Precinct 39,County Sheriff,Jeffrey L Davis,1111
+Sarpy,Precinct 39,County Sheriff,WRITE-IN,27
+Sarpy,Precinct 40,County Sheriff,Jeffrey L Davis,931
+Sarpy,Precinct 40,County Sheriff,WRITE-IN,26
+Sarpy,Precinct 41,County Sheriff,Jeffrey L Davis,1292
+Sarpy,Precinct 41,County Sheriff,WRITE-IN,35
+Sarpy,Precinct 42,County Sheriff,Jeffrey L Davis,943
+Sarpy,Precinct 42,County Sheriff,WRITE-IN,39
+Sarpy,Precinct 46,County Sheriff,Jeffrey L Davis,832
+Sarpy,Precinct 46,County Sheriff,WRITE-IN,12
+Sarpy,Precinct 47,County Sheriff,Jeffrey L Davis,525
+Sarpy,Precinct 47,County Sheriff,WRITE-IN,8
+Sarpy,Precinct 48,County Sheriff,Jeffrey L Davis,1390
+Sarpy,Precinct 48,County Sheriff,WRITE-IN,23
+Sarpy,Precinct 49,County Sheriff,Jeffrey L Davis,1105
+Sarpy,Precinct 49,County Sheriff,WRITE-IN,32
+Sarpy,Precinct 51,County Sheriff,Jeffrey L Davis,1678
+Sarpy,Precinct 51,County Sheriff,WRITE-IN,46
+Sarpy,Precinct 52,County Sheriff,Jeffrey L Davis,1425
+Sarpy,Precinct 52,County Sheriff,WRITE-IN,57
+Sarpy,Precinct 53,County Sheriff,Jeffrey L Davis,1068
+Sarpy,Precinct 53,County Sheriff,WRITE-IN,33
+Sarpy,Precinct 54,County Sheriff,Jeffrey L Davis,1114
+Sarpy,Precinct 54,County Sheriff,WRITE-IN,42
+Sarpy,Precinct 55,County Sheriff,Jeffrey L Davis,1299
+Sarpy,Precinct 55,County Sheriff,WRITE-IN,58
+Sarpy,Precinct 56,County Sheriff,Jeffrey L Davis,837
+Sarpy,Precinct 56,County Sheriff,WRITE-IN,30
+Sarpy,Precinct 57,County Sheriff,Jeffrey L Davis,767
+Sarpy,Precinct 57,County Sheriff,WRITE-IN,30
+Sarpy,Precinct 58,County Sheriff,Jeffrey L Davis,784
+Sarpy,Precinct 58,County Sheriff,WRITE-IN,13
+Sarpy,Precinct 59,County Sheriff,Jeffrey L Davis,835
+Sarpy,Precinct 59,County Sheriff,WRITE-IN,15
+Sarpy,Precinct 60,County Sheriff,Jeffrey L Davis,762
+Sarpy,Precinct 60,County Sheriff,WRITE-IN,14
+Sarpy,Precinct 61,County Sheriff,Jeffrey L Davis,2067
+Sarpy,Precinct 61,County Sheriff,WRITE-IN,24
+Sarpy,Precinct 62,County Sheriff,Jeffrey L Davis,1057
+Sarpy,Precinct 62,County Sheriff,WRITE-IN,27
+Sarpy,Precinct 1,County Engineer,Dennis Wilson,542
+Sarpy,Precinct 1,County Engineer,WRITE-IN,38
+Sarpy,Precinct 2,County Engineer,Dennis Wilson,599
+Sarpy,Precinct 2,County Engineer,WRITE-IN,13
+Sarpy,Precinct 3,County Engineer,Dennis Wilson,839
+Sarpy,Precinct 3,County Engineer,WRITE-IN,37
+Sarpy,Precinct 4,County Engineer,Dennis Wilson,777
+Sarpy,Precinct 4,County Engineer,WRITE-IN,42
+Sarpy,Precinct 5,County Engineer,Dennis Wilson,663
+Sarpy,Precinct 5,County Engineer,WRITE-IN,22
+Sarpy,Precinct 6,County Engineer,Dennis Wilson,761
+Sarpy,Precinct 6,County Engineer,WRITE-IN,40
+Sarpy,Precinct 7,County Engineer,Dennis Wilson,663
+Sarpy,Precinct 7,County Engineer,WRITE-IN,33
+Sarpy,Precinct 8,County Engineer,Dennis Wilson,717
+Sarpy,Precinct 8,County Engineer,WRITE-IN,25
+Sarpy,Precinct 9,County Engineer,Dennis Wilson,643
+Sarpy,Precinct 9,County Engineer,WRITE-IN,27
+Sarpy,Precinct 10,County Engineer,Dennis Wilson,513
+Sarpy,Precinct 10,County Engineer,WRITE-IN,16
+Sarpy,Precinct 11,County Engineer,Dennis Wilson,1078
+Sarpy,Precinct 11,County Engineer,WRITE-IN,44
+Sarpy,Precinct 12,County Engineer,Dennis Wilson,1020
+Sarpy,Precinct 12,County Engineer,WRITE-IN,25
+Sarpy,Precinct 13,County Engineer,Dennis Wilson,1053
+Sarpy,Precinct 13,County Engineer,WRITE-IN,43
+Sarpy,Precinct 16,County Engineer,Dennis Wilson,787
+Sarpy,Precinct 16,County Engineer,WRITE-IN,51
+Sarpy,Precinct 17,County Engineer,Dennis Wilson,807
+Sarpy,Precinct 17,County Engineer,WRITE-IN,25
+Sarpy,Precinct 18,County Engineer,Dennis Wilson,582
+Sarpy,Precinct 18,County Engineer,WRITE-IN,30
+Sarpy,Precinct 19,County Engineer,Dennis Wilson,1400
+Sarpy,Precinct 19,County Engineer,WRITE-IN,67
+Sarpy,Precinct 20,County Engineer,Dennis Wilson,914
+Sarpy,Precinct 20,County Engineer,WRITE-IN,40
+Sarpy,Precinct 21,County Engineer,Dennis Wilson,1412
+Sarpy,Precinct 21,County Engineer,WRITE-IN,34
+Sarpy,Precinct 22,County Engineer,Dennis Wilson,773
+Sarpy,Precinct 22,County Engineer,WRITE-IN,44
+Sarpy,Precinct 23,County Engineer,Dennis Wilson,1366
+Sarpy,Precinct 23,County Engineer,WRITE-IN,31
+Sarpy,Precinct 24,County Engineer,Dennis Wilson,646
+Sarpy,Precinct 24,County Engineer,WRITE-IN,24
+Sarpy,Precinct 25,County Engineer,Dennis Wilson,650
+Sarpy,Precinct 25,County Engineer,WRITE-IN,28
+Sarpy,Precinct 26,County Engineer,Dennis Wilson,779
+Sarpy,Precinct 26,County Engineer,WRITE-IN,44
+Sarpy,Precinct 31,County Engineer,Dennis Wilson,1605
+Sarpy,Precinct 31,County Engineer,WRITE-IN,40
+Sarpy,Precinct 32,County Engineer,Dennis Wilson,730
+Sarpy,Precinct 32,County Engineer,WRITE-IN,24
+Sarpy,Precinct 33,County Engineer,Dennis Wilson,819
+Sarpy,Precinct 33,County Engineer,WRITE-IN,49
+Sarpy,Precinct 34,County Engineer,Dennis Wilson,912
+Sarpy,Precinct 34,County Engineer,WRITE-IN,29
+Sarpy,Precinct 35,County Engineer,Dennis Wilson,850
+Sarpy,Precinct 35,County Engineer,WRITE-IN,27
+Sarpy,Precinct 36,County Engineer,Dennis Wilson,996
+Sarpy,Precinct 36,County Engineer,WRITE-IN,18
+Sarpy,Precinct 37,County Engineer,Dennis Wilson,1543
+Sarpy,Precinct 37,County Engineer,WRITE-IN,40
+Sarpy,Precinct 38,County Engineer,Dennis Wilson,893
+Sarpy,Precinct 38,County Engineer,WRITE-IN,35
+Sarpy,Precinct 39,County Engineer,Dennis Wilson,1067
+Sarpy,Precinct 39,County Engineer,WRITE-IN,24
+Sarpy,Precinct 40,County Engineer,Dennis Wilson,885
+Sarpy,Precinct 40,County Engineer,WRITE-IN,26
+Sarpy,Precinct 41,County Engineer,Dennis Wilson,1248
+Sarpy,Precinct 41,County Engineer,WRITE-IN,32
+Sarpy,Precinct 42,County Engineer,Dennis Wilson,913
+Sarpy,Precinct 42,County Engineer,WRITE-IN,37
+Sarpy,Precinct 46,County Engineer,Dennis Wilson,795
+Sarpy,Precinct 46,County Engineer,WRITE-IN,11
+Sarpy,Precinct 47,County Engineer,Dennis Wilson,505
+Sarpy,Precinct 47,County Engineer,WRITE-IN,7
+Sarpy,Precinct 48,County Engineer,Dennis Wilson,1359
+Sarpy,Precinct 48,County Engineer,WRITE-IN,19
+Sarpy,Precinct 49,County Engineer,Dennis Wilson,1085
+Sarpy,Precinct 49,County Engineer,WRITE-IN,29
+Sarpy,Precinct 51,County Engineer,Dennis Wilson,1648
+Sarpy,Precinct 51,County Engineer,WRITE-IN,48
+Sarpy,Precinct 52,County Engineer,Dennis Wilson,1421
+Sarpy,Precinct 52,County Engineer,WRITE-IN,52
+Sarpy,Precinct 53,County Engineer,Dennis Wilson,1050
+Sarpy,Precinct 53,County Engineer,WRITE-IN,33
+Sarpy,Precinct 54,County Engineer,Dennis Wilson,1098
+Sarpy,Precinct 54,County Engineer,WRITE-IN,44
+Sarpy,Precinct 55,County Engineer,Dennis Wilson,1293
+Sarpy,Precinct 55,County Engineer,WRITE-IN,56
+Sarpy,Precinct 56,County Engineer,Dennis Wilson,823
+Sarpy,Precinct 56,County Engineer,WRITE-IN,31
+Sarpy,Precinct 57,County Engineer,Dennis Wilson,758
+Sarpy,Precinct 57,County Engineer,WRITE-IN,27
+Sarpy,Precinct 58,County Engineer,Dennis Wilson,762
+Sarpy,Precinct 58,County Engineer,WRITE-IN,12
+Sarpy,Precinct 59,County Engineer,Dennis Wilson,815
+Sarpy,Precinct 59,County Engineer,WRITE-IN,11
+Sarpy,Precinct 60,County Engineer,Dennis Wilson,744
+Sarpy,Precinct 60,County Engineer,WRITE-IN,14
+Sarpy,Precinct 61,County Engineer,Dennis Wilson,2028
+Sarpy,Precinct 61,County Engineer,WRITE-IN,26
+Sarpy,Precinct 62,County Engineer,Dennis Wilson,1035
+Sarpy,Precinct 62,County Engineer,WRITE-IN,27
+Sarpy,Precinct 31,Co Comm Dist 2,David Klug,1284
+Sarpy,Precinct 31,Co Comm Dist 2,Ben Justman,773
+Sarpy,Precinct 31,Co Comm Dist 2,WRITE-IN,1
+Sarpy,Precinct 32,Co Comm Dist 2,David Klug,538
+Sarpy,Precinct 32,Co Comm Dist 2,Ben Justman,431
+Sarpy,Precinct 32,Co Comm Dist 2,WRITE-IN,0
+Sarpy,Precinct 33,Co Comm Dist 2,David Klug,586
+Sarpy,Precinct 33,Co Comm Dist 2,Ben Justman,554
+Sarpy,Precinct 33,Co Comm Dist 2,WRITE-IN,3
+Sarpy,Precinct 36,Co Comm Dist 2,David Klug,834
+Sarpy,Precinct 36,Co Comm Dist 2,Ben Justman,379
+Sarpy,Precinct 36,Co Comm Dist 2,WRITE-IN,0
+Sarpy,Precinct 39,Co Comm Dist 2,David Klug,871
+Sarpy,Precinct 39,Co Comm Dist 2,Ben Justman,472
+Sarpy,Precinct 39,Co Comm Dist 2,WRITE-IN,1
+Sarpy,Precinct 40,Co Comm Dist 2,David Klug,274
+Sarpy,Precinct 40,Co Comm Dist 2,Ben Justman,186
+Sarpy,Precinct 40,Co Comm Dist 2,WRITE-IN,0
+Sarpy,Precinct 46,Co Comm Dist 2,David Klug,14
+Sarpy,Precinct 46,Co Comm Dist 2,Ben Justman,7
+Sarpy,Precinct 46,Co Comm Dist 2,WRITE-IN,0
+Sarpy,Precinct 48,Co Comm Dist 2,David Klug,514
+Sarpy,Precinct 48,Co Comm Dist 2,Ben Justman,278
+Sarpy,Precinct 48,Co Comm Dist 2,WRITE-IN,0
+Sarpy,Precinct 49,Co Comm Dist 2,David Klug,865
+Sarpy,Precinct 49,Co Comm Dist 2,Ben Justman,528
+Sarpy,Precinct 49,Co Comm Dist 2,WRITE-IN,0
+Sarpy,Precinct 55,Co Comm Dist 2,David Klug,615
+Sarpy,Precinct 55,Co Comm Dist 2,Ben Justman,338
+Sarpy,Precinct 55,Co Comm Dist 2,WRITE-IN,1
+Sarpy,Precinct 56,Co Comm Dist 2,David Klug,687
+Sarpy,Precinct 56,Co Comm Dist 2,Ben Justman,420
+Sarpy,Precinct 56,Co Comm Dist 2,WRITE-IN,0
+Sarpy,Precinct 57,Co Comm Dist 2,David Klug,552
+Sarpy,Precinct 57,Co Comm Dist 2,Ben Justman,465
+Sarpy,Precinct 57,Co Comm Dist 2,WRITE-IN,0
+Sarpy,Precinct 62,Co Comm Dist 2,David Klug,790
+Sarpy,Precinct 62,Co Comm Dist 2,Ben Justman,550
+Sarpy,Precinct 62,Co Comm Dist 2,WRITE-IN,1
+Sarpy,Precinct 46,Co Comm Dist 5,Jim Warren,753
+Sarpy,Precinct 46,Co Comm Dist 5,Dennis Tresca,208
+Sarpy,Precinct 46,Co Comm Dist 5,WRITE-IN,1
+Sarpy,Precinct 47,Co Comm Dist 5,Jim Warren,433
+Sarpy,Precinct 47,Co Comm Dist 5,Dennis Tresca,167
+Sarpy,Precinct 47,Co Comm Dist 5,WRITE-IN,0
+Sarpy,Precinct 51,Co Comm Dist 5,Jim Warren,1351
+Sarpy,Precinct 51,Co Comm Dist 5,Dennis Tresca,694
+Sarpy,Precinct 51,Co Comm Dist 5,WRITE-IN,3
+Sarpy,Precinct 52,Co Comm Dist 5,Jim Warren,1165
+Sarpy,Precinct 52,Co Comm Dist 5,Dennis Tresca,661
+Sarpy,Precinct 52,Co Comm Dist 5,WRITE-IN,1
+Sarpy,Precinct 53,Co Comm Dist 5,Jim Warren,814
+Sarpy,Precinct 53,Co Comm Dist 5,Dennis Tresca,645
+Sarpy,Precinct 53,Co Comm Dist 5,WRITE-IN,0
+Sarpy,Precinct 54,Co Comm Dist 5,Jim Warren,820
+Sarpy,Precinct 54,Co Comm Dist 5,Dennis Tresca,587
+Sarpy,Precinct 54,Co Comm Dist 5,WRITE-IN,1
+Sarpy,Precinct 55,Co Comm Dist 5,Jim Warren,399
+Sarpy,Precinct 55,Co Comm Dist 5,Dennis Tresca,289
+Sarpy,Precinct 55,Co Comm Dist 5,WRITE-IN,0
+Sarpy,Precinct 58,Co Comm Dist 5,Jim Warren,731
+Sarpy,Precinct 58,Co Comm Dist 5,Dennis Tresca,209
+Sarpy,Precinct 58,Co Comm Dist 5,WRITE-IN,0
+Sarpy,Precinct 59,Co Comm Dist 5,Jim Warren,794
+Sarpy,Precinct 59,Co Comm Dist 5,Dennis Tresca,224
+Sarpy,Precinct 59,Co Comm Dist 5,WRITE-IN,0
+Sarpy,Precinct 60,Co Comm Dist 5,Jim Warren,674
+Sarpy,Precinct 60,Co Comm Dist 5,Dennis Tresca,259
+Sarpy,Precinct 60,Co Comm Dist 5,WRITE-IN,1
+Sarpy,Precinct 61,Co Comm Dist 5,Jim Warren,1849
+Sarpy,Precinct 61,Co Comm Dist 5,Dennis Tresca,660
+Sarpy,Precinct 61,Co Comm Dist 5,WRITE-IN,3
+Sarpy,Precinct 46,Mem of Leg Dist 2,Robert Clements,520
+Sarpy,Precinct 46,Mem of Leg Dist 2,Susan D. Lorence,289
+Sarpy,Precinct 46,Mem of Leg Dist 2,WRITE-IN,2
+Sarpy,Precinct 47,Mem of Leg Dist 2,Robert Clements,307
+Sarpy,Precinct 47,Mem of Leg Dist 2,Susan D. Lorence,236
+Sarpy,Precinct 47,Mem of Leg Dist 2,WRITE-IN,1
+Sarpy,Precinct 48,Mem of Leg Dist 2,Robert Clements,874
+Sarpy,Precinct 48,Mem of Leg Dist 2,Susan D. Lorence,617
+Sarpy,Precinct 48,Mem of Leg Dist 2,WRITE-IN,6
+Sarpy,Precinct 49,Mem of Leg Dist 2,Robert Clements,530
+Sarpy,Precinct 49,Mem of Leg Dist 2,Susan D. Lorence,689
+Sarpy,Precinct 49,Mem of Leg Dist 2,WRITE-IN,6
+Sarpy,Precinct 31,Mem of Leg Dist 14,Jeff Parris,716
+Sarpy,Precinct 31,Mem of Leg Dist 14,John Arch,984
+Sarpy,Precinct 31,Mem of Leg Dist 14,WRITE-IN,9
+Sarpy,Precinct 32,Mem of Leg Dist 14,Jeff Parris,396
+Sarpy,Precinct 32,Mem of Leg Dist 14,John Arch,417
+Sarpy,Precinct 32,Mem of Leg Dist 14,WRITE-IN,5
+Sarpy,Precinct 33,Mem of Leg Dist 14,Jeff Parris,488
+Sarpy,Precinct 33,Mem of Leg Dist 14,John Arch,473
+Sarpy,Precinct 33,Mem of Leg Dist 14,WRITE-IN,14
+Sarpy,Precinct 34,Mem of Leg Dist 14,Jeff Parris,556
+Sarpy,Precinct 34,Mem of Leg Dist 14,John Arch,464
+Sarpy,Precinct 34,Mem of Leg Dist 14,WRITE-IN,8
+Sarpy,Precinct 35,Mem of Leg Dist 14,Jeff Parris,451
+Sarpy,Precinct 35,Mem of Leg Dist 14,John Arch,471
+Sarpy,Precinct 35,Mem of Leg Dist 14,WRITE-IN,13
+Sarpy,Precinct 36,Mem of Leg Dist 14,Jeff Parris,352
+Sarpy,Precinct 36,Mem of Leg Dist 14,John Arch,661
+Sarpy,Precinct 36,Mem of Leg Dist 14,WRITE-IN,6
+Sarpy,Precinct 37,Mem of Leg Dist 14,Jeff Parris,713
+Sarpy,Precinct 37,Mem of Leg Dist 14,John Arch,930
+Sarpy,Precinct 37,Mem of Leg Dist 14,WRITE-IN,12
+Sarpy,Precinct 38,Mem of Leg Dist 14,Jeff Parris,451
+Sarpy,Precinct 38,Mem of Leg Dist 14,John Arch,554
+Sarpy,Precinct 38,Mem of Leg Dist 14,WRITE-IN,9
+Sarpy,Precinct 39,Mem of Leg Dist 14,Jeff Parris,451
+Sarpy,Precinct 39,Mem of Leg Dist 14,John Arch,715
+Sarpy,Precinct 39,Mem of Leg Dist 14,WRITE-IN,9
+Sarpy,Precinct 40,Mem of Leg Dist 14,Jeff Parris,388
+Sarpy,Precinct 40,Mem of Leg Dist 14,John Arch,577
+Sarpy,Precinct 40,Mem of Leg Dist 14,WRITE-IN,11
+Sarpy,Precinct 41,Mem of Leg Dist 14,Jeff Parris,594
+Sarpy,Precinct 41,Mem of Leg Dist 14,John Arch,707
+Sarpy,Precinct 41,Mem of Leg Dist 14,WRITE-IN,8
+Sarpy,Precinct 42,Mem of Leg Dist 14,Jeff Parris,424
+Sarpy,Precinct 42,Mem of Leg Dist 14,John Arch,615
+Sarpy,Precinct 42,Mem of Leg Dist 14,WRITE-IN,12
+Sarpy,Precinct 1,Mem Bd Regents Dist 4,Larry Bradley,206
+Sarpy,Precinct 1,Mem Bd Regents Dist 4,Elizabeth O'Connor,460
+Sarpy,Precinct 1,Mem Bd Regents Dist 4,WRITE-IN,6
+Sarpy,Precinct 2,Mem Bd Regents Dist 4,Larry Bradley,128
+Sarpy,Precinct 2,Mem Bd Regents Dist 4,Elizabeth O'Connor,278
+Sarpy,Precinct 2,Mem Bd Regents Dist 4,WRITE-IN,6
+Sarpy,Precinct 3,Mem Bd Regents Dist 4,Larry Bradley,344
+Sarpy,Precinct 3,Mem Bd Regents Dist 4,Elizabeth O'Connor,607
+Sarpy,Precinct 3,Mem Bd Regents Dist 4,WRITE-IN,9
+Sarpy,Precinct 4,Mem Bd Regents Dist 4,Larry Bradley,249
+Sarpy,Precinct 4,Mem Bd Regents Dist 4,Elizabeth O'Connor,615
+Sarpy,Precinct 4,Mem Bd Regents Dist 4,WRITE-IN,12
+Sarpy,Precinct 7,Mem Bd Regents Dist 4,Larry Bradley,80
+Sarpy,Precinct 7,Mem Bd Regents Dist 4,Elizabeth O'Connor,154
+Sarpy,Precinct 7,Mem Bd Regents Dist 4,WRITE-IN,1
+Sarpy,Precinct 13,Mem Bd Regents Dist 4,Larry Bradley,338
+Sarpy,Precinct 13,Mem Bd Regents Dist 4,Elizabeth O'Connor,760
+Sarpy,Precinct 13,Mem Bd Regents Dist 4,WRITE-IN,7
+Sarpy,Precinct 16,Mem Bd Regents Dist 4,Larry Bradley,354
+Sarpy,Precinct 16,Mem Bd Regents Dist 4,Elizabeth O'Connor,581
+Sarpy,Precinct 16,Mem Bd Regents Dist 4,WRITE-IN,7
+Sarpy,Precinct 17,Mem Bd Regents Dist 4,Larry Bradley,268
+Sarpy,Precinct 17,Mem Bd Regents Dist 4,Elizabeth O'Connor,629
+Sarpy,Precinct 17,Mem Bd Regents Dist 4,WRITE-IN,10
+Sarpy,Precinct 18,Mem Bd Regents Dist 4,Larry Bradley,242
+Sarpy,Precinct 18,Mem Bd Regents Dist 4,Elizabeth O'Connor,454
+Sarpy,Precinct 18,Mem Bd Regents Dist 4,WRITE-IN,8
+Sarpy,Precinct 19,Mem Bd Regents Dist 4,Larry Bradley,147
+Sarpy,Precinct 19,Mem Bd Regents Dist 4,Elizabeth O'Connor,330
+Sarpy,Precinct 19,Mem Bd Regents Dist 4,WRITE-IN,10
+Sarpy,Precinct 20,Mem Bd Regents Dist 4,Larry Bradley,235
+Sarpy,Precinct 20,Mem Bd Regents Dist 4,Elizabeth O'Connor,455
+Sarpy,Precinct 20,Mem Bd Regents Dist 4,WRITE-IN,7
+Sarpy,Precinct 34,Mem Bd Regents Dist 4,Larry Bradley,254
+Sarpy,Precinct 34,Mem Bd Regents Dist 4,Elizabeth O'Connor,720
+Sarpy,Precinct 34,Mem Bd Regents Dist 4,WRITE-IN,7
+Sarpy,Precinct 35,Mem Bd Regents Dist 4,Larry Bradley,326
+Sarpy,Precinct 35,Mem Bd Regents Dist 4,Elizabeth O'Connor,574
+Sarpy,Precinct 35,Mem Bd Regents Dist 4,WRITE-IN,11
+Sarpy,Precinct 37,Mem Bd Regents Dist 4,Larry Bradley,455
+Sarpy,Precinct 37,Mem Bd Regents Dist 4,Elizabeth O'Connor,1066
+Sarpy,Precinct 37,Mem Bd Regents Dist 4,WRITE-IN,23
+Sarpy,Precinct 38,Mem Bd Regents Dist 4,Larry Bradley,339
+Sarpy,Precinct 38,Mem Bd Regents Dist 4,Elizabeth O'Connor,588
+Sarpy,Precinct 38,Mem Bd Regents Dist 4,WRITE-IN,13
+Sarpy,Precinct 1,Retain Julie A. Martin,Yes,503
+Sarpy,Precinct 1,Retain Julie A. Martin,No,167
+Sarpy,Precinct 2,Retain Julie A. Martin,Yes,509
+Sarpy,Precinct 2,Retain Julie A. Martin,No,154
+Sarpy,Precinct 3,Retain Julie A. Martin,Yes,752
+Sarpy,Precinct 3,Retain Julie A. Martin,No,244
+Sarpy,Precinct 4,Retain Julie A. Martin,Yes,709
+Sarpy,Precinct 4,Retain Julie A. Martin,No,218
+Sarpy,Precinct 5,Retain Julie A. Martin,Yes,635
+Sarpy,Precinct 5,Retain Julie A. Martin,No,137
+Sarpy,Precinct 6,Retain Julie A. Martin,Yes,703
+Sarpy,Precinct 6,Retain Julie A. Martin,No,176
+Sarpy,Precinct 7,Retain Julie A. Martin,Yes,634
+Sarpy,Precinct 7,Retain Julie A. Martin,No,155
+Sarpy,Precinct 8,Retain Julie A. Martin,Yes,672
+Sarpy,Precinct 8,Retain Julie A. Martin,No,143
+Sarpy,Precinct 9,Retain Julie A. Martin,Yes,607
+Sarpy,Precinct 9,Retain Julie A. Martin,No,142
+Sarpy,Precinct 10,Retain Julie A. Martin,Yes,464
+Sarpy,Precinct 10,Retain Julie A. Martin,No,127
+Sarpy,Precinct 11,Retain Julie A. Martin,Yes,933
+Sarpy,Precinct 11,Retain Julie A. Martin,No,281
+Sarpy,Precinct 12,Retain Julie A. Martin,Yes,852
+Sarpy,Precinct 12,Retain Julie A. Martin,No,270
+Sarpy,Precinct 13,Retain Julie A. Martin,Yes,915
+Sarpy,Precinct 13,Retain Julie A. Martin,No,253
+Sarpy,Precinct 16,Retain Julie A. Martin,Yes,692
+Sarpy,Precinct 16,Retain Julie A. Martin,No,263
+Sarpy,Precinct 17,Retain Julie A. Martin,Yes,707
+Sarpy,Precinct 17,Retain Julie A. Martin,No,240
+Sarpy,Precinct 18,Retain Julie A. Martin,Yes,531
+Sarpy,Precinct 18,Retain Julie A. Martin,No,198
+Sarpy,Precinct 19,Retain Julie A. Martin,Yes,1243
+Sarpy,Precinct 19,Retain Julie A. Martin,No,326
+Sarpy,Precinct 20,Retain Julie A. Martin,Yes,863
+Sarpy,Precinct 20,Retain Julie A. Martin,No,222
+Sarpy,Precinct 21,Retain Julie A. Martin,Yes,1207
+Sarpy,Precinct 21,Retain Julie A. Martin,No,312
+Sarpy,Precinct 22,Retain Julie A. Martin,Yes,734
+Sarpy,Precinct 22,Retain Julie A. Martin,No,180
+Sarpy,Precinct 23,Retain Julie A. Martin,Yes,1180
+Sarpy,Precinct 23,Retain Julie A. Martin,No,235
+Sarpy,Precinct 24,Retain Julie A. Martin,Yes,585
+Sarpy,Precinct 24,Retain Julie A. Martin,No,140
+Sarpy,Precinct 25,Retain Julie A. Martin,Yes,622
+Sarpy,Precinct 25,Retain Julie A. Martin,No,143
+Sarpy,Precinct 26,Retain Julie A. Martin,Yes,759
+Sarpy,Precinct 26,Retain Julie A. Martin,No,162
+Sarpy,Precinct 31,Retain Julie A. Martin,Yes,1404
+Sarpy,Precinct 31,Retain Julie A. Martin,No,383
+Sarpy,Precinct 32,Retain Julie A. Martin,Yes,625
+Sarpy,Precinct 32,Retain Julie A. Martin,No,213
+Sarpy,Precinct 33,Retain Julie A. Martin,Yes,758
+Sarpy,Precinct 33,Retain Julie A. Martin,No,242
+Sarpy,Precinct 34,Retain Julie A. Martin,Yes,850
+Sarpy,Precinct 34,Retain Julie A. Martin,No,215
+Sarpy,Precinct 35,Retain Julie A. Martin,Yes,779
+Sarpy,Precinct 35,Retain Julie A. Martin,No,203
+Sarpy,Precinct 36,Retain Julie A. Martin,Yes,874
+Sarpy,Precinct 36,Retain Julie A. Martin,No,201
+Sarpy,Precinct 37,Retain Julie A. Martin,Yes,1351
+Sarpy,Precinct 37,Retain Julie A. Martin,No,319
+Sarpy,Precinct 38,Retain Julie A. Martin,Yes,796
+Sarpy,Precinct 38,Retain Julie A. Martin,No,215
+Sarpy,Precinct 39,Retain Julie A. Martin,Yes,943
+Sarpy,Precinct 39,Retain Julie A. Martin,No,228
+Sarpy,Precinct 40,Retain Julie A. Martin,Yes,766
+Sarpy,Precinct 40,Retain Julie A. Martin,No,240
+Sarpy,Precinct 41,Retain Julie A. Martin,Yes,1140
+Sarpy,Precinct 41,Retain Julie A. Martin,No,242
+Sarpy,Precinct 42,Retain Julie A. Martin,Yes,863
+Sarpy,Precinct 42,Retain Julie A. Martin,No,217
+Sarpy,Precinct 46,Retain Julie A. Martin,Yes,606
+Sarpy,Precinct 46,Retain Julie A. Martin,No,198
+Sarpy,Precinct 47,Retain Julie A. Martin,Yes,420
+Sarpy,Precinct 47,Retain Julie A. Martin,No,115
+Sarpy,Precinct 48,Retain Julie A. Martin,Yes,1136
+Sarpy,Precinct 48,Retain Julie A. Martin,No,307
+Sarpy,Precinct 49,Retain Julie A. Martin,Yes,955
+Sarpy,Precinct 49,Retain Julie A. Martin,No,252
+Sarpy,Precinct 51,Retain Julie A. Martin,Yes,1399
+Sarpy,Precinct 51,Retain Julie A. Martin,No,360
+Sarpy,Precinct 52,Retain Julie A. Martin,Yes,1273
+Sarpy,Precinct 52,Retain Julie A. Martin,No,342
+Sarpy,Precinct 53,Retain Julie A. Martin,Yes,963
+Sarpy,Precinct 53,Retain Julie A. Martin,No,311
+Sarpy,Precinct 54,Retain Julie A. Martin,Yes,998
+Sarpy,Precinct 54,Retain Julie A. Martin,No,262
+Sarpy,Precinct 55,Retain Julie A. Martin,Yes,1124
+Sarpy,Precinct 55,Retain Julie A. Martin,No,291
+Sarpy,Precinct 56,Retain Julie A. Martin,Yes,726
+Sarpy,Precinct 56,Retain Julie A. Martin,No,219
+Sarpy,Precinct 57,Retain Julie A. Martin,Yes,717
+Sarpy,Precinct 57,Retain Julie A. Martin,No,197
+Sarpy,Precinct 58,Retain Julie A. Martin,Yes,633
+Sarpy,Precinct 58,Retain Julie A. Martin,No,140
+Sarpy,Precinct 59,Retain Julie A. Martin,Yes,662
+Sarpy,Precinct 59,Retain Julie A. Martin,No,206
+Sarpy,Precinct 60,Retain Julie A. Martin,Yes,588
+Sarpy,Precinct 60,Retain Julie A. Martin,No,178
+Sarpy,Precinct 61,Retain Julie A. Martin,Yes,1719
+Sarpy,Precinct 61,Retain Julie A. Martin,No,411
+Sarpy,Precinct 62,Retain Julie A. Martin,Yes,924
+Sarpy,Precinct 62,Retain Julie A. Martin,No,235
+Sarpy,Precinct 1,Retain James Michael Fitzgerald,Yes,479
+Sarpy,Precinct 1,Retain James Michael Fitzgerald,No,194
+Sarpy,Precinct 2,Retain James Michael Fitzgerald,Yes,481
+Sarpy,Precinct 2,Retain James Michael Fitzgerald,No,178
+Sarpy,Precinct 3,Retain James Michael Fitzgerald,Yes,689
+Sarpy,Precinct 3,Retain James Michael Fitzgerald,No,288
+Sarpy,Precinct 4,Retain James Michael Fitzgerald,Yes,668
+Sarpy,Precinct 4,Retain James Michael Fitzgerald,No,249
+Sarpy,Precinct 5,Retain James Michael Fitzgerald,Yes,581
+Sarpy,Precinct 5,Retain James Michael Fitzgerald,No,180
+Sarpy,Precinct 6,Retain James Michael Fitzgerald,Yes,655
+Sarpy,Precinct 6,Retain James Michael Fitzgerald,No,214
+Sarpy,Precinct 7,Retain James Michael Fitzgerald,Yes,598
+Sarpy,Precinct 7,Retain James Michael Fitzgerald,No,186
+Sarpy,Precinct 8,Retain James Michael Fitzgerald,Yes,621
+Sarpy,Precinct 8,Retain James Michael Fitzgerald,No,179
+Sarpy,Precinct 9,Retain James Michael Fitzgerald,Yes,567
+Sarpy,Precinct 9,Retain James Michael Fitzgerald,No,168
+Sarpy,Precinct 10,Retain James Michael Fitzgerald,Yes,435
+Sarpy,Precinct 10,Retain James Michael Fitzgerald,No,152
+Sarpy,Precinct 11,Retain James Michael Fitzgerald,Yes,879
+Sarpy,Precinct 11,Retain James Michael Fitzgerald,No,323
+Sarpy,Precinct 12,Retain James Michael Fitzgerald,Yes,809
+Sarpy,Precinct 12,Retain James Michael Fitzgerald,No,299
+Sarpy,Precinct 13,Retain James Michael Fitzgerald,Yes,842
+Sarpy,Precinct 13,Retain James Michael Fitzgerald,No,311
+Sarpy,Precinct 16,Retain James Michael Fitzgerald,Yes,642
+Sarpy,Precinct 16,Retain James Michael Fitzgerald,No,308
+Sarpy,Precinct 17,Retain James Michael Fitzgerald,Yes,669
+Sarpy,Precinct 17,Retain James Michael Fitzgerald,No,280
+Sarpy,Precinct 18,Retain James Michael Fitzgerald,Yes,477
+Sarpy,Precinct 18,Retain James Michael Fitzgerald,No,237
+Sarpy,Precinct 19,Retain James Michael Fitzgerald,Yes,1163
+Sarpy,Precinct 19,Retain James Michael Fitzgerald,No,387
+Sarpy,Precinct 20,Retain James Michael Fitzgerald,Yes,807
+Sarpy,Precinct 20,Retain James Michael Fitzgerald,No,275
+Sarpy,Precinct 21,Retain James Michael Fitzgerald,Yes,1116
+Sarpy,Precinct 21,Retain James Michael Fitzgerald,No,369
+Sarpy,Precinct 22,Retain James Michael Fitzgerald,Yes,683
+Sarpy,Precinct 22,Retain James Michael Fitzgerald,No,220
+Sarpy,Precinct 23,Retain James Michael Fitzgerald,Yes,1103
+Sarpy,Precinct 23,Retain James Michael Fitzgerald,No,288
+Sarpy,Precinct 24,Retain James Michael Fitzgerald,Yes,538
+Sarpy,Precinct 24,Retain James Michael Fitzgerald,No,177
+Sarpy,Precinct 25,Retain James Michael Fitzgerald,Yes,583
+Sarpy,Precinct 25,Retain James Michael Fitzgerald,No,173
+Sarpy,Precinct 26,Retain James Michael Fitzgerald,Yes,692
+Sarpy,Precinct 26,Retain James Michael Fitzgerald,No,217
+Sarpy,Precinct 31,Retain James Michael Fitzgerald,Yes,1309
+Sarpy,Precinct 31,Retain James Michael Fitzgerald,No,470
+Sarpy,Precinct 32,Retain James Michael Fitzgerald,Yes,580
+Sarpy,Precinct 32,Retain James Michael Fitzgerald,No,259
+Sarpy,Precinct 33,Retain James Michael Fitzgerald,Yes,699
+Sarpy,Precinct 33,Retain James Michael Fitzgerald,No,289
+Sarpy,Precinct 34,Retain James Michael Fitzgerald,Yes,808
+Sarpy,Precinct 34,Retain James Michael Fitzgerald,No,253
+Sarpy,Precinct 35,Retain James Michael Fitzgerald,Yes,726
+Sarpy,Precinct 35,Retain James Michael Fitzgerald,No,247
+Sarpy,Precinct 36,Retain James Michael Fitzgerald,Yes,831
+Sarpy,Precinct 36,Retain James Michael Fitzgerald,No,233
+Sarpy,Precinct 37,Retain James Michael Fitzgerald,Yes,1252
+Sarpy,Precinct 37,Retain James Michael Fitzgerald,No,404
+Sarpy,Precinct 38,Retain James Michael Fitzgerald,Yes,746
+Sarpy,Precinct 38,Retain James Michael Fitzgerald,No,254
+Sarpy,Precinct 39,Retain James Michael Fitzgerald,Yes,888
+Sarpy,Precinct 39,Retain James Michael Fitzgerald,No,272
+Sarpy,Precinct 40,Retain James Michael Fitzgerald,Yes,718
+Sarpy,Precinct 40,Retain James Michael Fitzgerald,No,283
+Sarpy,Precinct 41,Retain James Michael Fitzgerald,Yes,1078
+Sarpy,Precinct 41,Retain James Michael Fitzgerald,No,289
+Sarpy,Precinct 42,Retain James Michael Fitzgerald,Yes,817
+Sarpy,Precinct 42,Retain James Michael Fitzgerald,No,255
+Sarpy,Precinct 46,Retain James Michael Fitzgerald,Yes,585
+Sarpy,Precinct 46,Retain James Michael Fitzgerald,No,210
+Sarpy,Precinct 47,Retain James Michael Fitzgerald,Yes,399
+Sarpy,Precinct 47,Retain James Michael Fitzgerald,No,134
+Sarpy,Precinct 48,Retain James Michael Fitzgerald,Yes,1071
+Sarpy,Precinct 48,Retain James Michael Fitzgerald,No,360
+Sarpy,Precinct 49,Retain James Michael Fitzgerald,Yes,898
+Sarpy,Precinct 49,Retain James Michael Fitzgerald,No,297
+Sarpy,Precinct 51,Retain James Michael Fitzgerald,Yes,1307
+Sarpy,Precinct 51,Retain James Michael Fitzgerald,No,441
+Sarpy,Precinct 52,Retain James Michael Fitzgerald,Yes,1181
+Sarpy,Precinct 52,Retain James Michael Fitzgerald,No,402
+Sarpy,Precinct 53,Retain James Michael Fitzgerald,Yes,893
+Sarpy,Precinct 53,Retain James Michael Fitzgerald,No,374
+Sarpy,Precinct 54,Retain James Michael Fitzgerald,Yes,950
+Sarpy,Precinct 54,Retain James Michael Fitzgerald,No,312
+Sarpy,Precinct 55,Retain James Michael Fitzgerald,Yes,1035
+Sarpy,Precinct 55,Retain James Michael Fitzgerald,No,365
+Sarpy,Precinct 56,Retain James Michael Fitzgerald,Yes,678
+Sarpy,Precinct 56,Retain James Michael Fitzgerald,No,265
+Sarpy,Precinct 57,Retain James Michael Fitzgerald,Yes,683
+Sarpy,Precinct 57,Retain James Michael Fitzgerald,No,223
+Sarpy,Precinct 58,Retain James Michael Fitzgerald,Yes,577
+Sarpy,Precinct 58,Retain James Michael Fitzgerald,No,177
+Sarpy,Precinct 59,Retain James Michael Fitzgerald,Yes,625
+Sarpy,Precinct 59,Retain James Michael Fitzgerald,No,234
+Sarpy,Precinct 60,Retain James Michael Fitzgerald,Yes,551
+Sarpy,Precinct 60,Retain James Michael Fitzgerald,No,210
+Sarpy,Precinct 61,Retain James Michael Fitzgerald,Yes,1596
+Sarpy,Precinct 61,Retain James Michael Fitzgerald,No,497
+Sarpy,Precinct 62,Retain James Michael Fitzgerald,Yes,866
+Sarpy,Precinct 62,Retain James Michael Fitzgerald,No,289
+Sarpy,Precinct 1,Retain Robert B. O'Neal,Yes,482
+Sarpy,Precinct 1,Retain Robert B. O'Neal,No,190
+Sarpy,Precinct 2,Retain Robert B. O'Neal,Yes,493
+Sarpy,Precinct 2,Retain Robert B. O'Neal,No,173
+Sarpy,Precinct 3,Retain Robert B. O'Neal,Yes,730
+Sarpy,Precinct 3,Retain Robert B. O'Neal,No,259
+Sarpy,Precinct 4,Retain Robert B. O'Neal,Yes,694
+Sarpy,Precinct 4,Retain Robert B. O'Neal,No,234
+Sarpy,Precinct 5,Retain Robert B. O'Neal,Yes,608
+Sarpy,Precinct 5,Retain Robert B. O'Neal,No,153
+Sarpy,Precinct 6,Retain Robert B. O'Neal,Yes,679
+Sarpy,Precinct 6,Retain Robert B. O'Neal,No,197
+Sarpy,Precinct 7,Retain Robert B. O'Neal,Yes,609
+Sarpy,Precinct 7,Retain Robert B. O'Neal,No,177
+Sarpy,Precinct 8,Retain Robert B. O'Neal,Yes,637
+Sarpy,Precinct 8,Retain Robert B. O'Neal,No,165
+Sarpy,Precinct 9,Retain Robert B. O'Neal,Yes,592
+Sarpy,Precinct 9,Retain Robert B. O'Neal,No,154
+Sarpy,Precinct 10,Retain Robert B. O'Neal,Yes,450
+Sarpy,Precinct 10,Retain Robert B. O'Neal,No,143
+Sarpy,Precinct 11,Retain Robert B. O'Neal,Yes,903
+Sarpy,Precinct 11,Retain Robert B. O'Neal,No,302
+Sarpy,Precinct 12,Retain Robert B. O'Neal,Yes,832
+Sarpy,Precinct 12,Retain Robert B. O'Neal,No,282
+Sarpy,Precinct 13,Retain Robert B. O'Neal,Yes,896
+Sarpy,Precinct 13,Retain Robert B. O'Neal,No,268
+Sarpy,Precinct 16,Retain Robert B. O'Neal,Yes,664
+Sarpy,Precinct 16,Retain Robert B. O'Neal,No,287
+Sarpy,Precinct 17,Retain Robert B. O'Neal,Yes,688
+Sarpy,Precinct 17,Retain Robert B. O'Neal,No,264
+Sarpy,Precinct 18,Retain Robert B. O'Neal,Yes,497
+Sarpy,Precinct 18,Retain Robert B. O'Neal,No,224
+Sarpy,Precinct 19,Retain Robert B. O'Neal,Yes,1220
+Sarpy,Precinct 19,Retain Robert B. O'Neal,No,339
+Sarpy,Precinct 20,Retain Robert B. O'Neal,Yes,832
+Sarpy,Precinct 20,Retain Robert B. O'Neal,No,258
+Sarpy,Precinct 21,Retain Robert B. O'Neal,Yes,1167
+Sarpy,Precinct 21,Retain Robert B. O'Neal,No,328
+Sarpy,Precinct 22,Retain Robert B. O'Neal,Yes,691
+Sarpy,Precinct 22,Retain Robert B. O'Neal,No,217
+Sarpy,Precinct 23,Retain Robert B. O'Neal,Yes,1149
+Sarpy,Precinct 23,Retain Robert B. O'Neal,No,272
+Sarpy,Precinct 24,Retain Robert B. O'Neal,Yes,569
+Sarpy,Precinct 24,Retain Robert B. O'Neal,No,148
+Sarpy,Precinct 25,Retain Robert B. O'Neal,Yes,595
+Sarpy,Precinct 25,Retain Robert B. O'Neal,No,169
+Sarpy,Precinct 26,Retain Robert B. O'Neal,Yes,716
+Sarpy,Precinct 26,Retain Robert B. O'Neal,No,197
+Sarpy,Precinct 31,Retain Robert B. O'Neal,Yes,1389
+Sarpy,Precinct 31,Retain Robert B. O'Neal,No,403
+Sarpy,Precinct 32,Retain Robert B. O'Neal,Yes,615
+Sarpy,Precinct 32,Retain Robert B. O'Neal,No,227
+Sarpy,Precinct 33,Retain Robert B. O'Neal,Yes,727
+Sarpy,Precinct 33,Retain Robert B. O'Neal,No,264
+Sarpy,Precinct 34,Retain Robert B. O'Neal,Yes,824
+Sarpy,Precinct 34,Retain Robert B. O'Neal,No,237
+Sarpy,Precinct 35,Retain Robert B. O'Neal,Yes,741
+Sarpy,Precinct 35,Retain Robert B. O'Neal,No,227
+Sarpy,Precinct 36,Retain Robert B. O'Neal,Yes,898
+Sarpy,Precinct 36,Retain Robert B. O'Neal,No,197
+Sarpy,Precinct 37,Retain Robert B. O'Neal,Yes,1346
+Sarpy,Precinct 37,Retain Robert B. O'Neal,No,323
+Sarpy,Precinct 38,Retain Robert B. O'Neal,Yes,818
+Sarpy,Precinct 38,Retain Robert B. O'Neal,No,211
+Sarpy,Precinct 39,Retain Robert B. O'Neal,Yes,978
+Sarpy,Precinct 39,Retain Robert B. O'Neal,No,218
+Sarpy,Precinct 40,Retain Robert B. O'Neal,Yes,774
+Sarpy,Precinct 40,Retain Robert B. O'Neal,No,263
+Sarpy,Precinct 41,Retain Robert B. O'Neal,Yes,1139
+Sarpy,Precinct 41,Retain Robert B. O'Neal,No,254
+Sarpy,Precinct 42,Retain Robert B. O'Neal,Yes,866
+Sarpy,Precinct 42,Retain Robert B. O'Neal,No,228
+Sarpy,Precinct 46,Retain Robert B. O'Neal,Yes,599
+Sarpy,Precinct 46,Retain Robert B. O'Neal,No,200
+Sarpy,Precinct 47,Retain Robert B. O'Neal,Yes,413
+Sarpy,Precinct 47,Retain Robert B. O'Neal,No,125
+Sarpy,Precinct 48,Retain Robert B. O'Neal,Yes,1129
+Sarpy,Precinct 48,Retain Robert B. O'Neal,No,322
+Sarpy,Precinct 49,Retain Robert B. O'Neal,Yes,922
+Sarpy,Precinct 49,Retain Robert B. O'Neal,No,284
+Sarpy,Precinct 51,Retain Robert B. O'Neal,Yes,1340
+Sarpy,Precinct 51,Retain Robert B. O'Neal,No,406
+Sarpy,Precinct 52,Retain Robert B. O'Neal,Yes,1193
+Sarpy,Precinct 52,Retain Robert B. O'Neal,No,393
+Sarpy,Precinct 53,Retain Robert B. O'Neal,Yes,933
+Sarpy,Precinct 53,Retain Robert B. O'Neal,No,340
+Sarpy,Precinct 54,Retain Robert B. O'Neal,Yes,958
+Sarpy,Precinct 54,Retain Robert B. O'Neal,No,294
+Sarpy,Precinct 55,Retain Robert B. O'Neal,Yes,1054
+Sarpy,Precinct 55,Retain Robert B. O'Neal,No,348
+Sarpy,Precinct 56,Retain Robert B. O'Neal,Yes,698
+Sarpy,Precinct 56,Retain Robert B. O'Neal,No,246
+Sarpy,Precinct 57,Retain Robert B. O'Neal,Yes,690
+Sarpy,Precinct 57,Retain Robert B. O'Neal,No,215
+Sarpy,Precinct 58,Retain Robert B. O'Neal,Yes,602
+Sarpy,Precinct 58,Retain Robert B. O'Neal,No,157
+Sarpy,Precinct 59,Retain Robert B. O'Neal,Yes,652
+Sarpy,Precinct 59,Retain Robert B. O'Neal,No,219
+Sarpy,Precinct 60,Retain Robert B. O'Neal,Yes,568
+Sarpy,Precinct 60,Retain Robert B. O'Neal,No,197
+Sarpy,Precinct 61,Retain Robert B. O'Neal,Yes,1645
+Sarpy,Precinct 61,Retain Robert B. O'Neal,No,456
+Sarpy,Precinct 62,Retain Robert B. O'Neal,Yes,915
+Sarpy,Precinct 62,Retain Robert B. O'Neal,No,254
+Sarpy,Precinct 51,Govs Bd Mem Metro CC Dist 1,Phillip Klein,1525
+Sarpy,Precinct 51,Govs Bd Mem Metro CC Dist 1,WRITE-IN,25
+Sarpy,Precinct 52,Govs Bd Mem Metro CC Dist 1,Phillip Klein,1330
+Sarpy,Precinct 52,Govs Bd Mem Metro CC Dist 1,WRITE-IN,17
+Sarpy,Precinct 53,Govs Bd Mem Metro CC Dist 1,Phillip Klein,1030
+Sarpy,Precinct 53,Govs Bd Mem Metro CC Dist 1,WRITE-IN,18
+Sarpy,Precinct 54,Govs Bd Mem Metro CC Dist 1,Phillip Klein,409
+Sarpy,Precinct 54,Govs Bd Mem Metro CC Dist 1,WRITE-IN,2
+Sarpy,Precinct 1,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,570
+Sarpy,Precinct 1,Govs Bd Mem Metro CC Dist 5,WRITE-IN,14
+Sarpy,Precinct 2,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,559
+Sarpy,Precinct 2,Govs Bd Mem Metro CC Dist 5,WRITE-IN,5
+Sarpy,Precinct 3,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,831
+Sarpy,Precinct 3,Govs Bd Mem Metro CC Dist 5,WRITE-IN,17
+Sarpy,Precinct 4,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,782
+Sarpy,Precinct 4,Govs Bd Mem Metro CC Dist 5,WRITE-IN,23
+Sarpy,Precinct 5,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,689
+Sarpy,Precinct 5,Govs Bd Mem Metro CC Dist 5,WRITE-IN,15
+Sarpy,Precinct 6,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,784
+Sarpy,Precinct 6,Govs Bd Mem Metro CC Dist 5,WRITE-IN,18
+Sarpy,Precinct 7,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,679
+Sarpy,Precinct 7,Govs Bd Mem Metro CC Dist 5,WRITE-IN,20
+Sarpy,Precinct 8,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,716
+Sarpy,Precinct 8,Govs Bd Mem Metro CC Dist 5,WRITE-IN,15
+Sarpy,Precinct 9,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,653
+Sarpy,Precinct 9,Govs Bd Mem Metro CC Dist 5,WRITE-IN,19
+Sarpy,Precinct 10,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,520
+Sarpy,Precinct 10,Govs Bd Mem Metro CC Dist 5,WRITE-IN,17
+Sarpy,Precinct 11,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1068
+Sarpy,Precinct 11,Govs Bd Mem Metro CC Dist 5,WRITE-IN,21
+Sarpy,Precinct 12,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1006
+Sarpy,Precinct 12,Govs Bd Mem Metro CC Dist 5,WRITE-IN,24
+Sarpy,Precinct 13,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1007
+Sarpy,Precinct 13,Govs Bd Mem Metro CC Dist 5,WRITE-IN,20
+Sarpy,Precinct 16,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,815
+Sarpy,Precinct 16,Govs Bd Mem Metro CC Dist 5,WRITE-IN,25
+Sarpy,Precinct 17,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,837
+Sarpy,Precinct 17,Govs Bd Mem Metro CC Dist 5,WRITE-IN,13
+Sarpy,Precinct 18,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,610
+Sarpy,Precinct 18,Govs Bd Mem Metro CC Dist 5,WRITE-IN,12
+Sarpy,Precinct 19,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1385
+Sarpy,Precinct 19,Govs Bd Mem Metro CC Dist 5,WRITE-IN,31
+Sarpy,Precinct 20,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,932
+Sarpy,Precinct 20,Govs Bd Mem Metro CC Dist 5,WRITE-IN,18
+Sarpy,Precinct 21,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1344
+Sarpy,Precinct 21,Govs Bd Mem Metro CC Dist 5,WRITE-IN,31
+Sarpy,Precinct 22,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,791
+Sarpy,Precinct 22,Govs Bd Mem Metro CC Dist 5,WRITE-IN,27
+Sarpy,Precinct 23,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1277
+Sarpy,Precinct 23,Govs Bd Mem Metro CC Dist 5,WRITE-IN,19
+Sarpy,Precinct 24,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,648
+Sarpy,Precinct 24,Govs Bd Mem Metro CC Dist 5,WRITE-IN,9
+Sarpy,Precinct 25,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,680
+Sarpy,Precinct 25,Govs Bd Mem Metro CC Dist 5,WRITE-IN,20
+Sarpy,Precinct 26,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,807
+Sarpy,Precinct 26,Govs Bd Mem Metro CC Dist 5,WRITE-IN,16
+Sarpy,Precinct 31,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1562
+Sarpy,Precinct 31,Govs Bd Mem Metro CC Dist 5,WRITE-IN,22
+Sarpy,Precinct 32,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,716
+Sarpy,Precinct 32,Govs Bd Mem Metro CC Dist 5,WRITE-IN,16
+Sarpy,Precinct 33,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,846
+Sarpy,Precinct 33,Govs Bd Mem Metro CC Dist 5,WRITE-IN,24
+Sarpy,Precinct 34,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,906
+Sarpy,Precinct 34,Govs Bd Mem Metro CC Dist 5,WRITE-IN,18
+Sarpy,Precinct 35,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,836
+Sarpy,Precinct 35,Govs Bd Mem Metro CC Dist 5,WRITE-IN,18
+Sarpy,Precinct 36,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,919
+Sarpy,Precinct 36,Govs Bd Mem Metro CC Dist 5,WRITE-IN,12
+Sarpy,Precinct 37,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1464
+Sarpy,Precinct 37,Govs Bd Mem Metro CC Dist 5,WRITE-IN,21
+Sarpy,Precinct 38,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,873
+Sarpy,Precinct 38,Govs Bd Mem Metro CC Dist 5,WRITE-IN,18
+Sarpy,Precinct 39,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1011
+Sarpy,Precinct 39,Govs Bd Mem Metro CC Dist 5,WRITE-IN,16
+Sarpy,Precinct 40,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,861
+Sarpy,Precinct 40,Govs Bd Mem Metro CC Dist 5,WRITE-IN,14
+Sarpy,Precinct 41,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1208
+Sarpy,Precinct 41,Govs Bd Mem Metro CC Dist 5,WRITE-IN,10
+Sarpy,Precinct 42,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,932
+Sarpy,Precinct 42,Govs Bd Mem Metro CC Dist 5,WRITE-IN,26
+Sarpy,Precinct 46,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,690
+Sarpy,Precinct 46,Govs Bd Mem Metro CC Dist 5,WRITE-IN,7
+Sarpy,Precinct 47,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,463
+Sarpy,Precinct 47,Govs Bd Mem Metro CC Dist 5,WRITE-IN,3
+Sarpy,Precinct 48,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1270
+Sarpy,Precinct 48,Govs Bd Mem Metro CC Dist 5,WRITE-IN,10
+Sarpy,Precinct 49,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1037
+Sarpy,Precinct 49,Govs Bd Mem Metro CC Dist 5,WRITE-IN,16
+Sarpy,Precinct 54,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,689
+Sarpy,Precinct 54,Govs Bd Mem Metro CC Dist 5,WRITE-IN,12
+Sarpy,Precinct 55,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1262
+Sarpy,Precinct 55,Govs Bd Mem Metro CC Dist 5,WRITE-IN,25
+Sarpy,Precinct 56,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,832
+Sarpy,Precinct 56,Govs Bd Mem Metro CC Dist 5,WRITE-IN,8
+Sarpy,Precinct 57,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,771
+Sarpy,Precinct 57,Govs Bd Mem Metro CC Dist 5,WRITE-IN,15
+Sarpy,Precinct 58,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,682
+Sarpy,Precinct 58,Govs Bd Mem Metro CC Dist 5,WRITE-IN,5
+Sarpy,Precinct 59,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,744
+Sarpy,Precinct 59,Govs Bd Mem Metro CC Dist 5,WRITE-IN,8
+Sarpy,Precinct 60,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,685
+Sarpy,Precinct 60,Govs Bd Mem Metro CC Dist 5,WRITE-IN,4
+Sarpy,Precinct 61,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1838
+Sarpy,Precinct 61,Govs Bd Mem Metro CC Dist 5,WRITE-IN,16
+Sarpy,Precinct 62,Govs Bd Mem Metro CC Dist 5,Steven Grabowski,1023
+Sarpy,Precinct 62,Govs Bd Mem Metro CC Dist 5,WRITE-IN,15
+Sarpy,Precinct 1,Govs Bd Mem Metro CC At-Lg,Ron Hug,318
+Sarpy,Precinct 1,Govs Bd Mem Metro CC At-Lg,Paul Anderson,309
+Sarpy,Precinct 1,Govs Bd Mem Metro CC At-Lg,WRITE-IN,5
+Sarpy,Precinct 2,Govs Bd Mem Metro CC At-Lg,Ron Hug,313
+Sarpy,Precinct 2,Govs Bd Mem Metro CC At-Lg,Paul Anderson,281
+Sarpy,Precinct 2,Govs Bd Mem Metro CC At-Lg,WRITE-IN,4
+Sarpy,Precinct 3,Govs Bd Mem Metro CC At-Lg,Ron Hug,507
+Sarpy,Precinct 3,Govs Bd Mem Metro CC At-Lg,Paul Anderson,409
+Sarpy,Precinct 3,Govs Bd Mem Metro CC At-Lg,WRITE-IN,7
+Sarpy,Precinct 4,Govs Bd Mem Metro CC At-Lg,Ron Hug,449
+Sarpy,Precinct 4,Govs Bd Mem Metro CC At-Lg,Paul Anderson,398
+Sarpy,Precinct 4,Govs Bd Mem Metro CC At-Lg,WRITE-IN,15
+Sarpy,Precinct 5,Govs Bd Mem Metro CC At-Lg,Ron Hug,362
+Sarpy,Precinct 5,Govs Bd Mem Metro CC At-Lg,Paul Anderson,341
+Sarpy,Precinct 5,Govs Bd Mem Metro CC At-Lg,WRITE-IN,5
+Sarpy,Precinct 6,Govs Bd Mem Metro CC At-Lg,Ron Hug,444
+Sarpy,Precinct 6,Govs Bd Mem Metro CC At-Lg,Paul Anderson,370
+Sarpy,Precinct 6,Govs Bd Mem Metro CC At-Lg,WRITE-IN,9
+Sarpy,Precinct 7,Govs Bd Mem Metro CC At-Lg,Ron Hug,368
+Sarpy,Precinct 7,Govs Bd Mem Metro CC At-Lg,Paul Anderson,351
+Sarpy,Precinct 7,Govs Bd Mem Metro CC At-Lg,WRITE-IN,10
+Sarpy,Precinct 8,Govs Bd Mem Metro CC At-Lg,Ron Hug,319
+Sarpy,Precinct 8,Govs Bd Mem Metro CC At-Lg,Paul Anderson,382
+Sarpy,Precinct 8,Govs Bd Mem Metro CC At-Lg,WRITE-IN,13
+Sarpy,Precinct 9,Govs Bd Mem Metro CC At-Lg,Ron Hug,329
+Sarpy,Precinct 9,Govs Bd Mem Metro CC At-Lg,Paul Anderson,350
+Sarpy,Precinct 9,Govs Bd Mem Metro CC At-Lg,WRITE-IN,11
+Sarpy,Precinct 10,Govs Bd Mem Metro CC At-Lg,Ron Hug,281
+Sarpy,Precinct 10,Govs Bd Mem Metro CC At-Lg,Paul Anderson,256
+Sarpy,Precinct 10,Govs Bd Mem Metro CC At-Lg,WRITE-IN,6
+Sarpy,Precinct 11,Govs Bd Mem Metro CC At-Lg,Ron Hug,525
+Sarpy,Precinct 11,Govs Bd Mem Metro CC At-Lg,Paul Anderson,551
+Sarpy,Precinct 11,Govs Bd Mem Metro CC At-Lg,WRITE-IN,16
+Sarpy,Precinct 12,Govs Bd Mem Metro CC At-Lg,Ron Hug,481
+Sarpy,Precinct 12,Govs Bd Mem Metro CC At-Lg,Paul Anderson,497
+Sarpy,Precinct 12,Govs Bd Mem Metro CC At-Lg,WRITE-IN,13
+Sarpy,Precinct 13,Govs Bd Mem Metro CC At-Lg,Ron Hug,537
+Sarpy,Precinct 13,Govs Bd Mem Metro CC At-Lg,Paul Anderson,513
+Sarpy,Precinct 13,Govs Bd Mem Metro CC At-Lg,WRITE-IN,18
+Sarpy,Precinct 16,Govs Bd Mem Metro CC At-Lg,Ron Hug,515
+Sarpy,Precinct 16,Govs Bd Mem Metro CC At-Lg,Paul Anderson,374
+Sarpy,Precinct 16,Govs Bd Mem Metro CC At-Lg,WRITE-IN,14
+Sarpy,Precinct 17,Govs Bd Mem Metro CC At-Lg,Ron Hug,539
+Sarpy,Precinct 17,Govs Bd Mem Metro CC At-Lg,Paul Anderson,365
+Sarpy,Precinct 17,Govs Bd Mem Metro CC At-Lg,WRITE-IN,8
+Sarpy,Precinct 18,Govs Bd Mem Metro CC At-Lg,Ron Hug,356
+Sarpy,Precinct 18,Govs Bd Mem Metro CC At-Lg,Paul Anderson,323
+Sarpy,Precinct 18,Govs Bd Mem Metro CC At-Lg,WRITE-IN,9
+Sarpy,Precinct 19,Govs Bd Mem Metro CC At-Lg,Ron Hug,730
+Sarpy,Precinct 19,Govs Bd Mem Metro CC At-Lg,Paul Anderson,656
+Sarpy,Precinct 19,Govs Bd Mem Metro CC At-Lg,WRITE-IN,15
+Sarpy,Precinct 20,Govs Bd Mem Metro CC At-Lg,Ron Hug,516
+Sarpy,Precinct 20,Govs Bd Mem Metro CC At-Lg,Paul Anderson,464
+Sarpy,Precinct 20,Govs Bd Mem Metro CC At-Lg,WRITE-IN,9
+Sarpy,Precinct 21,Govs Bd Mem Metro CC At-Lg,Ron Hug,622
+Sarpy,Precinct 21,Govs Bd Mem Metro CC At-Lg,Paul Anderson,750
+Sarpy,Precinct 21,Govs Bd Mem Metro CC At-Lg,WRITE-IN,14
+Sarpy,Precinct 22,Govs Bd Mem Metro CC At-Lg,Ron Hug,415
+Sarpy,Precinct 22,Govs Bd Mem Metro CC At-Lg,Paul Anderson,403
+Sarpy,Precinct 22,Govs Bd Mem Metro CC At-Lg,WRITE-IN,12
+Sarpy,Precinct 23,Govs Bd Mem Metro CC At-Lg,Ron Hug,630
+Sarpy,Precinct 23,Govs Bd Mem Metro CC At-Lg,Paul Anderson,589
+Sarpy,Precinct 23,Govs Bd Mem Metro CC At-Lg,WRITE-IN,13
+Sarpy,Precinct 24,Govs Bd Mem Metro CC At-Lg,Ron Hug,284
+Sarpy,Precinct 24,Govs Bd Mem Metro CC At-Lg,Paul Anderson,344
+Sarpy,Precinct 24,Govs Bd Mem Metro CC At-Lg,WRITE-IN,7
+Sarpy,Precinct 25,Govs Bd Mem Metro CC At-Lg,Ron Hug,319
+Sarpy,Precinct 25,Govs Bd Mem Metro CC At-Lg,Paul Anderson,355
+Sarpy,Precinct 25,Govs Bd Mem Metro CC At-Lg,WRITE-IN,9
+Sarpy,Precinct 26,Govs Bd Mem Metro CC At-Lg,Ron Hug,365
+Sarpy,Precinct 26,Govs Bd Mem Metro CC At-Lg,Paul Anderson,416
+Sarpy,Precinct 26,Govs Bd Mem Metro CC At-Lg,WRITE-IN,9
+Sarpy,Precinct 31,Govs Bd Mem Metro CC At-Lg,Ron Hug,963
+Sarpy,Precinct 31,Govs Bd Mem Metro CC At-Lg,Paul Anderson,638
+Sarpy,Precinct 31,Govs Bd Mem Metro CC At-Lg,WRITE-IN,13
+Sarpy,Precinct 32,Govs Bd Mem Metro CC At-Lg,Ron Hug,397
+Sarpy,Precinct 32,Govs Bd Mem Metro CC At-Lg,Paul Anderson,375
+Sarpy,Precinct 32,Govs Bd Mem Metro CC At-Lg,WRITE-IN,5
+Sarpy,Precinct 33,Govs Bd Mem Metro CC At-Lg,Ron Hug,478
+Sarpy,Precinct 33,Govs Bd Mem Metro CC At-Lg,Paul Anderson,444
+Sarpy,Precinct 33,Govs Bd Mem Metro CC At-Lg,WRITE-IN,12
+Sarpy,Precinct 34,Govs Bd Mem Metro CC At-Lg,Ron Hug,477
+Sarpy,Precinct 34,Govs Bd Mem Metro CC At-Lg,Paul Anderson,493
+Sarpy,Precinct 34,Govs Bd Mem Metro CC At-Lg,WRITE-IN,7
+Sarpy,Precinct 35,Govs Bd Mem Metro CC At-Lg,Ron Hug,483
+Sarpy,Precinct 35,Govs Bd Mem Metro CC At-Lg,Paul Anderson,403
+Sarpy,Precinct 35,Govs Bd Mem Metro CC At-Lg,WRITE-IN,11
+Sarpy,Precinct 36,Govs Bd Mem Metro CC At-Lg,Ron Hug,439
+Sarpy,Precinct 36,Govs Bd Mem Metro CC At-Lg,Paul Anderson,483
+Sarpy,Precinct 36,Govs Bd Mem Metro CC At-Lg,WRITE-IN,8
+Sarpy,Precinct 37,Govs Bd Mem Metro CC At-Lg,Ron Hug,786
+Sarpy,Precinct 37,Govs Bd Mem Metro CC At-Lg,Paul Anderson,714
+Sarpy,Precinct 37,Govs Bd Mem Metro CC At-Lg,WRITE-IN,22
+Sarpy,Precinct 38,Govs Bd Mem Metro CC At-Lg,Ron Hug,469
+Sarpy,Precinct 38,Govs Bd Mem Metro CC At-Lg,Paul Anderson,449
+Sarpy,Precinct 38,Govs Bd Mem Metro CC At-Lg,WRITE-IN,10
+Sarpy,Precinct 39,Govs Bd Mem Metro CC At-Lg,Ron Hug,548
+Sarpy,Precinct 39,Govs Bd Mem Metro CC At-Lg,Paul Anderson,513
+Sarpy,Precinct 39,Govs Bd Mem Metro CC At-Lg,WRITE-IN,10
+Sarpy,Precinct 40,Govs Bd Mem Metro CC At-Lg,Ron Hug,419
+Sarpy,Precinct 40,Govs Bd Mem Metro CC At-Lg,Paul Anderson,478
+Sarpy,Precinct 40,Govs Bd Mem Metro CC At-Lg,WRITE-IN,7
+Sarpy,Precinct 41,Govs Bd Mem Metro CC At-Lg,Ron Hug,675
+Sarpy,Precinct 41,Govs Bd Mem Metro CC At-Lg,Paul Anderson,540
+Sarpy,Precinct 41,Govs Bd Mem Metro CC At-Lg,WRITE-IN,11
+Sarpy,Precinct 42,Govs Bd Mem Metro CC At-Lg,Ron Hug,468
+Sarpy,Precinct 42,Govs Bd Mem Metro CC At-Lg,Paul Anderson,503
+Sarpy,Precinct 42,Govs Bd Mem Metro CC At-Lg,WRITE-IN,13
+Sarpy,Precinct 46,Govs Bd Mem Metro CC At-Lg,Ron Hug,328
+Sarpy,Precinct 46,Govs Bd Mem Metro CC At-Lg,Paul Anderson,336
+Sarpy,Precinct 46,Govs Bd Mem Metro CC At-Lg,WRITE-IN,5
+Sarpy,Precinct 47,Govs Bd Mem Metro CC At-Lg,Ron Hug,225
+Sarpy,Precinct 47,Govs Bd Mem Metro CC At-Lg,Paul Anderson,246
+Sarpy,Precinct 47,Govs Bd Mem Metro CC At-Lg,WRITE-IN,1
+Sarpy,Precinct 48,Govs Bd Mem Metro CC At-Lg,Ron Hug,661
+Sarpy,Precinct 48,Govs Bd Mem Metro CC At-Lg,Paul Anderson,603
+Sarpy,Precinct 48,Govs Bd Mem Metro CC At-Lg,WRITE-IN,5
+Sarpy,Precinct 49,Govs Bd Mem Metro CC At-Lg,Ron Hug,528
+Sarpy,Precinct 49,Govs Bd Mem Metro CC At-Lg,Paul Anderson,509
+Sarpy,Precinct 49,Govs Bd Mem Metro CC At-Lg,WRITE-IN,14
+Sarpy,Precinct 51,Govs Bd Mem Metro CC At-Lg,Ron Hug,764
+Sarpy,Precinct 51,Govs Bd Mem Metro CC At-Lg,Paul Anderson,732
+Sarpy,Precinct 51,Govs Bd Mem Metro CC At-Lg,WRITE-IN,23
+Sarpy,Precinct 52,Govs Bd Mem Metro CC At-Lg,Ron Hug,685
+Sarpy,Precinct 52,Govs Bd Mem Metro CC At-Lg,Paul Anderson,661
+Sarpy,Precinct 52,Govs Bd Mem Metro CC At-Lg,WRITE-IN,25
+Sarpy,Precinct 53,Govs Bd Mem Metro CC At-Lg,Ron Hug,562
+Sarpy,Precinct 53,Govs Bd Mem Metro CC At-Lg,Paul Anderson,535
+Sarpy,Precinct 53,Govs Bd Mem Metro CC At-Lg,WRITE-IN,7
+Sarpy,Precinct 54,Govs Bd Mem Metro CC At-Lg,Ron Hug,593
+Sarpy,Precinct 54,Govs Bd Mem Metro CC At-Lg,Paul Anderson,532
+Sarpy,Precinct 54,Govs Bd Mem Metro CC At-Lg,WRITE-IN,12
+Sarpy,Precinct 55,Govs Bd Mem Metro CC At-Lg,Ron Hug,640
+Sarpy,Precinct 55,Govs Bd Mem Metro CC At-Lg,Paul Anderson,611
+Sarpy,Precinct 55,Govs Bd Mem Metro CC At-Lg,WRITE-IN,17
+Sarpy,Precinct 56,Govs Bd Mem Metro CC At-Lg,Ron Hug,452
+Sarpy,Precinct 56,Govs Bd Mem Metro CC At-Lg,Paul Anderson,420
+Sarpy,Precinct 56,Govs Bd Mem Metro CC At-Lg,WRITE-IN,7
+Sarpy,Precinct 57,Govs Bd Mem Metro CC At-Lg,Ron Hug,454
+Sarpy,Precinct 57,Govs Bd Mem Metro CC At-Lg,Paul Anderson,361
+Sarpy,Precinct 57,Govs Bd Mem Metro CC At-Lg,WRITE-IN,11
+Sarpy,Precinct 58,Govs Bd Mem Metro CC At-Lg,Ron Hug,310
+Sarpy,Precinct 58,Govs Bd Mem Metro CC At-Lg,Paul Anderson,313
+Sarpy,Precinct 58,Govs Bd Mem Metro CC At-Lg,WRITE-IN,8
+Sarpy,Precinct 59,Govs Bd Mem Metro CC At-Lg,Ron Hug,362
+Sarpy,Precinct 59,Govs Bd Mem Metro CC At-Lg,Paul Anderson,382
+Sarpy,Precinct 59,Govs Bd Mem Metro CC At-Lg,WRITE-IN,6
+Sarpy,Precinct 60,Govs Bd Mem Metro CC At-Lg,Ron Hug,324
+Sarpy,Precinct 60,Govs Bd Mem Metro CC At-Lg,Paul Anderson,353
+Sarpy,Precinct 60,Govs Bd Mem Metro CC At-Lg,WRITE-IN,6
+Sarpy,Precinct 61,Govs Bd Mem Metro CC At-Lg,Ron Hug,934
+Sarpy,Precinct 61,Govs Bd Mem Metro CC At-Lg,Paul Anderson,840
+Sarpy,Precinct 61,Govs Bd Mem Metro CC At-Lg,WRITE-IN,14
+Sarpy,Precinct 62,Govs Bd Mem Metro CC At-Lg,Ron Hug,545
+Sarpy,Precinct 62,Govs Bd Mem Metro CC At-Lg,Paul Anderson,472
+Sarpy,Precinct 62,Govs Bd Mem Metro CC At-Lg,WRITE-IN,12
+Sarpy,Precinct 1,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,183
+Sarpy,Precinct 1,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,183
+Sarpy,Precinct 1,Douglas/Sarpy LCCC Dist 5,Tonya Ward,266
+Sarpy,Precinct 1,Douglas/Sarpy LCCC Dist 5,WRITE-IN,7
+Sarpy,Precinct 2,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,144
+Sarpy,Precinct 2,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,146
+Sarpy,Precinct 2,Douglas/Sarpy LCCC Dist 5,Tonya Ward,289
+Sarpy,Precinct 2,Douglas/Sarpy LCCC Dist 5,WRITE-IN,9
+Sarpy,Precinct 3,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,269
+Sarpy,Precinct 3,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,263
+Sarpy,Precinct 3,Douglas/Sarpy LCCC Dist 5,Tonya Ward,382
+Sarpy,Precinct 3,Douglas/Sarpy LCCC Dist 5,WRITE-IN,7
+Sarpy,Precinct 4,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,249
+Sarpy,Precinct 4,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,215
+Sarpy,Precinct 4,Douglas/Sarpy LCCC Dist 5,Tonya Ward,356
+Sarpy,Precinct 4,Douglas/Sarpy LCCC Dist 5,WRITE-IN,15
+Sarpy,Precinct 5,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,154
+Sarpy,Precinct 5,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,161
+Sarpy,Precinct 5,Douglas/Sarpy LCCC Dist 5,Tonya Ward,366
+Sarpy,Precinct 5,Douglas/Sarpy LCCC Dist 5,WRITE-IN,7
+Sarpy,Precinct 6,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,209
+Sarpy,Precinct 6,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,188
+Sarpy,Precinct 6,Douglas/Sarpy LCCC Dist 5,Tonya Ward,409
+Sarpy,Precinct 6,Douglas/Sarpy LCCC Dist 5,WRITE-IN,5
+Sarpy,Precinct 7,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,233
+Sarpy,Precinct 7,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,156
+Sarpy,Precinct 7,Douglas/Sarpy LCCC Dist 5,Tonya Ward,322
+Sarpy,Precinct 7,Douglas/Sarpy LCCC Dist 5,WRITE-IN,7
+Sarpy,Precinct 8,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,167
+Sarpy,Precinct 8,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,169
+Sarpy,Precinct 8,Douglas/Sarpy LCCC Dist 5,Tonya Ward,341
+Sarpy,Precinct 8,Douglas/Sarpy LCCC Dist 5,WRITE-IN,11
+Sarpy,Precinct 9,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,144
+Sarpy,Precinct 9,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,156
+Sarpy,Precinct 9,Douglas/Sarpy LCCC Dist 5,Tonya Ward,374
+Sarpy,Precinct 9,Douglas/Sarpy LCCC Dist 5,WRITE-IN,7
+Sarpy,Precinct 10,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,153
+Sarpy,Precinct 10,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,120
+Sarpy,Precinct 10,Douglas/Sarpy LCCC Dist 5,Tonya Ward,263
+Sarpy,Precinct 10,Douglas/Sarpy LCCC Dist 5,WRITE-IN,5
+Sarpy,Precinct 11,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,216
+Sarpy,Precinct 11,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,263
+Sarpy,Precinct 11,Douglas/Sarpy LCCC Dist 5,Tonya Ward,457
+Sarpy,Precinct 11,Douglas/Sarpy LCCC Dist 5,WRITE-IN,18
+Sarpy,Precinct 12,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,165
+Sarpy,Precinct 12,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,139
+Sarpy,Precinct 12,Douglas/Sarpy LCCC Dist 5,Tonya Ward,285
+Sarpy,Precinct 12,Douglas/Sarpy LCCC Dist 5,WRITE-IN,10
+Sarpy,Precinct 13,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,324
+Sarpy,Precinct 13,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,274
+Sarpy,Precinct 13,Douglas/Sarpy LCCC Dist 5,Tonya Ward,423
+Sarpy,Precinct 13,Douglas/Sarpy LCCC Dist 5,WRITE-IN,11
+Sarpy,Precinct 16,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,206
+Sarpy,Precinct 16,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,258
+Sarpy,Precinct 16,Douglas/Sarpy LCCC Dist 5,Tonya Ward,418
+Sarpy,Precinct 16,Douglas/Sarpy LCCC Dist 5,WRITE-IN,10
+Sarpy,Precinct 17,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,270
+Sarpy,Precinct 17,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,214
+Sarpy,Precinct 17,Douglas/Sarpy LCCC Dist 5,Tonya Ward,406
+Sarpy,Precinct 17,Douglas/Sarpy LCCC Dist 5,WRITE-IN,8
+Sarpy,Precinct 18,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,202
+Sarpy,Precinct 18,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,181
+Sarpy,Precinct 18,Douglas/Sarpy LCCC Dist 5,Tonya Ward,297
+Sarpy,Precinct 18,Douglas/Sarpy LCCC Dist 5,WRITE-IN,7
+Sarpy,Precinct 19,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,120
+Sarpy,Precinct 19,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,129
+Sarpy,Precinct 19,Douglas/Sarpy LCCC Dist 5,Tonya Ward,208
+Sarpy,Precinct 19,Douglas/Sarpy LCCC Dist 5,WRITE-IN,5
+Sarpy,Precinct 20,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,254
+Sarpy,Precinct 20,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,283
+Sarpy,Precinct 20,Douglas/Sarpy LCCC Dist 5,Tonya Ward,443
+Sarpy,Precinct 20,Douglas/Sarpy LCCC Dist 5,WRITE-IN,12
+Sarpy,Precinct 21,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,131
+Sarpy,Precinct 21,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,80
+Sarpy,Precinct 21,Douglas/Sarpy LCCC Dist 5,Tonya Ward,156
+Sarpy,Precinct 21,Douglas/Sarpy LCCC Dist 5,WRITE-IN,9
+Sarpy,Precinct 22,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,80
+Sarpy,Precinct 22,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,95
+Sarpy,Precinct 22,Douglas/Sarpy LCCC Dist 5,Tonya Ward,178
+Sarpy,Precinct 22,Douglas/Sarpy LCCC Dist 5,WRITE-IN,2
+Sarpy,Precinct 24,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,172
+Sarpy,Precinct 24,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,129
+Sarpy,Precinct 24,Douglas/Sarpy LCCC Dist 5,Tonya Ward,315
+Sarpy,Precinct 24,Douglas/Sarpy LCCC Dist 5,WRITE-IN,8
+Sarpy,Precinct 25,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,190
+Sarpy,Precinct 25,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,174
+Sarpy,Precinct 25,Douglas/Sarpy LCCC Dist 5,Tonya Ward,299
+Sarpy,Precinct 25,Douglas/Sarpy LCCC Dist 5,WRITE-IN,13
+Sarpy,Precinct 26,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,168
+Sarpy,Precinct 26,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,209
+Sarpy,Precinct 26,Douglas/Sarpy LCCC Dist 5,Tonya Ward,392
+Sarpy,Precinct 26,Douglas/Sarpy LCCC Dist 5,WRITE-IN,11
+Sarpy,Precinct 37,Douglas/Sarpy LCCC Dist 5,Erik O. Servellon,1
+Sarpy,Precinct 37,Douglas/Sarpy LCCC Dist 5,Anayeli Martinez Real,0
+Sarpy,Precinct 37,Douglas/Sarpy LCCC Dist 5,Tonya Ward,2
+Sarpy,Precinct 37,Douglas/Sarpy LCCC Dist 5,WRITE-IN,0
+Sarpy,Precinct 32,Dir Papio NRD Subd 8,Tim N. Fowler,407
+Sarpy,Precinct 32,Dir Papio NRD Subd 8,Jim Kusek,317
+Sarpy,Precinct 32,Dir Papio NRD Subd 8,WRITE-IN,11
+Sarpy,Precinct 33,Dir Papio NRD Subd 8,Tim N. Fowler,443
+Sarpy,Precinct 33,Dir Papio NRD Subd 8,Jim Kusek,410
+Sarpy,Precinct 33,Dir Papio NRD Subd 8,WRITE-IN,15
+Sarpy,Precinct 34,Dir Papio NRD Subd 8,Tim N. Fowler,521
+Sarpy,Precinct 34,Dir Papio NRD Subd 8,Jim Kusek,410
+Sarpy,Precinct 34,Dir Papio NRD Subd 8,WRITE-IN,10
+Sarpy,Precinct 35,Dir Papio NRD Subd 8,Tim N. Fowler,425
+Sarpy,Precinct 35,Dir Papio NRD Subd 8,Jim Kusek,407
+Sarpy,Precinct 35,Dir Papio NRD Subd 8,WRITE-IN,12
+Sarpy,Precinct 16,Dir Papio NRD Subd 10,Kevyn Sopinski,525
+Sarpy,Precinct 16,Dir Papio NRD Subd 10,Terry Dale,342
+Sarpy,Precinct 16,Dir Papio NRD Subd 10,WRITE-IN,14
+Sarpy,Precinct 19,Dir Papio NRD Subd 10,Kevyn Sopinski,792
+Sarpy,Precinct 19,Dir Papio NRD Subd 10,Terry Dale,601
+Sarpy,Precinct 19,Dir Papio NRD Subd 10,WRITE-IN,15
+Sarpy,Precinct 31,Dir Papio NRD Subd 10,Kevyn Sopinski,1098
+Sarpy,Precinct 31,Dir Papio NRD Subd 10,Terry Dale,568
+Sarpy,Precinct 31,Dir Papio NRD Subd 10,WRITE-IN,10
+Sarpy,Precinct 36,Dir Papio NRD Subd 10,Kevyn Sopinski,608
+Sarpy,Precinct 36,Dir Papio NRD Subd 10,Terry Dale,365
+Sarpy,Precinct 36,Dir Papio NRD Subd 10,WRITE-IN,7
+Sarpy,Precinct 37,Dir Papio NRD Subd 10,Kevyn Sopinski,951
+Sarpy,Precinct 37,Dir Papio NRD Subd 10,Terry Dale,557
+Sarpy,Precinct 37,Dir Papio NRD Subd 10,WRITE-IN,15
+Sarpy,Precinct 38,Dir Papio NRD Subd 10,Kevyn Sopinski,479
+Sarpy,Precinct 38,Dir Papio NRD Subd 10,Terry Dale,433
+Sarpy,Precinct 38,Dir Papio NRD Subd 10,WRITE-IN,10
+Sarpy,Precinct 39,Dir Papio NRD Subd 10,Kevyn Sopinski,650
+Sarpy,Precinct 39,Dir Papio NRD Subd 10,Terry Dale,415
+Sarpy,Precinct 39,Dir Papio NRD Subd 10,WRITE-IN,9
+Sarpy,Precinct 40,Dir Papio NRD Subd 10,Kevyn Sopinski,492
+Sarpy,Precinct 40,Dir Papio NRD Subd 10,Terry Dale,417
+Sarpy,Precinct 40,Dir Papio NRD Subd 10,WRITE-IN,7
+Sarpy,Precinct 41,Dir Papio NRD Subd 10,Kevyn Sopinski,762
+Sarpy,Precinct 41,Dir Papio NRD Subd 10,Terry Dale,463
+Sarpy,Precinct 41,Dir Papio NRD Subd 10,WRITE-IN,5
+Sarpy,Precinct 42,Dir Papio NRD Subd 10,Kevyn Sopinski,470
+Sarpy,Precinct 42,Dir Papio NRD Subd 10,Terry Dale,482
+Sarpy,Precinct 42,Dir Papio NRD Subd 10,WRITE-IN,11
+Sarpy,Precinct 46,Dir Papio NRD Subd 10,Kevyn Sopinski,352
+Sarpy,Precinct 46,Dir Papio NRD Subd 10,Terry Dale,303
+Sarpy,Precinct 46,Dir Papio NRD Subd 10,WRITE-IN,6
+Sarpy,Precinct 47,Dir Papio NRD Subd 10,Kevyn Sopinski,223
+Sarpy,Precinct 47,Dir Papio NRD Subd 10,Terry Dale,243
+Sarpy,Precinct 47,Dir Papio NRD Subd 10,WRITE-IN,1
+Sarpy,Precinct 48,Dir Papio NRD Subd 10,Kevyn Sopinski,793
+Sarpy,Precinct 48,Dir Papio NRD Subd 10,Terry Dale,482
+Sarpy,Precinct 48,Dir Papio NRD Subd 10,WRITE-IN,5
+Sarpy,Precinct 49,Dir Papio NRD Subd 10,Kevyn Sopinski,584
+Sarpy,Precinct 49,Dir Papio NRD Subd 10,Terry Dale,470
+Sarpy,Precinct 49,Dir Papio NRD Subd 10,WRITE-IN,11
+Sarpy,Precinct 53,Dir Papio NRD Subd 10,Kevyn Sopinski,495
+Sarpy,Precinct 53,Dir Papio NRD Subd 10,Terry Dale,591
+Sarpy,Precinct 53,Dir Papio NRD Subd 10,WRITE-IN,9
+Sarpy,Precinct 55,Dir Papio NRD Subd 10,Kevyn Sopinski,514
+Sarpy,Precinct 55,Dir Papio NRD Subd 10,Terry Dale,762
+Sarpy,Precinct 55,Dir Papio NRD Subd 10,WRITE-IN,18
+Sarpy,Precinct 57,Dir Papio NRD Subd 10,Kevyn Sopinski,375
+Sarpy,Precinct 57,Dir Papio NRD Subd 10,Terry Dale,420
+Sarpy,Precinct 57,Dir Papio NRD Subd 10,WRITE-IN,9
+Sarpy,Precinct 58,Dir Papio NRD Subd 10,Kevyn Sopinski,266
+Sarpy,Precinct 58,Dir Papio NRD Subd 10,Terry Dale,356
+Sarpy,Precinct 58,Dir Papio NRD Subd 10,WRITE-IN,8
+Sarpy,Precinct 59,Dir Papio NRD Subd 10,Kevyn Sopinski,351
+Sarpy,Precinct 59,Dir Papio NRD Subd 10,Terry Dale,379
+Sarpy,Precinct 59,Dir Papio NRD Subd 10,WRITE-IN,4
+Sarpy,Precinct 60,Dir Papio NRD Subd 10,Kevyn Sopinski,319
+Sarpy,Precinct 60,Dir Papio NRD Subd 10,Terry Dale,355
+Sarpy,Precinct 60,Dir Papio NRD Subd 10,WRITE-IN,3
+Sarpy,Precinct 61,Dir Papio NRD Subd 10,Kevyn Sopinski,947
+Sarpy,Precinct 61,Dir Papio NRD Subd 10,Terry Dale,827
+Sarpy,Precinct 61,Dir Papio NRD Subd 10,WRITE-IN,11
+Sarpy,Precinct 62,Dir Papio NRD Subd 10,Kevyn Sopinski,529
+Sarpy,Precinct 62,Dir Papio NRD Subd 10,Terry Dale,503
+Sarpy,Precinct 62,Dir Papio NRD Subd 10,WRITE-IN,7
+Sarpy,Precinct 51,Dir OPPD Subd 7,Janece Mollhoff,921
+Sarpy,Precinct 51,Dir OPPD Subd 7,Mick Mines,636
+Sarpy,Precinct 51,Dir OPPD Subd 7,WRITE-IN,16
+Sarpy,Precinct 46,ESU 3 Member Dist 5,Brett Kuhn,254
+Sarpy,Precinct 46,ESU 3 Member Dist 5,WRITE-IN,3
+Sarpy,Precinct 51,ESU 3 Member Dist 5,Brett Kuhn,1472
+Sarpy,Precinct 51,ESU 3 Member Dist 5,WRITE-IN,21
+Sarpy,Precinct 52,ESU 3 Member Dist 5,Brett Kuhn,1301
+Sarpy,Precinct 52,ESU 3 Member Dist 5,WRITE-IN,18
+Sarpy,Precinct 55,ESU 3 Member Dist 5,Brett Kuhn,136
+Sarpy,Precinct 55,ESU 3 Member Dist 5,WRITE-IN,1
+Sarpy,Precinct 58,ESU 3 Member Dist 5,Brett Kuhn,670
+Sarpy,Precinct 58,ESU 3 Member Dist 5,WRITE-IN,8
+Sarpy,Precinct 59,ESU 3 Member Dist 5,Brett Kuhn,735
+Sarpy,Precinct 59,ESU 3 Member Dist 5,WRITE-IN,7
+Sarpy,Precinct 60,ESU 3 Member Dist 5,Brett Kuhn,665
+Sarpy,Precinct 60,ESU 3 Member Dist 5,WRITE-IN,9
+Sarpy,Precinct 61,ESU 3 Member Dist 5,Brett Kuhn,1781
+Sarpy,Precinct 61,ESU 3 Member Dist 5,WRITE-IN,14
+Sarpy,Precinct 11,ESU 3 Member Dist 7,Phil Wright,87
+Sarpy,Precinct 11,ESU 3 Member Dist 7,WRITE-IN,0
+Sarpy,Precinct 12,ESU 3 Member Dist 7,Phil Wright,355
+Sarpy,Precinct 12,ESU 3 Member Dist 7,WRITE-IN,11
+Sarpy,Precinct 23,ESU 3 Member Dist 7,Phil Wright,1140
+Sarpy,Precinct 23,ESU 3 Member Dist 7,WRITE-IN,24
+Sarpy,Precinct 24,ESU 3 Member Dist 7,Phil Wright,8
+Sarpy,Precinct 24,ESU 3 Member Dist 7,WRITE-IN,0
+Sarpy,Precinct 46,ESU 3 Member Dist 7,Phil Wright,369
+Sarpy,Precinct 46,ESU 3 Member Dist 7,WRITE-IN,1
+Sarpy,Precinct 47,ESU 3 Member Dist 7,Phil Wright,422
+Sarpy,Precinct 47,ESU 3 Member Dist 7,WRITE-IN,5
+Sarpy,Precinct 48,ESU 3 Member Dist 7,Phil Wright,1150
+Sarpy,Precinct 48,ESU 3 Member Dist 7,WRITE-IN,9
+Sarpy,Precinct 49,ESU 3 Member Dist 7,Phil Wright,923
+Sarpy,Precinct 49,ESU 3 Member Dist 7,WRITE-IN,19
+Sarpy,Precinct 53,ESU 3 Member Dist 7,Phil Wright,937
+Sarpy,Precinct 53,ESU 3 Member Dist 7,WRITE-IN,30
+Sarpy,Precinct 54,ESU 3 Member Dist 7,Phil Wright,1023
+Sarpy,Precinct 54,ESU 3 Member Dist 7,WRITE-IN,18
+Sarpy,Precinct 55,ESU 3 Member Dist 7,Phil Wright,1021
+Sarpy,Precinct 55,ESU 3 Member Dist 7,WRITE-IN,25
+Sarpy,Precinct 57,ESU 3 Member Dist 7,Phil Wright,338
+Sarpy,Precinct 57,ESU 3 Member Dist 7,WRITE-IN,14
+Sarpy,Precinct 62,ESU 3 Member Dist 7,Phil Wright,334
+Sarpy,Precinct 62,ESU 3 Member Dist 7,WRITE-IN,4
+Sarpy,Precinct 46,Ashland-Greenwood Sch Dist 1,Tom Walsh,0
+Sarpy,Precinct 46,Ashland-Greenwood Sch Dist 1,Karen Stille,0
+Sarpy,Precinct 46,Ashland-Greenwood Sch Dist 1,Allyson Miller,0
+Sarpy,Precinct 46,Ashland-Greenwood Sch Dist 1,Jerry Wall,0
+Sarpy,Precinct 46,Ashland-Greenwood Sch Dist 1,WRITE-IN,0
+Sarpy,Precinct 2,BPS Bd Member,Nina Wolford,375
+Sarpy,Precinct 2,BPS Bd Member,Frank J. Kumor,442
+Sarpy,Precinct 2,BPS Bd Member,John Cook,305
+Sarpy,Precinct 2,BPS Bd Member,Kelly Bell Wallace,277
+Sarpy,Precinct 2,BPS Bd Member,Maureen McNamara,409
+Sarpy,Precinct 2,BPS Bd Member,WRITE-IN,8
+Sarpy,Precinct 3,BPS Bd Member,Nina Wolford,551
+Sarpy,Precinct 3,BPS Bd Member,Frank J. Kumor,437
+Sarpy,Precinct 3,BPS Bd Member,John Cook,385
+Sarpy,Precinct 3,BPS Bd Member,Kelly Bell Wallace,490
+Sarpy,Precinct 3,BPS Bd Member,Maureen McNamara,562
+Sarpy,Precinct 3,BPS Bd Member,WRITE-IN,21
+Sarpy,Precinct 4,BPS Bd Member,Nina Wolford,495
+Sarpy,Precinct 4,BPS Bd Member,Frank J. Kumor,451
+Sarpy,Precinct 4,BPS Bd Member,John Cook,397
+Sarpy,Precinct 4,BPS Bd Member,Kelly Bell Wallace,366
+Sarpy,Precinct 4,BPS Bd Member,Maureen McNamara,532
+Sarpy,Precinct 4,BPS Bd Member,WRITE-IN,22
+Sarpy,Precinct 5,BPS Bd Member,Nina Wolford,419
+Sarpy,Precinct 5,BPS Bd Member,Frank J. Kumor,353
+Sarpy,Precinct 5,BPS Bd Member,John Cook,319
+Sarpy,Precinct 5,BPS Bd Member,Kelly Bell Wallace,364
+Sarpy,Precinct 5,BPS Bd Member,Maureen McNamara,440
+Sarpy,Precinct 5,BPS Bd Member,WRITE-IN,17
+Sarpy,Precinct 6,BPS Bd Member,Nina Wolford,453
+Sarpy,Precinct 6,BPS Bd Member,Frank J. Kumor,479
+Sarpy,Precinct 6,BPS Bd Member,John Cook,358
+Sarpy,Precinct 6,BPS Bd Member,Kelly Bell Wallace,404
+Sarpy,Precinct 6,BPS Bd Member,Maureen McNamara,514
+Sarpy,Precinct 6,BPS Bd Member,WRITE-IN,13
+Sarpy,Precinct 7,BPS Bd Member,Nina Wolford,403
+Sarpy,Precinct 7,BPS Bd Member,Frank J. Kumor,426
+Sarpy,Precinct 7,BPS Bd Member,John Cook,336
+Sarpy,Precinct 7,BPS Bd Member,Kelly Bell Wallace,312
+Sarpy,Precinct 7,BPS Bd Member,Maureen McNamara,463
+Sarpy,Precinct 7,BPS Bd Member,WRITE-IN,25
+Sarpy,Precinct 8,BPS Bd Member,Nina Wolford,401
+Sarpy,Precinct 8,BPS Bd Member,Frank J. Kumor,384
+Sarpy,Precinct 8,BPS Bd Member,John Cook,332
+Sarpy,Precinct 8,BPS Bd Member,Kelly Bell Wallace,404
+Sarpy,Precinct 8,BPS Bd Member,Maureen McNamara,507
+Sarpy,Precinct 8,BPS Bd Member,WRITE-IN,13
+Sarpy,Precinct 9,BPS Bd Member,Nina Wolford,351
+Sarpy,Precinct 9,BPS Bd Member,Frank J. Kumor,345
+Sarpy,Precinct 9,BPS Bd Member,John Cook,307
+Sarpy,Precinct 9,BPS Bd Member,Kelly Bell Wallace,344
+Sarpy,Precinct 9,BPS Bd Member,Maureen McNamara,432
+Sarpy,Precinct 9,BPS Bd Member,WRITE-IN,12
+Sarpy,Precinct 10,BPS Bd Member,Nina Wolford,298
+Sarpy,Precinct 10,BPS Bd Member,Frank J. Kumor,308
+Sarpy,Precinct 10,BPS Bd Member,John Cook,277
+Sarpy,Precinct 10,BPS Bd Member,Kelly Bell Wallace,256
+Sarpy,Precinct 10,BPS Bd Member,Maureen McNamara,313
+Sarpy,Precinct 10,BPS Bd Member,WRITE-IN,16
+Sarpy,Precinct 11,BPS Bd Member,Nina Wolford,482
+Sarpy,Precinct 11,BPS Bd Member,Frank J. Kumor,447
+Sarpy,Precinct 11,BPS Bd Member,John Cook,401
+Sarpy,Precinct 11,BPS Bd Member,Kelly Bell Wallace,595
+Sarpy,Precinct 11,BPS Bd Member,Maureen McNamara,692
+Sarpy,Precinct 11,BPS Bd Member,WRITE-IN,26
+Sarpy,Precinct 12,BPS Bd Member,Nina Wolford,376
+Sarpy,Precinct 12,BPS Bd Member,Frank J. Kumor,278
+Sarpy,Precinct 12,BPS Bd Member,John Cook,261
+Sarpy,Precinct 12,BPS Bd Member,Kelly Bell Wallace,353
+Sarpy,Precinct 12,BPS Bd Member,Maureen McNamara,385
+Sarpy,Precinct 12,BPS Bd Member,WRITE-IN,17
+Sarpy,Precinct 13,BPS Bd Member,Nina Wolford,667
+Sarpy,Precinct 13,BPS Bd Member,Frank J. Kumor,706
+Sarpy,Precinct 13,BPS Bd Member,John Cook,441
+Sarpy,Precinct 13,BPS Bd Member,Kelly Bell Wallace,543
+Sarpy,Precinct 13,BPS Bd Member,Maureen McNamara,755
+Sarpy,Precinct 13,BPS Bd Member,WRITE-IN,24
+Sarpy,Precinct 20,BPS Bd Member,Nina Wolford,195
+Sarpy,Precinct 20,BPS Bd Member,Frank J. Kumor,104
+Sarpy,Precinct 20,BPS Bd Member,John Cook,131
+Sarpy,Precinct 20,BPS Bd Member,Kelly Bell Wallace,171
+Sarpy,Precinct 20,BPS Bd Member,Maureen McNamara,186
+Sarpy,Precinct 20,BPS Bd Member,WRITE-IN,10
+Sarpy,Precinct 21,BPS Bd Member,Nina Wolford,201
+Sarpy,Precinct 21,BPS Bd Member,Frank J. Kumor,203
+Sarpy,Precinct 21,BPS Bd Member,John Cook,166
+Sarpy,Precinct 21,BPS Bd Member,Kelly Bell Wallace,216
+Sarpy,Precinct 21,BPS Bd Member,Maureen McNamara,266
+Sarpy,Precinct 21,BPS Bd Member,WRITE-IN,14
+Sarpy,Precinct 22,BPS Bd Member,Nina Wolford,214
+Sarpy,Precinct 22,BPS Bd Member,Frank J. Kumor,168
+Sarpy,Precinct 22,BPS Bd Member,John Cook,131
+Sarpy,Precinct 22,BPS Bd Member,Kelly Bell Wallace,204
+Sarpy,Precinct 22,BPS Bd Member,Maureen McNamara,242
+Sarpy,Precinct 22,BPS Bd Member,WRITE-IN,10
+Sarpy,Precinct 24,BPS Bd Member,Nina Wolford,353
+Sarpy,Precinct 24,BPS Bd Member,Frank J. Kumor,286
+Sarpy,Precinct 24,BPS Bd Member,John Cook,268
+Sarpy,Precinct 24,BPS Bd Member,Kelly Bell Wallace,366
+Sarpy,Precinct 24,BPS Bd Member,Maureen McNamara,491
+Sarpy,Precinct 24,BPS Bd Member,WRITE-IN,15
+Sarpy,Precinct 25,BPS Bd Member,Nina Wolford,376
+Sarpy,Precinct 25,BPS Bd Member,Frank J. Kumor,334
+Sarpy,Precinct 25,BPS Bd Member,John Cook,310
+Sarpy,Precinct 25,BPS Bd Member,Kelly Bell Wallace,365
+Sarpy,Precinct 25,BPS Bd Member,Maureen McNamara,419
+Sarpy,Precinct 25,BPS Bd Member,WRITE-IN,16
+Sarpy,Precinct 26,BPS Bd Member,Nina Wolford,460
+Sarpy,Precinct 26,BPS Bd Member,Frank J. Kumor,400
+Sarpy,Precinct 26,BPS Bd Member,John Cook,372
+Sarpy,Precinct 26,BPS Bd Member,Kelly Bell Wallace,471
+Sarpy,Precinct 26,BPS Bd Member,Maureen McNamara,563
+Sarpy,Precinct 26,BPS Bd Member,WRITE-IN,13
+Sarpy,Precinct 46,Gretna School Dist 37 Member,Ann Sackett Wright,184
+Sarpy,Precinct 46,Gretna School Dist 37 Member,David Gulizia,188
+Sarpy,Precinct 46,Gretna School Dist 37 Member,Jennifer Deitloff,103
+Sarpy,Precinct 46,Gretna School Dist 37 Member,Jennifer Bullington,81
+Sarpy,Precinct 46,Gretna School Dist 37 Member,Carsten Ruff,177
+Sarpy,Precinct 46,Gretna School Dist 37 Member,Mark Hauptman,137
+Sarpy,Precinct 46,Gretna School Dist 37 Member,WRITE-IN,0
+Sarpy,Precinct 51,Gretna School Dist 37 Member,Ann Sackett Wright,350
+Sarpy,Precinct 51,Gretna School Dist 37 Member,David Gulizia,390
+Sarpy,Precinct 51,Gretna School Dist 37 Member,Jennifer Deitloff,273
+Sarpy,Precinct 51,Gretna School Dist 37 Member,Jennifer Bullington,346
+Sarpy,Precinct 51,Gretna School Dist 37 Member,Carsten Ruff,192
+Sarpy,Precinct 51,Gretna School Dist 37 Member,Mark Hauptman,369
+Sarpy,Precinct 51,Gretna School Dist 37 Member,WRITE-IN,14
+Sarpy,Precinct 52,Gretna School Dist 37 Member,Ann Sackett Wright,572
+Sarpy,Precinct 52,Gretna School Dist 37 Member,David Gulizia,523
+Sarpy,Precinct 52,Gretna School Dist 37 Member,Jennifer Deitloff,505
+Sarpy,Precinct 52,Gretna School Dist 37 Member,Jennifer Bullington,553
+Sarpy,Precinct 52,Gretna School Dist 37 Member,Carsten Ruff,263
+Sarpy,Precinct 52,Gretna School Dist 37 Member,Mark Hauptman,616
+Sarpy,Precinct 52,Gretna School Dist 37 Member,WRITE-IN,16
+Sarpy,Precinct 55,Gretna School Dist 37 Member,Ann Sackett Wright,100
+Sarpy,Precinct 55,Gretna School Dist 37 Member,David Gulizia,68
+Sarpy,Precinct 55,Gretna School Dist 37 Member,Jennifer Deitloff,85
+Sarpy,Precinct 55,Gretna School Dist 37 Member,Jennifer Bullington,86
+Sarpy,Precinct 55,Gretna School Dist 37 Member,Carsten Ruff,49
+Sarpy,Precinct 55,Gretna School Dist 37 Member,Mark Hauptman,80
+Sarpy,Precinct 55,Gretna School Dist 37 Member,WRITE-IN,0
+Sarpy,Precinct 58,Gretna School Dist 37 Member,Ann Sackett Wright,362
+Sarpy,Precinct 58,Gretna School Dist 37 Member,David Gulizia,533
+Sarpy,Precinct 58,Gretna School Dist 37 Member,Jennifer Deitloff,346
+Sarpy,Precinct 58,Gretna School Dist 37 Member,Jennifer Bullington,281
+Sarpy,Precinct 58,Gretna School Dist 37 Member,Carsten Ruff,277
+Sarpy,Precinct 58,Gretna School Dist 37 Member,Mark Hauptman,440
+Sarpy,Precinct 58,Gretna School Dist 37 Member,WRITE-IN,10
+Sarpy,Precinct 59,Gretna School Dist 37 Member,Ann Sackett Wright,488
+Sarpy,Precinct 59,Gretna School Dist 37 Member,David Gulizia,563
+Sarpy,Precinct 59,Gretna School Dist 37 Member,Jennifer Deitloff,299
+Sarpy,Precinct 59,Gretna School Dist 37 Member,Jennifer Bullington,256
+Sarpy,Precinct 59,Gretna School Dist 37 Member,Carsten Ruff,360
+Sarpy,Precinct 59,Gretna School Dist 37 Member,Mark Hauptman,432
+Sarpy,Precinct 59,Gretna School Dist 37 Member,WRITE-IN,11
+Sarpy,Precinct 60,Gretna School Dist 37 Member,Ann Sackett Wright,437
+Sarpy,Precinct 60,Gretna School Dist 37 Member,David Gulizia,473
+Sarpy,Precinct 60,Gretna School Dist 37 Member,Jennifer Deitloff,351
+Sarpy,Precinct 60,Gretna School Dist 37 Member,Jennifer Bullington,296
+Sarpy,Precinct 60,Gretna School Dist 37 Member,Carsten Ruff,279
+Sarpy,Precinct 60,Gretna School Dist 37 Member,Mark Hauptman,373
+Sarpy,Precinct 60,Gretna School Dist 37 Member,WRITE-IN,14
+Sarpy,Precinct 61,Gretna School Dist 37 Member,Ann Sackett Wright,1049
+Sarpy,Precinct 61,Gretna School Dist 37 Member,David Gulizia,1090
+Sarpy,Precinct 61,Gretna School Dist 37 Member,Jennifer Deitloff,1043
+Sarpy,Precinct 61,Gretna School Dist 37 Member,Jennifer Bullington,829
+Sarpy,Precinct 61,Gretna School Dist 37 Member,Carsten Ruff,616
+Sarpy,Precinct 61,Gretna School Dist 37 Member,Mark Hauptman,1038
+Sarpy,Precinct 61,Gretna School Dist 37 Member,WRITE-IN,39
+Sarpy,Precinct 46,Louisville School Bd Dist 32,Cindy Osterloh,5
+Sarpy,Precinct 46,Louisville School Bd Dist 32,Kara Habrock,2
+Sarpy,Precinct 46,Louisville School Bd Dist 32,Andy Mixan,6
+Sarpy,Precinct 46,Louisville School Bd Dist 32,Micah R. Kohles,5
+Sarpy,Precinct 46,Louisville School Bd Dist 32,WRITE-IN,0
+Sarpy,Precinct 51,MPS Bd Dist 17,Mike Kennedy,654
+Sarpy,Precinct 51,MPS Bd Dist 17,David M. Anderson,638
+Sarpy,Precinct 51,MPS Bd Dist 17,Stacy Jolley,792
+Sarpy,Precinct 51,MPS Bd Dist 17,Dulce Sherman,403
+Sarpy,Precinct 51,MPS Bd Dist 17,WRITE-IN,20
+Sarpy,Precinct 52,MPS Bd Dist 17,Mike Kennedy,192
+Sarpy,Precinct 52,MPS Bd Dist 17,David M. Anderson,204
+Sarpy,Precinct 52,MPS Bd Dist 17,Stacy Jolley,239
+Sarpy,Precinct 52,MPS Bd Dist 17,Dulce Sherman,139
+Sarpy,Precinct 52,MPS Bd Dist 17,WRITE-IN,11
+Sarpy,Precinct 53,MPS Bd Dist 17,Mike Kennedy,747
+Sarpy,Precinct 53,MPS Bd Dist 17,David M. Anderson,769
+Sarpy,Precinct 53,MPS Bd Dist 17,Stacy Jolley,870
+Sarpy,Precinct 53,MPS Bd Dist 17,Dulce Sherman,477
+Sarpy,Precinct 53,MPS Bd Dist 17,WRITE-IN,23
+Sarpy,Precinct 54,MPS Bd Dist 17,Mike Kennedy,819
+Sarpy,Precinct 54,MPS Bd Dist 17,David M. Anderson,806
+Sarpy,Precinct 54,MPS Bd Dist 17,Stacy Jolley,882
+Sarpy,Precinct 54,MPS Bd Dist 17,Dulce Sherman,440
+Sarpy,Precinct 54,MPS Bd Dist 17,WRITE-IN,23
+Sarpy,Precinct 55,MPS Bd Dist 17,Mike Kennedy,647
+Sarpy,Precinct 55,MPS Bd Dist 17,David M. Anderson,667
+Sarpy,Precinct 55,MPS Bd Dist 17,Stacy Jolley,774
+Sarpy,Precinct 55,MPS Bd Dist 17,Dulce Sherman,406
+Sarpy,Precinct 55,MPS Bd Dist 17,WRITE-IN,10
+Sarpy,Precinct 56,MPS Bd Dist 17,Mike Kennedy,620
+Sarpy,Precinct 56,MPS Bd Dist 17,David M. Anderson,610
+Sarpy,Precinct 56,MPS Bd Dist 17,Stacy Jolley,691
+Sarpy,Precinct 56,MPS Bd Dist 17,Dulce Sherman,333
+Sarpy,Precinct 56,MPS Bd Dist 17,WRITE-IN,10
+Sarpy,Precinct 57,MPS Bd Dist 17,Mike Kennedy,523
+Sarpy,Precinct 57,MPS Bd Dist 17,David M. Anderson,524
+Sarpy,Precinct 57,MPS Bd Dist 17,Stacy Jolley,627
+Sarpy,Precinct 57,MPS Bd Dist 17,Dulce Sherman,327
+Sarpy,Precinct 57,MPS Bd Dist 17,WRITE-IN,23
+Sarpy,Precinct 1,OPS Subd 8 Member,Kimara Z. Snipe,573
+Sarpy,Precinct 1,OPS Subd 8 Member,WRITE-IN,12
+Sarpy,Precinct 4,OPS Subd 8 Member,Kimara Z. Snipe,22
+Sarpy,Precinct 4,OPS Subd 8 Member,WRITE-IN,0
+Sarpy,Precinct 13,OPS Subd 8 Member,Kimara Z. Snipe,0
+Sarpy,Precinct 13,OPS Subd 8 Member,WRITE-IN,0
+Sarpy,Precinct 16,OPS Subd 8 Member,Kimara Z. Snipe,773
+Sarpy,Precinct 16,OPS Subd 8 Member,WRITE-IN,29
+Sarpy,Precinct 17,OPS Subd 8 Member,Kimara Z. Snipe,794
+Sarpy,Precinct 17,OPS Subd 8 Member,WRITE-IN,19
+Sarpy,Precinct 18,OPS Subd 8 Member,Kimara Z. Snipe,607
+Sarpy,Precinct 18,OPS Subd 8 Member,WRITE-IN,13
+Sarpy,Precinct 19,OPS Subd 8 Member,Kimara Z. Snipe,416
+Sarpy,Precinct 19,OPS Subd 8 Member,WRITE-IN,16
+Sarpy,Precinct 20,OPS Subd 8 Member,Kimara Z. Snipe,591
+Sarpy,Precinct 20,OPS Subd 8 Member,WRITE-IN,14
+Sarpy,Precinct 37,OPS Subd 8 Member,Kimara Z. Snipe,3
+Sarpy,Precinct 37,OPS Subd 8 Member,WRITE-IN,0
+Sarpy,Precinct 19,PLS Dist 27 Member,Brian M. Lodes,455
+Sarpy,Precinct 19,PLS Dist 27 Member,Skip Bailey,522
+Sarpy,Precinct 19,PLS Dist 27 Member,SuAnn Witt,551
+Sarpy,Precinct 19,PLS Dist 27 Member,Patrick Vandagriff,333
+Sarpy,Precinct 19,PLS Dist 27 Member,Fred H. Tafoya,584
+Sarpy,Precinct 19,PLS Dist 27 Member,WRITE-IN,22
+Sarpy,Precinct 21,PLS Dist 27 Member,Brian M. Lodes,505
+Sarpy,Precinct 21,PLS Dist 27 Member,Skip Bailey,462
+Sarpy,Precinct 21,PLS Dist 27 Member,SuAnn Witt,605
+Sarpy,Precinct 21,PLS Dist 27 Member,Patrick Vandagriff,405
+Sarpy,Precinct 21,PLS Dist 27 Member,Fred H. Tafoya,509
+Sarpy,Precinct 21,PLS Dist 27 Member,WRITE-IN,21
+Sarpy,Precinct 22,PLS Dist 27 Member,Brian M. Lodes,201
+Sarpy,Precinct 22,PLS Dist 27 Member,Skip Bailey,260
+Sarpy,Precinct 22,PLS Dist 27 Member,SuAnn Witt,286
+Sarpy,Precinct 22,PLS Dist 27 Member,Patrick Vandagriff,173
+Sarpy,Precinct 22,PLS Dist 27 Member,Fred H. Tafoya,206
+Sarpy,Precinct 22,PLS Dist 27 Member,WRITE-IN,14
+Sarpy,Precinct 23,PLS Dist 27 Member,Brian M. Lodes,641
+Sarpy,Precinct 23,PLS Dist 27 Member,Skip Bailey,620
+Sarpy,Precinct 23,PLS Dist 27 Member,SuAnn Witt,750
+Sarpy,Precinct 23,PLS Dist 27 Member,Patrick Vandagriff,496
+Sarpy,Precinct 23,PLS Dist 27 Member,Fred H. Tafoya,597
+Sarpy,Precinct 23,PLS Dist 27 Member,WRITE-IN,21
+Sarpy,Precinct 31,PLS Dist 27 Member,Brian M. Lodes,857
+Sarpy,Precinct 31,PLS Dist 27 Member,Skip Bailey,858
+Sarpy,Precinct 31,PLS Dist 27 Member,SuAnn Witt,1002
+Sarpy,Precinct 31,PLS Dist 27 Member,Patrick Vandagriff,652
+Sarpy,Precinct 31,PLS Dist 27 Member,Fred H. Tafoya,746
+Sarpy,Precinct 31,PLS Dist 27 Member,WRITE-IN,31
+Sarpy,Precinct 32,PLS Dist 27 Member,Brian M. Lodes,450
+Sarpy,Precinct 32,PLS Dist 27 Member,Skip Bailey,356
+Sarpy,Precinct 32,PLS Dist 27 Member,SuAnn Witt,509
+Sarpy,Precinct 32,PLS Dist 27 Member,Patrick Vandagriff,287
+Sarpy,Precinct 32,PLS Dist 27 Member,Fred H. Tafoya,392
+Sarpy,Precinct 32,PLS Dist 27 Member,WRITE-IN,12
+Sarpy,Precinct 33,PLS Dist 27 Member,Brian M. Lodes,492
+Sarpy,Precinct 33,PLS Dist 27 Member,Skip Bailey,411
+Sarpy,Precinct 33,PLS Dist 27 Member,SuAnn Witt,594
+Sarpy,Precinct 33,PLS Dist 27 Member,Patrick Vandagriff,367
+Sarpy,Precinct 33,PLS Dist 27 Member,Fred H. Tafoya,406
+Sarpy,Precinct 33,PLS Dist 27 Member,WRITE-IN,23
+Sarpy,Precinct 34,PLS Dist 27 Member,Brian M. Lodes,458
+Sarpy,Precinct 34,PLS Dist 27 Member,Skip Bailey,534
+Sarpy,Precinct 34,PLS Dist 27 Member,SuAnn Witt,719
+Sarpy,Precinct 34,PLS Dist 27 Member,Patrick Vandagriff,381
+Sarpy,Precinct 34,PLS Dist 27 Member,Fred H. Tafoya,485
+Sarpy,Precinct 34,PLS Dist 27 Member,WRITE-IN,13
+Sarpy,Precinct 35,PLS Dist 27 Member,Brian M. Lodes,473
+Sarpy,Precinct 35,PLS Dist 27 Member,Skip Bailey,373
+Sarpy,Precinct 35,PLS Dist 27 Member,SuAnn Witt,587
+Sarpy,Precinct 35,PLS Dist 27 Member,Patrick Vandagriff,412
+Sarpy,Precinct 35,PLS Dist 27 Member,Fred H. Tafoya,434
+Sarpy,Precinct 35,PLS Dist 27 Member,WRITE-IN,20
+Sarpy,Precinct 36,PLS Dist 27 Member,Brian M. Lodes,532
+Sarpy,Precinct 36,PLS Dist 27 Member,Skip Bailey,490
+Sarpy,Precinct 36,PLS Dist 27 Member,SuAnn Witt,495
+Sarpy,Precinct 36,PLS Dist 27 Member,Patrick Vandagriff,346
+Sarpy,Precinct 36,PLS Dist 27 Member,Fred H. Tafoya,569
+Sarpy,Precinct 36,PLS Dist 27 Member,WRITE-IN,12
+Sarpy,Precinct 37,PLS Dist 27 Member,Brian M. Lodes,886
+Sarpy,Precinct 37,PLS Dist 27 Member,Skip Bailey,860
+Sarpy,Precinct 37,PLS Dist 27 Member,SuAnn Witt,900
+Sarpy,Precinct 37,PLS Dist 27 Member,Patrick Vandagriff,596
+Sarpy,Precinct 37,PLS Dist 27 Member,Fred H. Tafoya,818
+Sarpy,Precinct 37,PLS Dist 27 Member,WRITE-IN,39
+Sarpy,Precinct 38,PLS Dist 27 Member,Brian M. Lodes,547
+Sarpy,Precinct 38,PLS Dist 27 Member,Skip Bailey,453
+Sarpy,Precinct 38,PLS Dist 27 Member,SuAnn Witt,579
+Sarpy,Precinct 38,PLS Dist 27 Member,Patrick Vandagriff,367
+Sarpy,Precinct 38,PLS Dist 27 Member,Fred H. Tafoya,530
+Sarpy,Precinct 38,PLS Dist 27 Member,WRITE-IN,21
+Sarpy,Precinct 39,PLS Dist 27 Member,Brian M. Lodes,527
+Sarpy,Precinct 39,PLS Dist 27 Member,Skip Bailey,570
+Sarpy,Precinct 39,PLS Dist 27 Member,SuAnn Witt,653
+Sarpy,Precinct 39,PLS Dist 27 Member,Patrick Vandagriff,404
+Sarpy,Precinct 39,PLS Dist 27 Member,Fred H. Tafoya,645
+Sarpy,Precinct 39,PLS Dist 27 Member,WRITE-IN,17
+Sarpy,Precinct 40,PLS Dist 27 Member,Brian M. Lodes,478
+Sarpy,Precinct 40,PLS Dist 27 Member,Skip Bailey,439
+Sarpy,Precinct 40,PLS Dist 27 Member,SuAnn Witt,533
+Sarpy,Precinct 40,PLS Dist 27 Member,Patrick Vandagriff,368
+Sarpy,Precinct 40,PLS Dist 27 Member,Fred H. Tafoya,595
+Sarpy,Precinct 40,PLS Dist 27 Member,WRITE-IN,14
+Sarpy,Precinct 41,PLS Dist 27 Member,Brian M. Lodes,603
+Sarpy,Precinct 41,PLS Dist 27 Member,Skip Bailey,678
+Sarpy,Precinct 41,PLS Dist 27 Member,SuAnn Witt,735
+Sarpy,Precinct 41,PLS Dist 27 Member,Patrick Vandagriff,501
+Sarpy,Precinct 41,PLS Dist 27 Member,Fred H. Tafoya,709
+Sarpy,Precinct 41,PLS Dist 27 Member,WRITE-IN,15
+Sarpy,Precinct 42,PLS Dist 27 Member,Brian M. Lodes,534
+Sarpy,Precinct 42,PLS Dist 27 Member,Skip Bailey,526
+Sarpy,Precinct 42,PLS Dist 27 Member,SuAnn Witt,557
+Sarpy,Precinct 42,PLS Dist 27 Member,Patrick Vandagriff,317
+Sarpy,Precinct 42,PLS Dist 27 Member,Fred H. Tafoya,604
+Sarpy,Precinct 42,PLS Dist 27 Member,WRITE-IN,28
+Sarpy,Precinct 48,PLS Dist 27 Member,Brian M. Lodes,379
+Sarpy,Precinct 48,PLS Dist 27 Member,Skip Bailey,416
+Sarpy,Precinct 48,PLS Dist 27 Member,SuAnn Witt,342
+Sarpy,Precinct 48,PLS Dist 27 Member,Patrick Vandagriff,176
+Sarpy,Precinct 48,PLS Dist 27 Member,Fred H. Tafoya,273
+Sarpy,Precinct 48,PLS Dist 27 Member,WRITE-IN,6
+Sarpy,Precinct 49,PLS Dist 27 Member,Brian M. Lodes,592
+Sarpy,Precinct 49,PLS Dist 27 Member,Skip Bailey,579
+Sarpy,Precinct 49,PLS Dist 27 Member,SuAnn Witt,694
+Sarpy,Precinct 49,PLS Dist 27 Member,Patrick Vandagriff,349
+Sarpy,Precinct 49,PLS Dist 27 Member,Fred H. Tafoya,613
+Sarpy,Precinct 49,PLS Dist 27 Member,WRITE-IN,22
+Sarpy,Precinct 57,PLS Dist 27 Member,Brian M. Lodes,11
+Sarpy,Precinct 57,PLS Dist 27 Member,Skip Bailey,11
+Sarpy,Precinct 57,PLS Dist 27 Member,SuAnn Witt,14
+Sarpy,Precinct 57,PLS Dist 27 Member,Patrick Vandagriff,10
+Sarpy,Precinct 57,PLS Dist 27 Member,Fred H. Tafoya,5
+Sarpy,Precinct 57,PLS Dist 27 Member,WRITE-IN,0
+Sarpy,Precinct 62,PLS Dist 27 Member,Brian M. Lodes,411
+Sarpy,Precinct 62,PLS Dist 27 Member,Skip Bailey,339
+Sarpy,Precinct 62,PLS Dist 27 Member,SuAnn Witt,420
+Sarpy,Precinct 62,PLS Dist 27 Member,Patrick Vandagriff,279
+Sarpy,Precinct 62,PLS Dist 27 Member,Fred H. Tafoya,341
+Sarpy,Precinct 62,PLS Dist 27 Member,WRITE-IN,12
+Sarpy,Precinct 11,Springfield Platteview Bd Member,Kyle R Fisher,49
+Sarpy,Precinct 11,Springfield Platteview Bd Member,Brian Osborn,71
+Sarpy,Precinct 11,Springfield Platteview Bd Member,Cori S. Swanson,67
+Sarpy,Precinct 11,Springfield Platteview Bd Member,Brian H. Wichman,60
+Sarpy,Precinct 11,Springfield Platteview Bd Member,WRITE-IN,1
+Sarpy,Precinct 12,Springfield Platteview Bd Member,Kyle R Fisher,251
+Sarpy,Precinct 12,Springfield Platteview Bd Member,Brian Osborn,240
+Sarpy,Precinct 12,Springfield Platteview Bd Member,Cori S. Swanson,256
+Sarpy,Precinct 12,Springfield Platteview Bd Member,Brian H. Wichman,207
+Sarpy,Precinct 12,Springfield Platteview Bd Member,WRITE-IN,8
+Sarpy,Precinct 21,Springfield Platteview Bd Member,Kyle R Fisher,21
+Sarpy,Precinct 21,Springfield Platteview Bd Member,Brian Osborn,18
+Sarpy,Precinct 21,Springfield Platteview Bd Member,Cori S. Swanson,15
+Sarpy,Precinct 21,Springfield Platteview Bd Member,Brian H. Wichman,10
+Sarpy,Precinct 21,Springfield Platteview Bd Member,WRITE-IN,0
+Sarpy,Precinct 23,Springfield Platteview Bd Member,Kyle R Fisher,58
+Sarpy,Precinct 23,Springfield Platteview Bd Member,Brian Osborn,69
+Sarpy,Precinct 23,Springfield Platteview Bd Member,Cori S. Swanson,63
+Sarpy,Precinct 23,Springfield Platteview Bd Member,Brian H. Wichman,51
+Sarpy,Precinct 23,Springfield Platteview Bd Member,WRITE-IN,1
+Sarpy,Precinct 24,Springfield Platteview Bd Member,Kyle R Fisher,3
+Sarpy,Precinct 24,Springfield Platteview Bd Member,Brian Osborn,2
+Sarpy,Precinct 24,Springfield Platteview Bd Member,Cori S. Swanson,1
+Sarpy,Precinct 24,Springfield Platteview Bd Member,Brian H. Wichman,5
+Sarpy,Precinct 24,Springfield Platteview Bd Member,WRITE-IN,0
+Sarpy,Precinct 46,Springfield Platteview Bd Member,Kyle R Fisher,320
+Sarpy,Precinct 46,Springfield Platteview Bd Member,Brian Osborn,329
+Sarpy,Precinct 46,Springfield Platteview Bd Member,Cori S. Swanson,314
+Sarpy,Precinct 46,Springfield Platteview Bd Member,Brian H. Wichman,295
+Sarpy,Precinct 46,Springfield Platteview Bd Member,WRITE-IN,10
+Sarpy,Precinct 47,Springfield Platteview Bd Member,Kyle R Fisher,336
+Sarpy,Precinct 47,Springfield Platteview Bd Member,Brian Osborn,397
+Sarpy,Precinct 47,Springfield Platteview Bd Member,Cori S. Swanson,336
+Sarpy,Precinct 47,Springfield Platteview Bd Member,Brian H. Wichman,374
+Sarpy,Precinct 47,Springfield Platteview Bd Member,WRITE-IN,4
+Sarpy,Precinct 48,Springfield Platteview Bd Member,Kyle R Fisher,495
+Sarpy,Precinct 48,Springfield Platteview Bd Member,Brian Osborn,522
+Sarpy,Precinct 48,Springfield Platteview Bd Member,Cori S. Swanson,487
+Sarpy,Precinct 48,Springfield Platteview Bd Member,Brian H. Wichman,427
+Sarpy,Precinct 48,Springfield Platteview Bd Member,WRITE-IN,17
+Sarpy,Precinct 49,Springfield Platteview Bd Member,Kyle R Fisher,1
+Sarpy,Precinct 49,Springfield Platteview Bd Member,Brian Osborn,4
+Sarpy,Precinct 49,Springfield Platteview Bd Member,Cori S. Swanson,3
+Sarpy,Precinct 49,Springfield Platteview Bd Member,Brian H. Wichman,4
+Sarpy,Precinct 49,Springfield Platteview Bd Member,WRITE-IN,0
+Sarpy,Precinct 55,Springfield Platteview Bd Member,Kyle R Fisher,95
+Sarpy,Precinct 55,Springfield Platteview Bd Member,Brian Osborn,99
+Sarpy,Precinct 55,Springfield Platteview Bd Member,Cori S. Swanson,103
+Sarpy,Precinct 55,Springfield Platteview Bd Member,Brian H. Wichman,83
+Sarpy,Precinct 55,Springfield Platteview Bd Member,WRITE-IN,0
+Sarpy,Precinct 62,Springfield Platteview Bd Member,Kyle R Fisher,218
+Sarpy,Precinct 62,Springfield Platteview Bd Member,Brian Osborn,245
+Sarpy,Precinct 62,Springfield Platteview Bd Member,Cori S. Swanson,251
+Sarpy,Precinct 62,Springfield Platteview Bd Member,Brian H. Wichman,190
+Sarpy,Precinct 62,Springfield Platteview Bd Member,WRITE-IN,1
+Sarpy,Precinct 46,Gretna Dist 0037 School Bond,FOR such Bonds and tax,205
+Sarpy,Precinct 46,Gretna Dist 0037 School Bond,AGAINST such Bonds and tax,165
+Sarpy,Precinct 51,Gretna Dist 0037 School Bond,FOR such Bonds and tax,534
+Sarpy,Precinct 51,Gretna Dist 0037 School Bond,AGAINST such Bonds and tax,349
+Sarpy,Precinct 52,Gretna Dist 0037 School Bond,FOR such Bonds and tax,936
+Sarpy,Precinct 52,Gretna Dist 0037 School Bond,AGAINST such Bonds and tax,540
+Sarpy,Precinct 55,Gretna Dist 0037 School Bond,FOR such Bonds and tax,118
+Sarpy,Precinct 55,Gretna Dist 0037 School Bond,AGAINST such Bonds and tax,98
+Sarpy,Precinct 58,Gretna Dist 0037 School Bond,FOR such Bonds and tax,685
+Sarpy,Precinct 58,Gretna Dist 0037 School Bond,AGAINST such Bonds and tax,279
+Sarpy,Precinct 59,Gretna Dist 0037 School Bond,FOR such Bonds and tax,690
+Sarpy,Precinct 59,Gretna Dist 0037 School Bond,AGAINST such Bonds and tax,337
+Sarpy,Precinct 60,Gretna Dist 0037 School Bond,FOR such Bonds and tax,619
+Sarpy,Precinct 60,Gretna Dist 0037 School Bond,AGAINST such Bonds and tax,315
+Sarpy,Precinct 61,Gretna Dist 0037 School Bond,FOR such Bonds and tax,1673
+Sarpy,Precinct 61,Gretna Dist 0037 School Bond,AGAINST such Bonds and tax,908
+Sarpy,Precinct 1,Bellevue Mayor,David B Wees,236
+Sarpy,Precinct 1,Bellevue Mayor,Rusty Hike,363
+Sarpy,Precinct 1,Bellevue Mayor,WRITE-IN,11
+Sarpy,Precinct 2,Bellevue Mayor,David B Wees,193
+Sarpy,Precinct 2,Bellevue Mayor,Rusty Hike,550
+Sarpy,Precinct 2,Bellevue Mayor,WRITE-IN,6
+Sarpy,Precinct 3,Bellevue Mayor,David B Wees,264
+Sarpy,Precinct 3,Bellevue Mayor,Rusty Hike,524
+Sarpy,Precinct 3,Bellevue Mayor,WRITE-IN,18
+Sarpy,Precinct 4,Bellevue Mayor,David B Wees,310
+Sarpy,Precinct 4,Bellevue Mayor,Rusty Hike,672
+Sarpy,Precinct 4,Bellevue Mayor,WRITE-IN,15
+Sarpy,Precinct 5,Bellevue Mayor,David B Wees,257
+Sarpy,Precinct 5,Bellevue Mayor,Rusty Hike,552
+Sarpy,Precinct 5,Bellevue Mayor,WRITE-IN,11
+Sarpy,Precinct 6,Bellevue Mayor,David B Wees,277
+Sarpy,Precinct 6,Bellevue Mayor,Rusty Hike,691
+Sarpy,Precinct 6,Bellevue Mayor,WRITE-IN,5
+Sarpy,Precinct 7,Bellevue Mayor,David B Wees,267
+Sarpy,Precinct 7,Bellevue Mayor,Rusty Hike,558
+Sarpy,Precinct 7,Bellevue Mayor,WRITE-IN,19
+Sarpy,Precinct 8,Bellevue Mayor,David B Wees,66
+Sarpy,Precinct 8,Bellevue Mayor,Rusty Hike,163
+Sarpy,Precinct 8,Bellevue Mayor,WRITE-IN,5
+Sarpy,Precinct 9,Bellevue Mayor,David B Wees,250
+Sarpy,Precinct 9,Bellevue Mayor,Rusty Hike,514
+Sarpy,Precinct 9,Bellevue Mayor,WRITE-IN,3
+Sarpy,Precinct 10,Bellevue Mayor,David B Wees,165
+Sarpy,Precinct 10,Bellevue Mayor,Rusty Hike,465
+Sarpy,Precinct 10,Bellevue Mayor,WRITE-IN,7
+Sarpy,Precinct 11,Bellevue Mayor,David B Wees,200
+Sarpy,Precinct 11,Bellevue Mayor,Rusty Hike,426
+Sarpy,Precinct 11,Bellevue Mayor,WRITE-IN,9
+Sarpy,Precinct 13,Bellevue Mayor,David B Wees,376
+Sarpy,Precinct 13,Bellevue Mayor,Rusty Hike,958
+Sarpy,Precinct 13,Bellevue Mayor,WRITE-IN,8
+Sarpy,Precinct 16,Bellevue Mayor,David B Wees,526
+Sarpy,Precinct 16,Bellevue Mayor,Rusty Hike,473
+Sarpy,Precinct 16,Bellevue Mayor,WRITE-IN,10
+Sarpy,Precinct 17,Bellevue Mayor,David B Wees,497
+Sarpy,Precinct 17,Bellevue Mayor,Rusty Hike,520
+Sarpy,Precinct 17,Bellevue Mayor,WRITE-IN,17
+Sarpy,Precinct 18,Bellevue Mayor,David B Wees,295
+Sarpy,Precinct 18,Bellevue Mayor,Rusty Hike,440
+Sarpy,Precinct 18,Bellevue Mayor,WRITE-IN,7
+Sarpy,Precinct 19,Bellevue Mayor,David B Wees,183
+Sarpy,Precinct 19,Bellevue Mayor,Rusty Hike,318
+Sarpy,Precinct 19,Bellevue Mayor,WRITE-IN,4
+Sarpy,Precinct 20,Bellevue Mayor,David B Wees,256
+Sarpy,Precinct 20,Bellevue Mayor,Rusty Hike,342
+Sarpy,Precinct 20,Bellevue Mayor,WRITE-IN,4
+Sarpy,Precinct 21,Bellevue Mayor,David B Wees,207
+Sarpy,Precinct 21,Bellevue Mayor,Rusty Hike,389
+Sarpy,Precinct 21,Bellevue Mayor,WRITE-IN,9
+Sarpy,Precinct 22,Bellevue Mayor,David B Wees,305
+Sarpy,Precinct 22,Bellevue Mayor,Rusty Hike,571
+Sarpy,Precinct 22,Bellevue Mayor,WRITE-IN,8
+Sarpy,Precinct 24,Bellevue Mayor,David B Wees,93
+Sarpy,Precinct 24,Bellevue Mayor,Rusty Hike,204
+Sarpy,Precinct 24,Bellevue Mayor,WRITE-IN,4
+Sarpy,Precinct 25,Bellevue Mayor,David B Wees,165
+Sarpy,Precinct 25,Bellevue Mayor,Rusty Hike,371
+Sarpy,Precinct 25,Bellevue Mayor,WRITE-IN,3
+Sarpy,Precinct 26,Bellevue Mayor,David B Wees,154
+Sarpy,Precinct 26,Bellevue Mayor,Rusty Hike,340
+Sarpy,Precinct 26,Bellevue Mayor,WRITE-IN,0
+Sarpy,Precinct 23,Papillion Mayor,David P Black,345
+Sarpy,Precinct 23,Papillion Mayor,Autumn Sky Burns,124
+Sarpy,Precinct 23,Papillion Mayor,WRITE-IN,0
+Sarpy,Precinct 36,Papillion Mayor,David P Black,999
+Sarpy,Precinct 36,Papillion Mayor,Autumn Sky Burns,206
+Sarpy,Precinct 36,Papillion Mayor,WRITE-IN,3
+Sarpy,Precinct 37,Papillion Mayor,David P Black,775
+Sarpy,Precinct 37,Papillion Mayor,Autumn Sky Burns,168
+Sarpy,Precinct 37,Papillion Mayor,WRITE-IN,5
+Sarpy,Precinct 38,Papillion Mayor,David P Black,930
+Sarpy,Precinct 38,Papillion Mayor,Autumn Sky Burns,256
+Sarpy,Precinct 38,Papillion Mayor,WRITE-IN,7
+Sarpy,Precinct 39,Papillion Mayor,David P Black,1128
+Sarpy,Precinct 39,Papillion Mayor,Autumn Sky Burns,225
+Sarpy,Precinct 39,Papillion Mayor,WRITE-IN,3
+Sarpy,Precinct 40,Papillion Mayor,David P Black,870
+Sarpy,Precinct 40,Papillion Mayor,Autumn Sky Burns,256
+Sarpy,Precinct 40,Papillion Mayor,WRITE-IN,0
+Sarpy,Precinct 41,Papillion Mayor,David P Black,270
+Sarpy,Precinct 41,Papillion Mayor,Autumn Sky Burns,75
+Sarpy,Precinct 41,Papillion Mayor,WRITE-IN,2
+Sarpy,Precinct 42,Papillion Mayor,David P Black,923
+Sarpy,Precinct 42,Papillion Mayor,Autumn Sky Burns,281
+Sarpy,Precinct 42,Papillion Mayor,WRITE-IN,6
+Sarpy,Precinct 48,Papillion Mayor,David P Black,2
+Sarpy,Precinct 48,Papillion Mayor,Autumn Sky Burns,0
+Sarpy,Precinct 48,Papillion Mayor,WRITE-IN,0
+Sarpy,Precinct 49,Papillion Mayor,David P Black,251
+Sarpy,Precinct 49,Papillion Mayor,Autumn Sky Burns,53
+Sarpy,Precinct 49,Papillion Mayor,WRITE-IN,2
+Sarpy,Precinct 62,Papillion Mayor,David P Black,62
+Sarpy,Precinct 62,Papillion Mayor,Autumn Sky Burns,10
+Sarpy,Precinct 62,Papillion Mayor,WRITE-IN,0
+Sarpy,Precinct 47,Springfield Mayor,Robert Roseland,439
+Sarpy,Precinct 47,Springfield Mayor,Roy T Swenson,157
+Sarpy,Precinct 47,Springfield Mayor,WRITE-IN,2
+Sarpy,Precinct 5,Bellevue Council Wd 2,Bob Stinson,448
+Sarpy,Precinct 5,Bellevue Council Wd 2,John F. Hansen,324
+Sarpy,Precinct 5,Bellevue Council Wd 2,WRITE-IN,7
+Sarpy,Precinct 6,Bellevue Council Wd 2,Bob Stinson,509
+Sarpy,Precinct 6,Bellevue Council Wd 2,John F. Hansen,412
+Sarpy,Precinct 6,Bellevue Council Wd 2,WRITE-IN,10
+Sarpy,Precinct 8,Bellevue Council Wd 2,Bob Stinson,8
+Sarpy,Precinct 8,Bellevue Council Wd 2,John F. Hansen,3
+Sarpy,Precinct 8,Bellevue Council Wd 2,WRITE-IN,0
+Sarpy,Precinct 13,Bellevue Council Wd 2,Bob Stinson,689
+Sarpy,Precinct 13,Bellevue Council Wd 2,John F. Hansen,586
+Sarpy,Precinct 13,Bellevue Council Wd 2,WRITE-IN,12
+Sarpy,Precinct 22,Bellevue Council Wd 2,Bob Stinson,302
+Sarpy,Precinct 22,Bellevue Council Wd 2,John F. Hansen,272
+Sarpy,Precinct 22,Bellevue Council Wd 2,WRITE-IN,8
+Sarpy,Precinct 1,Bellevue Council Wd 4,Kathy Welch,499
+Sarpy,Precinct 1,Bellevue Council Wd 4,WRITE-IN,9
+Sarpy,Precinct 3,Bellevue Council Wd 4,Kathy Welch,631
+Sarpy,Precinct 3,Bellevue Council Wd 4,WRITE-IN,20
+Sarpy,Precinct 4,Bellevue Council Wd 4,Kathy Welch,805
+Sarpy,Precinct 4,Bellevue Council Wd 4,WRITE-IN,30
+Sarpy,Precinct 13,Bellevue Council Wd 4,Kathy Welch,3
+Sarpy,Precinct 13,Bellevue Council Wd 4,WRITE-IN,0
+Sarpy,Precinct 19,Bellevue Council Wd 4,Kathy Welch,4
+Sarpy,Precinct 19,Bellevue Council Wd 4,WRITE-IN,0
+Sarpy,Precinct 20,Bellevue Council Wd 4,Kathy Welch,485
+Sarpy,Precinct 20,Bellevue Council Wd 4,WRITE-IN,10
+Sarpy,Precinct 60,Gretna Council Wd 1,Jason C. Stahr,422
+Sarpy,Precinct 60,Gretna Council Wd 1,Richard Andrews,326
+Sarpy,Precinct 60,Gretna Council Wd 1,WRITE-IN,8
+Sarpy,Precinct 59,Gretna Council Wd 2,Billy Mendez,375
+Sarpy,Precinct 59,Gretna Council Wd 2,Bill Proctor,486
+Sarpy,Precinct 59,Gretna Council Wd 2,WRITE-IN,8
+Sarpy,Precinct 34,La Vista Council Wd 1,Kim J. Thomas,166
+Sarpy,Precinct 34,La Vista Council Wd 1,Klaus Lindner,85
+Sarpy,Precinct 34,La Vista Council Wd 1,WRITE-IN,1
+Sarpy,Precinct 35,La Vista Council Wd 1,Kim J. Thomas,507
+Sarpy,Precinct 35,La Vista Council Wd 1,Klaus Lindner,330
+Sarpy,Precinct 35,La Vista Council Wd 1,WRITE-IN,8
+Sarpy,Precinct 32,La Vista Council Wd 2,Nicolas Crawford,198
+Sarpy,Precinct 32,La Vista Council Wd 2,Terrilyn Quick,154
+Sarpy,Precinct 32,La Vista Council Wd 2,WRITE-IN,6
+Sarpy,Precinct 34,La Vista Council Wd 2,Nicolas Crawford,348
+Sarpy,Precinct 34,La Vista Council Wd 2,Terrilyn Quick,429
+Sarpy,Precinct 34,La Vista Council Wd 2,WRITE-IN,7
+Sarpy,Precinct 32,La Vista Council Wd 3,Alan W. Ronan,415
+Sarpy,Precinct 32,La Vista Council Wd 3,WRITE-IN,9
+Sarpy,Precinct 33,La Vista Council Wd 3,Alan W. Ronan,447
+Sarpy,Precinct 33,La Vista Council Wd 3,WRITE-IN,17
+Sarpy,Precinct 35,La Vista Council Wd 3,Alan W. Ronan,98
+Sarpy,Precinct 35,La Vista Council Wd 3,WRITE-IN,5
+Sarpy,Precinct 31,La Vista Council Wd 4,Kelly R. Sell,804
+Sarpy,Precinct 31,La Vista Council Wd 4,WRITE-IN,12
+Sarpy,Precinct 33,La Vista Council Wd 4,Kelly R. Sell,385
+Sarpy,Precinct 33,La Vista Council Wd 4,WRITE-IN,10
+Sarpy,Precinct 57,La Vista Council Wd 4,Kelly R. Sell,0
+Sarpy,Precinct 57,La Vista Council Wd 4,WRITE-IN,0
+Sarpy,Precinct 62,La Vista Council Wd 4,Kelly R. Sell,136
+Sarpy,Precinct 62,La Vista Council Wd 4,WRITE-IN,0
+Sarpy,Precinct 37,Papillion Council Wd 1,Gene Jaworski,391
+Sarpy,Precinct 37,Papillion Council Wd 1,Joseph B. Hunter,156
+Sarpy,Precinct 37,Papillion Council Wd 1,WRITE-IN,7
+Sarpy,Precinct 38,Papillion Council Wd 1,Gene Jaworski,498
+Sarpy,Precinct 38,Papillion Council Wd 1,Joseph B. Hunter,289
+Sarpy,Precinct 38,Papillion Council Wd 1,WRITE-IN,10
+Sarpy,Precinct 40,Papillion Council Wd 1,Gene Jaworski,128
+Sarpy,Precinct 40,Papillion Council Wd 1,Joseph B. Hunter,55
+Sarpy,Precinct 40,Papillion Council Wd 1,WRITE-IN,2
+Sarpy,Precinct 41,Papillion Council Wd 1,Gene Jaworski,173
+Sarpy,Precinct 41,Papillion Council Wd 1,Joseph B. Hunter,92
+Sarpy,Precinct 41,Papillion Council Wd 1,WRITE-IN,7
+Sarpy,Precinct 23,Papillion Council Wd 2,Steve Engberg,7
+Sarpy,Precinct 23,Papillion Council Wd 2,WRITE-IN,0
+Sarpy,Precinct 39,Papillion Council Wd 2,Steve Engberg,0
+Sarpy,Precinct 39,Papillion Council Wd 2,WRITE-IN,0
+Sarpy,Precinct 40,Papillion Council Wd 2,Steve Engberg,253
+Sarpy,Precinct 40,Papillion Council Wd 2,WRITE-IN,16
+Sarpy,Precinct 42,Papillion Council Wd 2,Steve Engberg,925
+Sarpy,Precinct 42,Papillion Council Wd 2,WRITE-IN,36
+Sarpy,Precinct 23,Papillion Council Wd 3,Troy Florance,130
+Sarpy,Precinct 23,Papillion Council Wd 3,Steve Sunde,277
+Sarpy,Precinct 23,Papillion Council Wd 3,WRITE-IN,3
+Sarpy,Precinct 39,Papillion Council Wd 3,Troy Florance,343
+Sarpy,Precinct 39,Papillion Council Wd 3,Steve Sunde,598
+Sarpy,Precinct 39,Papillion Council Wd 3,WRITE-IN,6
+Sarpy,Precinct 40,Papillion Council Wd 3,Troy Florance,41
+Sarpy,Precinct 40,Papillion Council Wd 3,Steve Sunde,118
+Sarpy,Precinct 40,Papillion Council Wd 3,WRITE-IN,0
+Sarpy,Precinct 48,Papillion Council Wd 3,Troy Florance,1
+Sarpy,Precinct 48,Papillion Council Wd 3,Steve Sunde,1
+Sarpy,Precinct 48,Papillion Council Wd 3,WRITE-IN,0
+Sarpy,Precinct 49,Papillion Council Wd 3,Troy Florance,95
+Sarpy,Precinct 49,Papillion Council Wd 3,Steve Sunde,167
+Sarpy,Precinct 49,Papillion Council Wd 3,WRITE-IN,2
+Sarpy,Precinct 62,Papillion Council Wd 3,Troy Florance,16
+Sarpy,Precinct 62,Papillion Council Wd 3,Steve Sunde,50
+Sarpy,Precinct 62,Papillion Council Wd 3,WRITE-IN,0
+Sarpy,Precinct 36,Papillion Council Wd 4,Tom Mumgaard,719
+Sarpy,Precinct 36,Papillion Council Wd 4,Brian Cerny,326
+Sarpy,Precinct 36,Papillion Council Wd 4,WRITE-IN,6
+Sarpy,Precinct 37,Papillion Council Wd 4,Tom Mumgaard,157
+Sarpy,Precinct 37,Papillion Council Wd 4,Brian Cerny,112
+Sarpy,Precinct 37,Papillion Council Wd 4,WRITE-IN,1
+Sarpy,Precinct 38,Papillion Council Wd 4,Tom Mumgaard,113
+Sarpy,Precinct 38,Papillion Council Wd 4,Brian Cerny,70
+Sarpy,Precinct 38,Papillion Council Wd 4,WRITE-IN,4
+Sarpy,Precinct 39,Papillion Council Wd 4,Tom Mumgaard,149
+Sarpy,Precinct 39,Papillion Council Wd 4,Brian Cerny,104
+Sarpy,Precinct 39,Papillion Council Wd 4,WRITE-IN,4
+Sarpy,Precinct 40,Papillion Council Wd 4,Tom Mumgaard,190
+Sarpy,Precinct 40,Papillion Council Wd 4,Brian Cerny,138
+Sarpy,Precinct 40,Papillion Council Wd 4,WRITE-IN,0
+Sarpy,Precinct 47,Springfield Council,Michael S. Herzog,401
+Sarpy,Precinct 47,Springfield Council,Chad C Nolte,431
+Sarpy,Precinct 47,Springfield Council,WRITE-IN,15
+Sarpy,Precinct 1,Initiative Measure 427,For,481
+Sarpy,Precinct 1,Initiative Measure 427,Against,289
+Sarpy,Precinct 2,Initiative Measure 427,For,419
+Sarpy,Precinct 2,Initiative Measure 427,Against,349
+Sarpy,Precinct 3,Initiative Measure 427,For,672
+Sarpy,Precinct 3,Initiative Measure 427,Against,486
+Sarpy,Precinct 4,Initiative Measure 427,For,599
+Sarpy,Precinct 4,Initiative Measure 427,Against,454
+Sarpy,Precinct 5,Initiative Measure 427,For,478
+Sarpy,Precinct 5,Initiative Measure 427,Against,348
+Sarpy,Precinct 6,Initiative Measure 427,For,604
+Sarpy,Precinct 6,Initiative Measure 427,Against,384
+Sarpy,Precinct 7,Initiative Measure 427,For,526
+Sarpy,Precinct 7,Initiative Measure 427,Against,321
+Sarpy,Precinct 8,Initiative Measure 427,For,459
+Sarpy,Precinct 8,Initiative Measure 427,Against,457
+Sarpy,Precinct 9,Initiative Measure 427,For,515
+Sarpy,Precinct 9,Initiative Measure 427,Against,307
+Sarpy,Precinct 10,Initiative Measure 427,For,366
+Sarpy,Precinct 10,Initiative Measure 427,Against,271
+Sarpy,Precinct 11,Initiative Measure 427,For,721
+Sarpy,Precinct 11,Initiative Measure 427,Against,666
+Sarpy,Precinct 12,Initiative Measure 427,For,644
+Sarpy,Precinct 12,Initiative Measure 427,Against,605
+Sarpy,Precinct 13,Initiative Measure 427,For,722
+Sarpy,Precinct 13,Initiative Measure 427,Against,642
+Sarpy,Precinct 16,Initiative Measure 427,For,618
+Sarpy,Precinct 16,Initiative Measure 427,Against,457
+Sarpy,Precinct 17,Initiative Measure 427,For,589
+Sarpy,Precinct 17,Initiative Measure 427,Against,480
+Sarpy,Precinct 18,Initiative Measure 427,For,481
+Sarpy,Precinct 18,Initiative Measure 427,Against,328
+Sarpy,Precinct 19,Initiative Measure 427,For,943
+Sarpy,Precinct 19,Initiative Measure 427,Against,859
+Sarpy,Precinct 20,Initiative Measure 427,For,713
+Sarpy,Precinct 20,Initiative Measure 427,Against,501
+Sarpy,Precinct 21,Initiative Measure 427,For,876
+Sarpy,Precinct 21,Initiative Measure 427,Against,897
+Sarpy,Precinct 22,Initiative Measure 427,For,595
+Sarpy,Precinct 22,Initiative Measure 427,Against,422
+Sarpy,Precinct 23,Initiative Measure 427,For,826
+Sarpy,Precinct 23,Initiative Measure 427,Against,870
+Sarpy,Precinct 24,Initiative Measure 427,For,437
+Sarpy,Precinct 24,Initiative Measure 427,Against,386
+Sarpy,Precinct 25,Initiative Measure 427,For,530
+Sarpy,Precinct 25,Initiative Measure 427,Against,324
+Sarpy,Precinct 26,Initiative Measure 427,For,574
+Sarpy,Precinct 26,Initiative Measure 427,Against,457
+Sarpy,Precinct 31,Initiative Measure 427,For,1089
+Sarpy,Precinct 31,Initiative Measure 427,Against,984
+Sarpy,Precinct 32,Initiative Measure 427,For,557
+Sarpy,Precinct 32,Initiative Measure 427,Against,420
+Sarpy,Precinct 33,Initiative Measure 427,For,705
+Sarpy,Precinct 33,Initiative Measure 427,Against,455
+Sarpy,Precinct 34,Initiative Measure 427,For,769
+Sarpy,Precinct 34,Initiative Measure 427,Against,448
+Sarpy,Precinct 35,Initiative Measure 427,For,641
+Sarpy,Precinct 35,Initiative Measure 427,Against,494
+Sarpy,Precinct 36,Initiative Measure 427,For,597
+Sarpy,Precinct 36,Initiative Measure 427,Against,625
+Sarpy,Precinct 37,Initiative Measure 427,For,1029
+Sarpy,Precinct 37,Initiative Measure 427,Against,920
+Sarpy,Precinct 38,Initiative Measure 427,For,686
+Sarpy,Precinct 38,Initiative Measure 427,Against,502
+Sarpy,Precinct 39,Initiative Measure 427,For,708
+Sarpy,Precinct 39,Initiative Measure 427,Against,643
+Sarpy,Precinct 40,Initiative Measure 427,For,600
+Sarpy,Precinct 40,Initiative Measure 427,Against,558
+Sarpy,Precinct 41,Initiative Measure 427,For,830
+Sarpy,Precinct 41,Initiative Measure 427,Against,780
+Sarpy,Precinct 42,Initiative Measure 427,For,674
+Sarpy,Precinct 42,Initiative Measure 427,Against,533
+Sarpy,Precinct 46,Initiative Measure 427,For,374
+Sarpy,Precinct 46,Initiative Measure 427,Against,592
+Sarpy,Precinct 47,Initiative Measure 427,For,296
+Sarpy,Precinct 47,Initiative Measure 427,Against,311
+Sarpy,Precinct 48,Initiative Measure 427,For,809
+Sarpy,Precinct 48,Initiative Measure 427,Against,837
+Sarpy,Precinct 49,Initiative Measure 427,For,720
+Sarpy,Precinct 49,Initiative Measure 427,Against,657
+Sarpy,Precinct 51,Initiative Measure 427,For,1004
+Sarpy,Precinct 51,Initiative Measure 427,Against,1061
+Sarpy,Precinct 52,Initiative Measure 427,For,989
+Sarpy,Precinct 52,Initiative Measure 427,Against,886
+Sarpy,Precinct 53,Initiative Measure 427,For,846
+Sarpy,Precinct 53,Initiative Measure 427,Against,637
+Sarpy,Precinct 54,Initiative Measure 427,For,765
+Sarpy,Precinct 54,Initiative Measure 427,Against,651
+Sarpy,Precinct 55,Initiative Measure 427,For,892
+Sarpy,Precinct 55,Initiative Measure 427,Against,762
+Sarpy,Precinct 56,Initiative Measure 427,For,589
+Sarpy,Precinct 56,Initiative Measure 427,Against,526
+Sarpy,Precinct 57,Initiative Measure 427,For,622
+Sarpy,Precinct 57,Initiative Measure 427,Against,414
+Sarpy,Precinct 58,Initiative Measure 427,For,435
+Sarpy,Precinct 58,Initiative Measure 427,Against,502
+Sarpy,Precinct 59,Initiative Measure 427,For,477
+Sarpy,Precinct 59,Initiative Measure 427,Against,543
+Sarpy,Precinct 60,Initiative Measure 427,For,482
+Sarpy,Precinct 60,Initiative Measure 427,Against,438
+Sarpy,Precinct 61,Initiative Measure 427,For,1204
+Sarpy,Precinct 61,Initiative Measure 427,Against,1334
+Sarpy,Precinct 62,Initiative Measure 427,For,747
+Sarpy,Precinct 62,Initiative Measure 427,Against,604

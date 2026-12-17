@@ -1,0 +1,729 @@
+county,precinct,contest,candidate,votes
+Cass,Tipton,President,Ben Carson [REP],13
+Cass,Tipton,President,Ted Cruz [REP],61
+Cass,Tipton,President,John R. Kasich [REP],16
+Cass,Tipton,President,Marco Rubio [REP],6
+Cass,Tipton,President,Donald J. Trump [REP],119
+Cass,Tipton,President,WRITE-IN [REP],5
+Cass,McKelverly,President,Ben Carson [REP],1
+Cass,McKelverly,President,Ted Cruz [REP],8
+Cass,McKelverly,President,John R. Kasich [REP],2
+Cass,McKelverly,President,Marco Rubio [REP],2
+Cass,McKelverly,President,Donald J. Trump [REP],28
+Cass,McKelverly,President,WRITE-IN [REP],1
+Cass,Salt Creek,President,Ben Carson [REP],4
+Cass,Salt Creek,President,Ted Cruz [REP],11
+Cass,Salt Creek,President,John R. Kasich [REP],2
+Cass,Salt Creek,President,Marco Rubio [REP],3
+Cass,Salt Creek,President,Donald J. Trump [REP],60
+Cass,Salt Creek,President,WRITE-IN [REP],1
+Cass,Stove Creek,President,Ben Carson [REP],6
+Cass,Stove Creek,President,Ted Cruz [REP],26
+Cass,Stove Creek,President,John R. Kasich [REP],15
+Cass,Stove Creek,President,Marco Rubio [REP],5
+Cass,Stove Creek,President,Donald J. Trump [REP],65
+Cass,Stove Creek,President,WRITE-IN [REP],1
+Cass,Murdock,President,Ben Carson [REP],4
+Cass,Murdock,President,Ted Cruz [REP],23
+Cass,Murdock,President,John R. Kasich [REP],10
+Cass,Murdock,President,Marco Rubio [REP],1
+Cass,Murdock,President,Donald J. Trump [REP],35
+Cass,Murdock,President,WRITE-IN [REP],0
+Cass,South Bend,President,Ben Carson [REP],6
+Cass,South Bend,President,Ted Cruz [REP],21
+Cass,South Bend,President,John R. Kasich [REP],14
+Cass,South Bend,President,Marco Rubio [REP],5
+Cass,South Bend,President,Donald J. Trump [REP],84
+Cass,South Bend,President,WRITE-IN [REP],4
+Cass,Center,President,Ben Carson [REP],4
+Cass,Center,President,Ted Cruz [REP],20
+Cass,Center,President,John R. Kasich [REP],9
+Cass,Center,President,Marco Rubio [REP],0
+Cass,Center,President,Donald J. Trump [REP],40
+Cass,Center,President,WRITE-IN [REP],0
+Cass,East Louisville,President,Ben Carson [REP],2
+Cass,East Louisville,President,Ted Cruz [REP],20
+Cass,East Louisville,President,John R. Kasich [REP],8
+Cass,East Louisville,President,Marco Rubio [REP],0
+Cass,East Louisville,President,Donald J. Trump [REP],50
+Cass,East Louisville,President,WRITE-IN [REP],3
+Cass,West Louisville,President,Ben Carson [REP],4
+Cass,West Louisville,President,Ted Cruz [REP],30
+Cass,West Louisville,President,John R. Kasich [REP],6
+Cass,West Louisville,President,Marco Rubio [REP],2
+Cass,West Louisville,President,Donald J. Trump [REP],68
+Cass,West Louisville,President,WRITE-IN [REP],0
+Cass,Avoca,President,Ben Carson [REP],4
+Cass,Avoca,President,Ted Cruz [REP],20
+Cass,Avoca,President,John R. Kasich [REP],4
+Cass,Avoca,President,Marco Rubio [REP],1
+Cass,Avoca,President,Donald J. Trump [REP],31
+Cass,Avoca,President,WRITE-IN [REP],1
+Cass,Mount Pleasant,President,Ben Carson [REP],2
+Cass,Mount Pleasant,President,Ted Cruz [REP],8
+Cass,Mount Pleasant,President,John R. Kasich [REP],5
+Cass,Mount Pleasant,President,Marco Rubio [REP],1
+Cass,Mount Pleasant,President,Donald J. Trump [REP],11
+Cass,Mount Pleasant,President,WRITE-IN [REP],1
+Cass,Eight Mile Grove,President,Ben Carson [REP],12
+Cass,Eight Mile Grove,President,Ted Cruz [REP],23
+Cass,Eight Mile Grove,President,John R. Kasich [REP],14
+Cass,Eight Mile Grove,President,Marco Rubio [REP],5
+Cass,Eight Mile Grove,President,Donald J. Trump [REP],80
+Cass,Eight Mile Grove,President,WRITE-IN [REP],0
+Cass,Nehawka,President,Ben Carson [REP],1
+Cass,Nehawka,President,Ted Cruz [REP],9
+Cass,Nehawka,President,John R. Kasich [REP],4
+Cass,Nehawka,President,Marco Rubio [REP],1
+Cass,Nehawka,President,Donald J. Trump [REP],18
+Cass,Nehawka,President,WRITE-IN [REP],1
+Cass,Liberty,President,Ben Carson [REP],2
+Cass,Liberty,President,Ted Cruz [REP],21
+Cass,Liberty,President,John R. Kasich [REP],7
+Cass,Liberty,President,Marco Rubio [REP],2
+Cass,Liberty,President,Donald J. Trump [REP],51
+Cass,Liberty,President,WRITE-IN [REP],1
+Cass,North Rock Bluff,President,Ben Carson [REP],5
+Cass,North Rock Bluff,President,Ted Cruz [REP],28
+Cass,North Rock Bluff,President,John R. Kasich [REP],11
+Cass,North Rock Bluff,President,Marco Rubio [REP],6
+Cass,North Rock Bluff,President,Donald J. Trump [REP],90
+Cass,North Rock Bluff,President,WRITE-IN [REP],1
+Cass,South Rock Bluff,President,Ben Carson [REP],7
+Cass,South Rock Bluff,President,Ted Cruz [REP],37
+Cass,South Rock Bluff,President,John R. Kasich [REP],25
+Cass,South Rock Bluff,President,Marco Rubio [REP],5
+Cass,South Rock Bluff,President,Donald J. Trump [REP],167
+Cass,South Rock Bluff,President,WRITE-IN [REP],4
+Cass,West Rock Bluff,President,Ben Carson [REP],3
+Cass,West Rock Bluff,President,Ted Cruz [REP],31
+Cass,West Rock Bluff,President,John R. Kasich [REP],10
+Cass,West Rock Bluff,President,Marco Rubio [REP],5
+Cass,West Rock Bluff,President,Donald J. Trump [REP],52
+Cass,West Rock Bluff,President,WRITE-IN [REP],2
+Cass,North Plattsmouth,President,Ben Carson [REP],14
+Cass,North Plattsmouth,President,Ted Cruz [REP],64
+Cass,North Plattsmouth,President,John R. Kasich [REP],39
+Cass,North Plattsmouth,President,Marco Rubio [REP],11
+Cass,North Plattsmouth,President,Donald J. Trump [REP],198
+Cass,North Plattsmouth,President,WRITE-IN [REP],6
+Cass,South Plattsmouth,President,Ben Carson [REP],7
+Cass,South Plattsmouth,President,Ted Cruz [REP],52
+Cass,South Plattsmouth,President,John R. Kasich [REP],29
+Cass,South Plattsmouth,President,Marco Rubio [REP],4
+Cass,South Plattsmouth,President,Donald J. Trump [REP],140
+Cass,South Plattsmouth,President,WRITE-IN [REP],2
+Cass,Weeping Water Ward 1,President,Ben Carson [REP],4
+Cass,Weeping Water Ward 1,President,Ted Cruz [REP],12
+Cass,Weeping Water Ward 1,President,John R. Kasich [REP],4
+Cass,Weeping Water Ward 1,President,Marco Rubio [REP],3
+Cass,Weeping Water Ward 1,President,Donald J. Trump [REP],39
+Cass,Weeping Water Ward 1,President,WRITE-IN [REP],1
+Cass,Weeping Water Ward 2,President,Ben Carson [REP],3
+Cass,Weeping Water Ward 2,President,Ted Cruz [REP],8
+Cass,Weeping Water Ward 2,President,John R. Kasich [REP],4
+Cass,Weeping Water Ward 2,President,Marco Rubio [REP],0
+Cass,Weeping Water Ward 2,President,Donald J. Trump [REP],36
+Cass,Weeping Water Ward 2,President,WRITE-IN [REP],1
+Cass,1st. Ward 1st. Precinct,President,Ben Carson [REP],2
+Cass,1st. Ward 1st. Precinct,President,Ted Cruz [REP],18
+Cass,1st. Ward 1st. Precinct,President,John R. Kasich [REP],6
+Cass,1st. Ward 1st. Precinct,President,Marco Rubio [REP],2
+Cass,1st. Ward 1st. Precinct,President,Donald J. Trump [REP],55
+Cass,1st. Ward 1st. Precinct,President,WRITE-IN [REP],2
+Cass,1st. Ward 2nd. Precinct,President,Ben Carson [REP],4
+Cass,1st. Ward 2nd. Precinct,President,Ted Cruz [REP],18
+Cass,1st. Ward 2nd. Precinct,President,John R. Kasich [REP],11
+Cass,1st. Ward 2nd. Precinct,President,Marco Rubio [REP],4
+Cass,1st. Ward 2nd. Precinct,President,Donald J. Trump [REP],40
+Cass,1st. Ward 2nd. Precinct,President,WRITE-IN [REP],3
+Cass,2nd. Ward 1st. Precinct,President,Ben Carson [REP],5
+Cass,2nd. Ward 1st. Precinct,President,Ted Cruz [REP],20
+Cass,2nd. Ward 1st. Precinct,President,John R. Kasich [REP],6
+Cass,2nd. Ward 1st. Precinct,President,Marco Rubio [REP],2
+Cass,2nd. Ward 1st. Precinct,President,Donald J. Trump [REP],60
+Cass,2nd. Ward 1st. Precinct,President,WRITE-IN [REP],1
+Cass,2nd. Ward 2nd. Precinct,President,Ben Carson [REP],2
+Cass,2nd. Ward 2nd. Precinct,President,Ted Cruz [REP],27
+Cass,2nd. Ward 2nd. Precinct,President,John R. Kasich [REP],5
+Cass,2nd. Ward 2nd. Precinct,President,Marco Rubio [REP],0
+Cass,2nd. Ward 2nd. Precinct,President,Donald J. Trump [REP],42
+Cass,2nd. Ward 2nd. Precinct,President,WRITE-IN [REP],0
+Cass,3rd. Ward 1st. Precinct,President,Ben Carson [REP],5
+Cass,3rd. Ward 1st. Precinct,President,Ted Cruz [REP],19
+Cass,3rd. Ward 1st. Precinct,President,John R. Kasich [REP],5
+Cass,3rd. Ward 1st. Precinct,President,Marco Rubio [REP],2
+Cass,3rd. Ward 1st. Precinct,President,Donald J. Trump [REP],47
+Cass,3rd. Ward 1st. Precinct,President,WRITE-IN [REP],0
+Cass,3rd. Ward 2nd. Precinct,President,Ben Carson [REP],4
+Cass,3rd. Ward 2nd. Precinct,President,Ted Cruz [REP],13
+Cass,3rd. Ward 2nd. Precinct,President,John R. Kasich [REP],5
+Cass,3rd. Ward 2nd. Precinct,President,Marco Rubio [REP],1
+Cass,3rd. Ward 2nd. Precinct,President,Donald J. Trump [REP],43
+Cass,3rd. Ward 2nd. Precinct,President,WRITE-IN [REP],1
+Cass,4th. Ward 1st. Precinct,President,Ben Carson [REP],4
+Cass,4th. Ward 1st. Precinct,President,Ted Cruz [REP],9
+Cass,4th. Ward 1st. Precinct,President,John R. Kasich [REP],3
+Cass,4th. Ward 1st. Precinct,President,Marco Rubio [REP],2
+Cass,4th. Ward 1st. Precinct,President,Donald J. Trump [REP],27
+Cass,4th. Ward 1st. Precinct,President,WRITE-IN [REP],0
+Cass,4th. Ward 2nd. Precinct,President,Ben Carson [REP],4
+Cass,4th. Ward 2nd. Precinct,President,Ted Cruz [REP],17
+Cass,4th. Ward 2nd. Precinct,President,John R. Kasich [REP],4
+Cass,4th. Ward 2nd. Precinct,President,Marco Rubio [REP],3
+Cass,4th. Ward 2nd. Precinct,President,Donald J. Trump [REP],37
+Cass,4th. Ward 2nd. Precinct,President,WRITE-IN [REP],1
+Cass,Tipton,Representative in Congress 1,Jeff Fortenberry [REP],204
+Cass,Tipton,Representative in Congress 1,WRITE-IN [REP],6
+Cass,McKelverly,Representative in Congress 1,Jeff Fortenberry [REP],39
+Cass,McKelverly,Representative in Congress 1,WRITE-IN [REP],1
+Cass,Salt Creek,Representative in Congress 1,Jeff Fortenberry [REP],74
+Cass,Salt Creek,Representative in Congress 1,WRITE-IN [REP],4
+Cass,Stove Creek,Representative in Congress 1,Jeff Fortenberry [REP],113
+Cass,Stove Creek,Representative in Congress 1,WRITE-IN [REP],0
+Cass,Murdock,Representative in Congress 1,Jeff Fortenberry [REP],74
+Cass,Murdock,Representative in Congress 1,WRITE-IN [REP],2
+Cass,South Bend,Representative in Congress 1,Jeff Fortenberry [REP],123
+Cass,South Bend,Representative in Congress 1,WRITE-IN [REP],2
+Cass,Center,Representative in Congress 1,Jeff Fortenberry [REP],70
+Cass,Center,Representative in Congress 1,WRITE-IN [REP],1
+Cass,East Louisville,Representative in Congress 1,Jeff Fortenberry [REP],72
+Cass,East Louisville,Representative in Congress 1,WRITE-IN [REP],2
+Cass,West Louisville,Representative in Congress 1,Jeff Fortenberry [REP],97
+Cass,West Louisville,Representative in Congress 1,WRITE-IN [REP],4
+Cass,Avoca,Representative in Congress 1,Jeff Fortenberry [REP],58
+Cass,Avoca,Representative in Congress 1,WRITE-IN [REP],0
+Cass,Mount Pleasant,Representative in Congress 1,Jeff Fortenberry [REP],25
+Cass,Mount Pleasant,Representative in Congress 1,WRITE-IN [REP],0
+Cass,Eight Mile Grove,Representative in Congress 1,Jeff Fortenberry [REP],117
+Cass,Eight Mile Grove,Representative in Congress 1,WRITE-IN [REP],1
+Cass,Nehawka,Representative in Congress 1,Jeff Fortenberry [REP],32
+Cass,Nehawka,Representative in Congress 1,WRITE-IN [REP],0
+Cass,Liberty,Representative in Congress 1,Jeff Fortenberry [REP],75
+Cass,Liberty,Representative in Congress 1,WRITE-IN [REP],2
+Cass,North Rock Bluff,Representative in Congress 1,Jeff Fortenberry [REP],130
+Cass,North Rock Bluff,Representative in Congress 1,WRITE-IN [REP],0
+Cass,South Rock Bluff,Representative in Congress 1,Jeff Fortenberry [REP],211
+Cass,South Rock Bluff,Representative in Congress 1,WRITE-IN [REP],5
+Cass,West Rock Bluff,Representative in Congress 1,Jeff Fortenberry [REP],96
+Cass,West Rock Bluff,Representative in Congress 1,WRITE-IN [REP],3
+Cass,North Plattsmouth,Representative in Congress 1,Jeff Fortenberry [REP],303
+Cass,North Plattsmouth,Representative in Congress 1,WRITE-IN [REP],4
+Cass,South Plattsmouth,Representative in Congress 1,Jeff Fortenberry [REP],212
+Cass,South Plattsmouth,Representative in Congress 1,WRITE-IN [REP],3
+Cass,Weeping Water Ward 1,Representative in Congress 1,Jeff Fortenberry [REP],57
+Cass,Weeping Water Ward 1,Representative in Congress 1,WRITE-IN [REP],0
+Cass,Weeping Water Ward 2,Representative in Congress 1,Jeff Fortenberry [REP],52
+Cass,Weeping Water Ward 2,Representative in Congress 1,WRITE-IN [REP],1
+Cass,1st. Ward 1st. Precinct,Representative in Congress 1,Jeff Fortenberry [REP],74
+Cass,1st. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [REP],2
+Cass,1st. Ward 2nd. Precinct,Representative in Congress 1,Jeff Fortenberry [REP],71
+Cass,1st. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [REP],1
+Cass,2nd. Ward 1st. Precinct,Representative in Congress 1,Jeff Fortenberry [REP],86
+Cass,2nd. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [REP],1
+Cass,2nd. Ward 2nd. Precinct,Representative in Congress 1,Jeff Fortenberry [REP],69
+Cass,2nd. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [REP],0
+Cass,3rd. Ward 1st. Precinct,Representative in Congress 1,Jeff Fortenberry [REP],74
+Cass,3rd. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [REP],2
+Cass,3rd. Ward 2nd. Precinct,Representative in Congress 1,Jeff Fortenberry [REP],64
+Cass,3rd. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [REP],0
+Cass,4th. Ward 1st. Precinct,Representative in Congress 1,Jeff Fortenberry [REP],41
+Cass,4th. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [REP],1
+Cass,4th. Ward 2nd. Precinct,Representative in Congress 1,Jeff Fortenberry [REP],55
+Cass,4th. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [REP],2
+Cass,Nonpartisan Partisan,Representative in Congress 1,Jeff Fortenberry [REP],38
+Cass,Nonpartisan Partisan,Representative in Congress 1,WRITE-IN [REP],1
+Cass,Tipton,President,Hillary Clinton [DEM],37
+Cass,Tipton,President,Bernie Sanders [DEM],32
+Cass,Tipton,President,WRITE-IN [DEM],3
+Cass,McKelverly,President,Hillary Clinton [DEM],11
+Cass,McKelverly,President,Bernie Sanders [DEM],14
+Cass,McKelverly,President,WRITE-IN [DEM],0
+Cass,Salt Creek,President,Hillary Clinton [DEM],29
+Cass,Salt Creek,President,Bernie Sanders [DEM],17
+Cass,Salt Creek,President,WRITE-IN [DEM],2
+Cass,Stove Creek,President,Hillary Clinton [DEM],24
+Cass,Stove Creek,President,Bernie Sanders [DEM],31
+Cass,Stove Creek,President,WRITE-IN [DEM],2
+Cass,Murdock,President,Hillary Clinton [DEM],16
+Cass,Murdock,President,Bernie Sanders [DEM],9
+Cass,Murdock,President,WRITE-IN [DEM],1
+Cass,South Bend,President,Hillary Clinton [DEM],23
+Cass,South Bend,President,Bernie Sanders [DEM],11
+Cass,South Bend,President,WRITE-IN [DEM],0
+Cass,Center,President,Hillary Clinton [DEM],11
+Cass,Center,President,Bernie Sanders [DEM],15
+Cass,Center,President,WRITE-IN [DEM],2
+Cass,East Louisville,President,Hillary Clinton [DEM],23
+Cass,East Louisville,President,Bernie Sanders [DEM],16
+Cass,East Louisville,President,WRITE-IN [DEM],0
+Cass,West Louisville,President,Hillary Clinton [DEM],31
+Cass,West Louisville,President,Bernie Sanders [DEM],25
+Cass,West Louisville,President,WRITE-IN [DEM],2
+Cass,Avoca,President,Hillary Clinton [DEM],10
+Cass,Avoca,President,Bernie Sanders [DEM],9
+Cass,Avoca,President,WRITE-IN [DEM],1
+Cass,Mount Pleasant,President,Hillary Clinton [DEM],6
+Cass,Mount Pleasant,President,Bernie Sanders [DEM],3
+Cass,Mount Pleasant,President,WRITE-IN [DEM],0
+Cass,Eight Mile Grove,President,Hillary Clinton [DEM],20
+Cass,Eight Mile Grove,President,Bernie Sanders [DEM],20
+Cass,Eight Mile Grove,President,WRITE-IN [DEM],0
+Cass,Nehawka,President,Hillary Clinton [DEM],4
+Cass,Nehawka,President,Bernie Sanders [DEM],10
+Cass,Nehawka,President,WRITE-IN [DEM],1
+Cass,Liberty,President,Hillary Clinton [DEM],8
+Cass,Liberty,President,Bernie Sanders [DEM],15
+Cass,Liberty,President,WRITE-IN [DEM],4
+Cass,North Rock Bluff,President,Hillary Clinton [DEM],17
+Cass,North Rock Bluff,President,Bernie Sanders [DEM],15
+Cass,North Rock Bluff,President,WRITE-IN [DEM],2
+Cass,South Rock Bluff,President,Hillary Clinton [DEM],24
+Cass,South Rock Bluff,President,Bernie Sanders [DEM],27
+Cass,South Rock Bluff,President,WRITE-IN [DEM],3
+Cass,West Rock Bluff,President,Hillary Clinton [DEM],19
+Cass,West Rock Bluff,President,Bernie Sanders [DEM],14
+Cass,West Rock Bluff,President,WRITE-IN [DEM],2
+Cass,North Plattsmouth,President,Hillary Clinton [DEM],37
+Cass,North Plattsmouth,President,Bernie Sanders [DEM],54
+Cass,North Plattsmouth,President,WRITE-IN [DEM],2
+Cass,South Plattsmouth,President,Hillary Clinton [DEM],22
+Cass,South Plattsmouth,President,Bernie Sanders [DEM],29
+Cass,South Plattsmouth,President,WRITE-IN [DEM],1
+Cass,Weeping Water Ward 1,President,Hillary Clinton [DEM],20
+Cass,Weeping Water Ward 1,President,Bernie Sanders [DEM],21
+Cass,Weeping Water Ward 1,President,WRITE-IN [DEM],0
+Cass,Weeping Water Ward 2,President,Hillary Clinton [DEM],20
+Cass,Weeping Water Ward 2,President,Bernie Sanders [DEM],25
+Cass,Weeping Water Ward 2,President,WRITE-IN [DEM],0
+Cass,1st. Ward 1st. Precinct,President,Hillary Clinton [DEM],24
+Cass,1st. Ward 1st. Precinct,President,Bernie Sanders [DEM],26
+Cass,1st. Ward 1st. Precinct,President,WRITE-IN [DEM],3
+Cass,1st. Ward 2nd. Precinct,President,Hillary Clinton [DEM],23
+Cass,1st. Ward 2nd. Precinct,President,Bernie Sanders [DEM],14
+Cass,1st. Ward 2nd. Precinct,President,WRITE-IN [DEM],2
+Cass,2nd. Ward 1st. Precinct,President,Hillary Clinton [DEM],27
+Cass,2nd. Ward 1st. Precinct,President,Bernie Sanders [DEM],25
+Cass,2nd. Ward 1st. Precinct,President,WRITE-IN [DEM],3
+Cass,2nd. Ward 2nd. Precinct,President,Hillary Clinton [DEM],24
+Cass,2nd. Ward 2nd. Precinct,President,Bernie Sanders [DEM],20
+Cass,2nd. Ward 2nd. Precinct,President,WRITE-IN [DEM],3
+Cass,3rd. Ward 1st. Precinct,President,Hillary Clinton [DEM],14
+Cass,3rd. Ward 1st. Precinct,President,Bernie Sanders [DEM],11
+Cass,3rd. Ward 1st. Precinct,President,WRITE-IN [DEM],2
+Cass,3rd. Ward 2nd. Precinct,President,Hillary Clinton [DEM],9
+Cass,3rd. Ward 2nd. Precinct,President,Bernie Sanders [DEM],20
+Cass,3rd. Ward 2nd. Precinct,President,WRITE-IN [DEM],2
+Cass,4th. Ward 1st. Precinct,President,Hillary Clinton [DEM],9
+Cass,4th. Ward 1st. Precinct,President,Bernie Sanders [DEM],16
+Cass,4th. Ward 1st. Precinct,President,WRITE-IN [DEM],1
+Cass,4th. Ward 2nd. Precinct,President,Hillary Clinton [DEM],23
+Cass,4th. Ward 2nd. Precinct,President,Bernie Sanders [DEM],16
+Cass,4th. Ward 2nd. Precinct,President,WRITE-IN [DEM],0
+Cass,Nonpartisan Partisan,President,Hillary Clinton [DEM],0
+Cass,Nonpartisan Partisan,President,Bernie Sanders [DEM],0
+Cass,Nonpartisan Partisan,President,WRITE-IN [DEM],0
+Cass,Tipton,Representative in Congress 1,Daniel M. Wik [DEM],53
+Cass,Tipton,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,McKelverly,Representative in Congress 1,Daniel M. Wik [DEM],17
+Cass,McKelverly,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,Salt Creek,Representative in Congress 1,Daniel M. Wik [DEM],34
+Cass,Salt Creek,Representative in Congress 1,WRITE-IN [DEM],3
+Cass,Stove Creek,Representative in Congress 1,Daniel M. Wik [DEM],39
+Cass,Stove Creek,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,Murdock,Representative in Congress 1,Daniel M. Wik [DEM],15
+Cass,Murdock,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,South Bend,Representative in Congress 1,Daniel M. Wik [DEM],23
+Cass,South Bend,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,Center,Representative in Congress 1,Daniel M. Wik [DEM],18
+Cass,Center,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,East Louisville,Representative in Congress 1,Daniel M. Wik [DEM],37
+Cass,East Louisville,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,West Louisville,Representative in Congress 1,Daniel M. Wik [DEM],49
+Cass,West Louisville,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,Avoca,Representative in Congress 1,Daniel M. Wik [DEM],17
+Cass,Avoca,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,Mount Pleasant,Representative in Congress 1,Daniel M. Wik [DEM],5
+Cass,Mount Pleasant,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,Eight Mile Grove,Representative in Congress 1,Daniel M. Wik [DEM],31
+Cass,Eight Mile Grove,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,Nehawka,Representative in Congress 1,Daniel M. Wik [DEM],8
+Cass,Nehawka,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,Liberty,Representative in Congress 1,Daniel M. Wik [DEM],21
+Cass,Liberty,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,North Rock Bluff,Representative in Congress 1,Daniel M. Wik [DEM],31
+Cass,North Rock Bluff,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,South Rock Bluff,Representative in Congress 1,Daniel M. Wik [DEM],46
+Cass,South Rock Bluff,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,West Rock Bluff,Representative in Congress 1,Daniel M. Wik [DEM],30
+Cass,West Rock Bluff,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,North Plattsmouth,Representative in Congress 1,Daniel M. Wik [DEM],81
+Cass,North Plattsmouth,Representative in Congress 1,WRITE-IN [DEM],2
+Cass,South Plattsmouth,Representative in Congress 1,Daniel M. Wik [DEM],36
+Cass,South Plattsmouth,Representative in Congress 1,WRITE-IN [DEM],2
+Cass,Weeping Water Ward 1,Representative in Congress 1,Daniel M. Wik [DEM],27
+Cass,Weeping Water Ward 1,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,Weeping Water Ward 2,Representative in Congress 1,Daniel M. Wik [DEM],30
+Cass,Weeping Water Ward 2,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,1st. Ward 1st. Precinct,Representative in Congress 1,Daniel M. Wik [DEM],39
+Cass,1st. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [DEM],2
+Cass,1st. Ward 2nd. Precinct,Representative in Congress 1,Daniel M. Wik [DEM],29
+Cass,1st. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,2nd. Ward 1st. Precinct,Representative in Congress 1,Daniel M. Wik [DEM],45
+Cass,2nd. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,2nd. Ward 2nd. Precinct,Representative in Congress 1,Daniel M. Wik [DEM],34
+Cass,2nd. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,3rd. Ward 1st. Precinct,Representative in Congress 1,Daniel M. Wik [DEM],24
+Cass,3rd. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,3rd. Ward 2nd. Precinct,Representative in Congress 1,Daniel M. Wik [DEM],23
+Cass,3rd. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [DEM],1
+Cass,4th. Ward 1st. Precinct,Representative in Congress 1,Daniel M. Wik [DEM],19
+Cass,4th. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [DEM],4
+Cass,4th. Ward 2nd. Precinct,Representative in Congress 1,Daniel M. Wik [DEM],28
+Cass,4th. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,Nonpartisan Partisan,Representative in Congress 1,Daniel M. Wik [DEM],0
+Cass,Nonpartisan Partisan,Representative in Congress 1,WRITE-IN [DEM],0
+Cass,1st. Ward 1st. Precinct,County Commissioner 1,John A. Baroni [DEM],23
+Cass,1st. Ward 1st. Precinct,County Commissioner 1,Dale Sharp [DEM],32
+Cass,1st. Ward 1st. Precinct,County Commissioner 1,WRITE-IN [DEM],0
+Cass,1st. Ward 2nd. Precinct,County Commissioner 1,John A. Baroni [DEM],7
+Cass,1st. Ward 2nd. Precinct,County Commissioner 1,Dale Sharp [DEM],33
+Cass,1st. Ward 2nd. Precinct,County Commissioner 1,WRITE-IN [DEM],0
+Cass,2nd. Ward 1st. Precinct,County Commissioner 1,John A. Baroni [DEM],19
+Cass,2nd. Ward 1st. Precinct,County Commissioner 1,Dale Sharp [DEM],35
+Cass,2nd. Ward 1st. Precinct,County Commissioner 1,WRITE-IN [DEM],1
+Cass,2nd. Ward 2nd. Precinct,County Commissioner 1,John A. Baroni [DEM],15
+Cass,2nd. Ward 2nd. Precinct,County Commissioner 1,Dale Sharp [DEM],35
+Cass,2nd. Ward 2nd. Precinct,County Commissioner 1,WRITE-IN [DEM],1
+Cass,4th. Ward 1st. Precinct,County Commissioner 1,John A. Baroni [DEM],6
+Cass,4th. Ward 1st. Precinct,County Commissioner 1,Dale Sharp [DEM],21
+Cass,4th. Ward 1st. Precinct,County Commissioner 1,WRITE-IN [DEM],0
+Cass,4th. Ward 2nd. Precinct,County Commissioner 1,John A. Baroni [DEM],13
+Cass,4th. Ward 2nd. Precinct,County Commissioner 1,Dale Sharp [DEM],25
+Cass,4th. Ward 2nd. Precinct,County Commissioner 1,WRITE-IN [DEM],0
+Cass,Tipton,President,Marc Feldman [LIB],0
+Cass,Tipton,President,Gary Johnson [LIB],0
+Cass,Tipton,President,Steve Kerbel [LIB],0
+Cass,Tipton,President,John McAfee [LIB],0
+Cass,Tipton,President,Austin Petersen [LIB],0
+Cass,Tipton,President,WRITE-IN [LIB],0
+Cass,McKelverly,President,Marc Feldman [LIB],0
+Cass,McKelverly,President,Gary Johnson [LIB],0
+Cass,McKelverly,President,Steve Kerbel [LIB],0
+Cass,McKelverly,President,John McAfee [LIB],0
+Cass,McKelverly,President,Austin Petersen [LIB],0
+Cass,McKelverly,President,WRITE-IN [LIB],0
+Cass,Salt Creek,President,Marc Feldman [LIB],0
+Cass,Salt Creek,President,Gary Johnson [LIB],0
+Cass,Salt Creek,President,Steve Kerbel [LIB],0
+Cass,Salt Creek,President,John McAfee [LIB],0
+Cass,Salt Creek,President,Austin Petersen [LIB],0
+Cass,Salt Creek,President,WRITE-IN [LIB],0
+Cass,Stove Creek,President,Marc Feldman [LIB],0
+Cass,Stove Creek,President,Gary Johnson [LIB],0
+Cass,Stove Creek,President,Steve Kerbel [LIB],0
+Cass,Stove Creek,President,John McAfee [LIB],0
+Cass,Stove Creek,President,Austin Petersen [LIB],0
+Cass,Stove Creek,President,WRITE-IN [LIB],0
+Cass,Murdock,President,Marc Feldman [LIB],0
+Cass,Murdock,President,Gary Johnson [LIB],0
+Cass,Murdock,President,Steve Kerbel [LIB],0
+Cass,Murdock,President,John McAfee [LIB],0
+Cass,Murdock,President,Austin Petersen [LIB],0
+Cass,Murdock,President,WRITE-IN [LIB],0
+Cass,South Bend,President,Marc Feldman [LIB],0
+Cass,South Bend,President,Gary Johnson [LIB],0
+Cass,South Bend,President,Steve Kerbel [LIB],0
+Cass,South Bend,President,John McAfee [LIB],0
+Cass,South Bend,President,Austin Petersen [LIB],0
+Cass,South Bend,President,WRITE-IN [LIB],0
+Cass,Center,President,Marc Feldman [LIB],0
+Cass,Center,President,Gary Johnson [LIB],0
+Cass,Center,President,Steve Kerbel [LIB],0
+Cass,Center,President,John McAfee [LIB],0
+Cass,Center,President,Austin Petersen [LIB],0
+Cass,Center,President,WRITE-IN [LIB],0
+Cass,East Louisville,President,Marc Feldman [LIB],0
+Cass,East Louisville,President,Gary Johnson [LIB],0
+Cass,East Louisville,President,Steve Kerbel [LIB],0
+Cass,East Louisville,President,John McAfee [LIB],0
+Cass,East Louisville,President,Austin Petersen [LIB],0
+Cass,East Louisville,President,WRITE-IN [LIB],0
+Cass,West Louisville,President,Marc Feldman [LIB],0
+Cass,West Louisville,President,Gary Johnson [LIB],0
+Cass,West Louisville,President,Steve Kerbel [LIB],0
+Cass,West Louisville,President,John McAfee [LIB],0
+Cass,West Louisville,President,Austin Petersen [LIB],0
+Cass,West Louisville,President,WRITE-IN [LIB],0
+Cass,Avoca,President,Marc Feldman [LIB],0
+Cass,Avoca,President,Gary Johnson [LIB],1
+Cass,Avoca,President,Steve Kerbel [LIB],0
+Cass,Avoca,President,John McAfee [LIB],1
+Cass,Avoca,President,Austin Petersen [LIB],0
+Cass,Avoca,President,WRITE-IN [LIB],1
+Cass,Mount Pleasant,President,Marc Feldman [LIB],0
+Cass,Mount Pleasant,President,Gary Johnson [LIB],0
+Cass,Mount Pleasant,President,Steve Kerbel [LIB],0
+Cass,Mount Pleasant,President,John McAfee [LIB],0
+Cass,Mount Pleasant,President,Austin Petersen [LIB],0
+Cass,Mount Pleasant,President,WRITE-IN [LIB],0
+Cass,Eight Mile Grove,President,Marc Feldman [LIB],0
+Cass,Eight Mile Grove,President,Gary Johnson [LIB],0
+Cass,Eight Mile Grove,President,Steve Kerbel [LIB],0
+Cass,Eight Mile Grove,President,John McAfee [LIB],0
+Cass,Eight Mile Grove,President,Austin Petersen [LIB],0
+Cass,Eight Mile Grove,President,WRITE-IN [LIB],0
+Cass,Nehawka,President,Marc Feldman [LIB],0
+Cass,Nehawka,President,Gary Johnson [LIB],0
+Cass,Nehawka,President,Steve Kerbel [LIB],0
+Cass,Nehawka,President,John McAfee [LIB],0
+Cass,Nehawka,President,Austin Petersen [LIB],0
+Cass,Nehawka,President,WRITE-IN [LIB],0
+Cass,Liberty,President,Marc Feldman [LIB],0
+Cass,Liberty,President,Gary Johnson [LIB],0
+Cass,Liberty,President,Steve Kerbel [LIB],0
+Cass,Liberty,President,John McAfee [LIB],0
+Cass,Liberty,President,Austin Petersen [LIB],0
+Cass,Liberty,President,WRITE-IN [LIB],0
+Cass,North Rock Bluff,President,Marc Feldman [LIB],0
+Cass,North Rock Bluff,President,Gary Johnson [LIB],0
+Cass,North Rock Bluff,President,Steve Kerbel [LIB],0
+Cass,North Rock Bluff,President,John McAfee [LIB],0
+Cass,North Rock Bluff,President,Austin Petersen [LIB],0
+Cass,North Rock Bluff,President,WRITE-IN [LIB],0
+Cass,South Rock Bluff,President,Marc Feldman [LIB],0
+Cass,South Rock Bluff,President,Gary Johnson [LIB],2
+Cass,South Rock Bluff,President,Steve Kerbel [LIB],0
+Cass,South Rock Bluff,President,John McAfee [LIB],0
+Cass,South Rock Bluff,President,Austin Petersen [LIB],0
+Cass,South Rock Bluff,President,WRITE-IN [LIB],0
+Cass,West Rock Bluff,President,Marc Feldman [LIB],0
+Cass,West Rock Bluff,President,Gary Johnson [LIB],0
+Cass,West Rock Bluff,President,Steve Kerbel [LIB],0
+Cass,West Rock Bluff,President,John McAfee [LIB],0
+Cass,West Rock Bluff,President,Austin Petersen [LIB],0
+Cass,West Rock Bluff,President,WRITE-IN [LIB],0
+Cass,North Plattsmouth,President,Marc Feldman [LIB],1
+Cass,North Plattsmouth,President,Gary Johnson [LIB],3
+Cass,North Plattsmouth,President,Steve Kerbel [LIB],0
+Cass,North Plattsmouth,President,John McAfee [LIB],1
+Cass,North Plattsmouth,President,Austin Petersen [LIB],0
+Cass,North Plattsmouth,President,WRITE-IN [LIB],1
+Cass,South Plattsmouth,President,Marc Feldman [LIB],0
+Cass,South Plattsmouth,President,Gary Johnson [LIB],0
+Cass,South Plattsmouth,President,Steve Kerbel [LIB],0
+Cass,South Plattsmouth,President,John McAfee [LIB],0
+Cass,South Plattsmouth,President,Austin Petersen [LIB],0
+Cass,South Plattsmouth,President,WRITE-IN [LIB],0
+Cass,Weeping Water Ward 1,President,Marc Feldman [LIB],0
+Cass,Weeping Water Ward 1,President,Gary Johnson [LIB],0
+Cass,Weeping Water Ward 1,President,Steve Kerbel [LIB],0
+Cass,Weeping Water Ward 1,President,John McAfee [LIB],0
+Cass,Weeping Water Ward 1,President,Austin Petersen [LIB],0
+Cass,Weeping Water Ward 1,President,WRITE-IN [LIB],0
+Cass,Weeping Water Ward 2,President,Marc Feldman [LIB],0
+Cass,Weeping Water Ward 2,President,Gary Johnson [LIB],1
+Cass,Weeping Water Ward 2,President,Steve Kerbel [LIB],0
+Cass,Weeping Water Ward 2,President,John McAfee [LIB],0
+Cass,Weeping Water Ward 2,President,Austin Petersen [LIB],0
+Cass,Weeping Water Ward 2,President,WRITE-IN [LIB],0
+Cass,1st. Ward 1st. Precinct,President,Marc Feldman [LIB],0
+Cass,1st. Ward 1st. Precinct,President,Gary Johnson [LIB],0
+Cass,1st. Ward 1st. Precinct,President,Steve Kerbel [LIB],0
+Cass,1st. Ward 1st. Precinct,President,John McAfee [LIB],0
+Cass,1st. Ward 1st. Precinct,President,Austin Petersen [LIB],0
+Cass,1st. Ward 1st. Precinct,President,WRITE-IN [LIB],0
+Cass,1st. Ward 2nd. Precinct,President,Marc Feldman [LIB],0
+Cass,1st. Ward 2nd. Precinct,President,Gary Johnson [LIB],0
+Cass,1st. Ward 2nd. Precinct,President,Steve Kerbel [LIB],0
+Cass,1st. Ward 2nd. Precinct,President,John McAfee [LIB],1
+Cass,1st. Ward 2nd. Precinct,President,Austin Petersen [LIB],0
+Cass,1st. Ward 2nd. Precinct,President,WRITE-IN [LIB],0
+Cass,2nd. Ward 1st. Precinct,President,Marc Feldman [LIB],0
+Cass,2nd. Ward 1st. Precinct,President,Gary Johnson [LIB],0
+Cass,2nd. Ward 1st. Precinct,President,Steve Kerbel [LIB],0
+Cass,2nd. Ward 1st. Precinct,President,John McAfee [LIB],0
+Cass,2nd. Ward 1st. Precinct,President,Austin Petersen [LIB],0
+Cass,2nd. Ward 1st. Precinct,President,WRITE-IN [LIB],0
+Cass,2nd. Ward 2nd. Precinct,President,Marc Feldman [LIB],0
+Cass,2nd. Ward 2nd. Precinct,President,Gary Johnson [LIB],0
+Cass,2nd. Ward 2nd. Precinct,President,Steve Kerbel [LIB],0
+Cass,2nd. Ward 2nd. Precinct,President,John McAfee [LIB],0
+Cass,2nd. Ward 2nd. Precinct,President,Austin Petersen [LIB],0
+Cass,2nd. Ward 2nd. Precinct,President,WRITE-IN [LIB],0
+Cass,3rd. Ward 1st. Precinct,President,Marc Feldman [LIB],0
+Cass,3rd. Ward 1st. Precinct,President,Gary Johnson [LIB],0
+Cass,3rd. Ward 1st. Precinct,President,Steve Kerbel [LIB],0
+Cass,3rd. Ward 1st. Precinct,President,John McAfee [LIB],0
+Cass,3rd. Ward 1st. Precinct,President,Austin Petersen [LIB],0
+Cass,3rd. Ward 1st. Precinct,President,WRITE-IN [LIB],0
+Cass,3rd. Ward 2nd. Precinct,President,Marc Feldman [LIB],0
+Cass,3rd. Ward 2nd. Precinct,President,Gary Johnson [LIB],0
+Cass,3rd. Ward 2nd. Precinct,President,Steve Kerbel [LIB],0
+Cass,3rd. Ward 2nd. Precinct,President,John McAfee [LIB],0
+Cass,3rd. Ward 2nd. Precinct,President,Austin Petersen [LIB],1
+Cass,3rd. Ward 2nd. Precinct,President,WRITE-IN [LIB],0
+Cass,4th. Ward 1st. Precinct,President,Marc Feldman [LIB],0
+Cass,4th. Ward 1st. Precinct,President,Gary Johnson [LIB],0
+Cass,4th. Ward 1st. Precinct,President,Steve Kerbel [LIB],0
+Cass,4th. Ward 1st. Precinct,President,John McAfee [LIB],0
+Cass,4th. Ward 1st. Precinct,President,Austin Petersen [LIB],0
+Cass,4th. Ward 1st. Precinct,President,WRITE-IN [LIB],0
+Cass,4th. Ward 2nd. Precinct,President,Marc Feldman [LIB],0
+Cass,4th. Ward 2nd. Precinct,President,Gary Johnson [LIB],0
+Cass,4th. Ward 2nd. Precinct,President,Steve Kerbel [LIB],0
+Cass,4th. Ward 2nd. Precinct,President,John McAfee [LIB],0
+Cass,4th. Ward 2nd. Precinct,President,Austin Petersen [LIB],0
+Cass,4th. Ward 2nd. Precinct,President,WRITE-IN [LIB],0
+Cass,Nonpartisan Partisan,President,Marc Feldman [LIB],0
+Cass,Nonpartisan Partisan,President,Gary Johnson [LIB],0
+Cass,Nonpartisan Partisan,President,Steve Kerbel [LIB],0
+Cass,Nonpartisan Partisan,President,John McAfee [LIB],0
+Cass,Nonpartisan Partisan,President,Austin Petersen [LIB],0
+Cass,Nonpartisan Partisan,President,WRITE-IN [LIB],0
+Cass,Tipton,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,McKelverly,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Salt Creek,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Stove Creek,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Murdock,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,South Bend,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Center,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,East Louisville,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,West Louisville,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Avoca,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Mount Pleasant,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Eight Mile Grove,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Nehawka,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Liberty,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,North Rock Bluff,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,South Rock Bluff,Representative in Congress 1,WRITE-IN [LIB],2
+Cass,West Rock Bluff,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,North Plattsmouth,Representative in Congress 1,WRITE-IN [LIB],3
+Cass,South Plattsmouth,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Weeping Water Ward 1,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Weeping Water Ward 2,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,1st. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,1st. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [LIB],1
+Cass,2nd. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,2nd. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,3rd. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,3rd. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,4th. Ward 1st. Precinct,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,4th. Ward 2nd. Precinct,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Nonpartisan Partisan,Representative in Congress 1,WRITE-IN [LIB],0
+Cass,Tipton,OPPD Dist 4,Chuck Hutchison,52
+Cass,Tipton,OPPD Dist 4,Fred J. Ulrich,66
+Cass,Tipton,OPPD Dist 4,Rick Yoder,117
+Cass,Tipton,OPPD Dist 4,WRITE-IN,5
+Cass,McKelverly,OPPD Dist 4,Chuck Hutchison,13
+Cass,McKelverly,OPPD Dist 4,Fred J. Ulrich,18
+Cass,McKelverly,OPPD Dist 4,Rick Yoder,25
+Cass,McKelverly,OPPD Dist 4,WRITE-IN,1
+Cass,Salt Creek,OPPD Dist 4,Chuck Hutchison,27
+Cass,Salt Creek,OPPD Dist 4,Fred J. Ulrich,25
+Cass,Salt Creek,OPPD Dist 4,Rick Yoder,57
+Cass,Salt Creek,OPPD Dist 4,WRITE-IN,2
+Cass,Stove Creek,OPPD Dist 4,Chuck Hutchison,30
+Cass,Stove Creek,OPPD Dist 4,Fred J. Ulrich,58
+Cass,Stove Creek,OPPD Dist 4,Rick Yoder,64
+Cass,Stove Creek,OPPD Dist 4,WRITE-IN,2
+Cass,Murdock,OPPD Dist 4,Chuck Hutchison,19
+Cass,Murdock,OPPD Dist 4,Fred J. Ulrich,46
+Cass,Murdock,OPPD Dist 4,Rick Yoder,26
+Cass,Murdock,OPPD Dist 4,WRITE-IN,0
+Cass,South Bend,OPPD Dist 4,Chuck Hutchison,36
+Cass,South Bend,OPPD Dist 4,Fred J. Ulrich,49
+Cass,South Bend,OPPD Dist 4,Rick Yoder,38
+Cass,South Bend,OPPD Dist 4,WRITE-IN,0
+Cass,Center,OPPD Dist 4,Chuck Hutchison,14
+Cass,Center,OPPD Dist 4,Fred J. Ulrich,47
+Cass,Center,OPPD Dist 4,Rick Yoder,40
+Cass,Center,OPPD Dist 4,WRITE-IN,1
+Cass,East Louisville,OPPD Dist 4,Chuck Hutchison,14
+Cass,East Louisville,OPPD Dist 4,Fred J. Ulrich,66
+Cass,East Louisville,OPPD Dist 4,Rick Yoder,30
+Cass,East Louisville,OPPD Dist 4,WRITE-IN,2
+Cass,West Louisville,OPPD Dist 4,Chuck Hutchison,26
+Cass,West Louisville,OPPD Dist 4,Fred J. Ulrich,68
+Cass,West Louisville,OPPD Dist 4,Rick Yoder,57
+Cass,West Louisville,OPPD Dist 4,WRITE-IN,0
+Cass,Avoca,OPPD Dist 4,Chuck Hutchison,8
+Cass,Avoca,OPPD Dist 4,Fred J. Ulrich,36
+Cass,Avoca,OPPD Dist 4,Rick Yoder,26
+Cass,Avoca,OPPD Dist 4,WRITE-IN,1
+Cass,Mount Pleasant,OPPD Dist 4,Chuck Hutchison,3
+Cass,Mount Pleasant,OPPD Dist 4,Fred J. Ulrich,17
+Cass,Mount Pleasant,OPPD Dist 4,Rick Yoder,12
+Cass,Mount Pleasant,OPPD Dist 4,WRITE-IN,0
+Cass,Eight Mile Grove,OPPD Dist 4,Chuck Hutchison,26
+Cass,Eight Mile Grove,OPPD Dist 4,Fred J. Ulrich,92
+Cass,Eight Mile Grove,OPPD Dist 4,Rick Yoder,42
+Cass,Eight Mile Grove,OPPD Dist 4,WRITE-IN,0
+Cass,Nehawka,OPPD Dist 4,Chuck Hutchison,5
+Cass,Nehawka,OPPD Dist 4,Fred J. Ulrich,19
+Cass,Nehawka,OPPD Dist 4,Rick Yoder,20
+Cass,Nehawka,OPPD Dist 4,WRITE-IN,2
+Cass,Liberty,OPPD Dist 4,Chuck Hutchison,16
+Cass,Liberty,OPPD Dist 4,Fred J. Ulrich,42
+Cass,Liberty,OPPD Dist 4,Rick Yoder,45
+Cass,Liberty,OPPD Dist 4,WRITE-IN,0
+Cass,North Rock Bluff,OPPD Dist 4,Chuck Hutchison,38
+Cass,North Rock Bluff,OPPD Dist 4,Fred J. Ulrich,63
+Cass,North Rock Bluff,OPPD Dist 4,Rick Yoder,74
+Cass,North Rock Bluff,OPPD Dist 4,WRITE-IN,0
+Cass,South Rock Bluff,OPPD Dist 4,Chuck Hutchison,55
+Cass,South Rock Bluff,OPPD Dist 4,Fred J. Ulrich,82
+Cass,South Rock Bluff,OPPD Dist 4,Rick Yoder,155
+Cass,South Rock Bluff,OPPD Dist 4,WRITE-IN,5
+Cass,West Rock Bluff,OPPD Dist 4,Chuck Hutchison,20
+Cass,West Rock Bluff,OPPD Dist 4,Fred J. Ulrich,61
+Cass,West Rock Bluff,OPPD Dist 4,Rick Yoder,62
+Cass,West Rock Bluff,OPPD Dist 4,WRITE-IN,0
+Cass,North Plattsmouth,OPPD Dist 4,Chuck Hutchison,103
+Cass,North Plattsmouth,OPPD Dist 4,Fred J. Ulrich,164
+Cass,North Plattsmouth,OPPD Dist 4,Rick Yoder,140
+Cass,North Plattsmouth,OPPD Dist 4,WRITE-IN,2
+Cass,South Plattsmouth,OPPD Dist 4,Chuck Hutchison,32
+Cass,South Plattsmouth,OPPD Dist 4,Fred J. Ulrich,163
+Cass,South Plattsmouth,OPPD Dist 4,Rick Yoder,83
+Cass,South Plattsmouth,OPPD Dist 4,WRITE-IN,1
+Cass,Weeping Water Ward 1,OPPD Dist 4,Chuck Hutchison,9
+Cass,Weeping Water Ward 1,OPPD Dist 4,Fred J. Ulrich,44
+Cass,Weeping Water Ward 1,OPPD Dist 4,Rick Yoder,28
+Cass,Weeping Water Ward 1,OPPD Dist 4,WRITE-IN,0
+Cass,Weeping Water Ward 2,OPPD Dist 4,Chuck Hutchison,22
+Cass,Weeping Water Ward 2,OPPD Dist 4,Fred J. Ulrich,43
+Cass,Weeping Water Ward 2,OPPD Dist 4,Rick Yoder,33
+Cass,Weeping Water Ward 2,OPPD Dist 4,WRITE-IN,2
+Cass,Nehawka,Nebraska City School Board Mem,Richard Heft,0
+Cass,Nehawka,Nebraska City School Board Mem,Jeff Frields,0
+Cass,Nehawka,Nebraska City School Board Mem,Sarah Kurtzer,0
+Cass,Nehawka,Nebraska City School Board Mem,Carol S. Crook,0
+Cass,Nehawka,Nebraska City School Board Mem,Dave Reese,0
+Cass,Nehawka,Nebraska City School Board Mem,Greg Bolt,0
+Cass,Nehawka,Nebraska City School Board Mem,Ron McCown,0
+Cass,Nehawka,Nebraska City School Board Mem,Jim Nemec,0
+Cass,Nehawka,Nebraska City School Board Mem,Harvey Varenhorst,0
+Cass,Nehawka,Nebraska City School Board Mem,Lisa Chaney,0
+Cass,Nehawka,Nebraska City School Board Mem,Nick Schmitz,0
+Cass,Nehawka,Nebraska City School Board Mem,Matt D. Watkins,0
+Cass,Nehawka,Nebraska City School Board Mem,WRITE-IN,0
+Cass,Liberty,Nebraska City School Board Mem,Richard Heft,12
+Cass,Liberty,Nebraska City School Board Mem,Jeff Frields,15
+Cass,Liberty,Nebraska City School Board Mem,Sarah Kurtzer,17
+Cass,Liberty,Nebraska City School Board Mem,Carol S. Crook,27
+Cass,Liberty,Nebraska City School Board Mem,Dave Reese,12
+Cass,Liberty,Nebraska City School Board Mem,Greg Bolt,17
+Cass,Liberty,Nebraska City School Board Mem,Ron McCown,18
+Cass,Liberty,Nebraska City School Board Mem,Jim Nemec,18
+Cass,Liberty,Nebraska City School Board Mem,Harvey Varenhorst,4
+Cass,Liberty,Nebraska City School Board Mem,Lisa Chaney,27
+Cass,Liberty,Nebraska City School Board Mem,Nick Schmitz,34
+Cass,Liberty,Nebraska City School Board Mem,Matt D. Watkins,10
+Cass,Liberty,Nebraska City School Board Mem,WRITE-IN,0
+Cass,Weeping Water Ward 1,City of Weeping Water Sales and Use Tax,For,70
+Cass,Weeping Water Ward 1,City of Weeping Water Sales and Use Tax,Against,45
+Cass,Weeping Water Ward 2,City of Weeping Water Sales and Use Tax,For,54
+Cass,Weeping Water Ward 2,City of Weeping Water Sales and Use Tax,Against,28
+Cass,Stove Creek,Village of Elmwood Sales and Use Tax,FOR,80
+Cass,Stove Creek,Village of Elmwood Sales and Use Tax,AGAINST,72

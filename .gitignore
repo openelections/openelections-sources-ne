@@ -1,0 +1,5 @@
+# macOS metadata
+.DS_Store
+
+# Claude local files
+.claude/settings.local.json
